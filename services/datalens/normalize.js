@@ -151,6 +151,42 @@ function extractDataset(raw) {
     };
 }
 
+function extractDashboardPresentations(raw) {
+    const presentations = [];
+    const seen = new Set();
+
+    function visit(value, path = 'root') {
+        if (Array.isArray(value)) {
+            value.forEach((item, index) => visit(item, `${path}.${index}`));
+            return;
+        }
+        if (!value || typeof value !== 'object') return;
+
+        if (value.title !== undefined || value.description !== undefined) {
+            for (const item of Object.values(value)) {
+                if (typeof item !== 'string' || !/^[a-z0-9]{13}$/i.test(item)) continue;
+                const key = `${item}|${path}`;
+                if (seen.has(key)) continue;
+                seen.add(key);
+                presentations.push({
+                    chartId: item,
+                    title: value.title || null,
+                    description: value.description || null,
+                    descriptionEnabled: value.enableDescription ?? null,
+                    path
+                });
+            }
+        }
+        for (const [key, item] of Object.entries(value)) visit(item, `${path}.${key}`);
+    }
+
+    visit(raw);
+    return presentations.sort((left, right) => {
+        return Number(Boolean(right.description)) - Number(Boolean(left.description)) ||
+            left.chartId.localeCompare(right.chartId) || left.path.localeCompare(right.path);
+    });
+}
+
 function canonicalizeRaw(input, fallback = {}) {
     if (input?.entry) return input.entry;
     if (input?.workbookId && input?.title) {
@@ -220,5 +256,6 @@ module.exports = {
     normalizeDetails,
     fieldFromItem,
     extractChart,
-    extractDataset
+    extractDataset,
+    extractDashboardPresentations
 };
