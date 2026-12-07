@@ -3540,6 +3540,1303 @@
       ]
     },
     {
+      "name": "datalens.chart_params",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "name",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "type",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "default_value",
+          "type": "jsonb",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "position",
+          "type": "integer",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "chart_params_entry_id_fkey",
+          "type": "f",
+          "object": "datalens.chart_params",
+          "columns": [
+            "entry_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "c",
+          "updateAction": "a"
+        },
+        {
+          "name": "chart_params_pkey",
+          "type": "p",
+          "object": "datalens.chart_params",
+          "columns": [
+            "entry_id",
+            "name"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "chart_params_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "entry_id",
+            "name"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.entries",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "scope",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "type",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "workbook_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "collection_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "parent_folder_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "key",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 8,
+          "name": "display_key",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 9,
+          "name": "name",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 10,
+          "name": "description",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 11,
+          "name": "rev_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 12,
+          "name": "saved_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 13,
+          "name": "published_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 14,
+          "name": "hidden",
+          "type": "boolean",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 15,
+          "name": "is_public",
+          "type": "boolean",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 16,
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 17,
+          "name": "source_updated_at",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 18,
+          "name": "first_seen_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 19,
+          "name": "last_seen_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 20,
+          "name": "deleted_at",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 21,
+          "name": "content_hash",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "entries_pkey",
+          "type": "p",
+          "object": "datalens.entries",
+          "columns": [
+            "entry_id"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "entries_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "entry_id"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "idx_datalens_entries_updated",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "source_updated_at"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "idx_datalens_entries_workbook_scope",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": true,
+          "hasExpressions": false,
+          "keyColumns": [
+            "workbook_id",
+            "scope"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.entry_relations",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "source_entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "related_entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "direction",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "related_scope",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "related_type",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "first_seen_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "last_seen_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "entry_relations_direction_check",
+          "type": "c",
+          "object": "datalens.entry_relations",
+          "columns": [
+            "direction"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        },
+        {
+          "name": "entry_relations_pkey",
+          "type": "p",
+          "object": "datalens.entry_relations",
+          "columns": [
+            "source_entry_id",
+            "related_entry_id",
+            "direction"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        },
+        {
+          "name": "entry_relations_related_entry_id_fkey",
+          "type": "f",
+          "object": "datalens.entry_relations",
+          "columns": [
+            "related_entry_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "a",
+          "updateAction": "a"
+        },
+        {
+          "name": "entry_relations_source_entry_id_fkey",
+          "type": "f",
+          "object": "datalens.entry_relations",
+          "columns": [
+            "source_entry_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "c",
+          "updateAction": "a"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "entry_relations_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "source_entry_id",
+            "related_entry_id",
+            "direction"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "idx_datalens_relations_related",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "related_entry_id",
+            "direction"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.entry_versions",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "id",
+          "type": "bigint",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "sequence"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "branch",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "rev_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "content_hash",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "config",
+          "type": "jsonb",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "synced_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "entry_versions_entry_id_branch_content_hash_key",
+          "type": "u",
+          "object": "datalens.entry_versions",
+          "columns": [
+            "entry_id",
+            "branch",
+            "content_hash"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        },
+        {
+          "name": "entry_versions_entry_id_fkey",
+          "type": "f",
+          "object": "datalens.entry_versions",
+          "columns": [
+            "entry_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "a",
+          "updateAction": "a"
+        },
+        {
+          "name": "entry_versions_pkey",
+          "type": "p",
+          "object": "datalens.entry_versions",
+          "columns": [
+            "id"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "entry_versions_entry_id_branch_content_hash_key",
+          "type": "btree",
+          "unique": true,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "entry_id",
+            "branch",
+            "content_hash"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "entry_versions_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "id"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "idx_datalens_versions_entry",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "entry_id",
+            "synced_at"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.field_usages",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "chart_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "field_key",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "usage_type",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "usage_index",
+          "type": "integer",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "field_guid",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "field_name",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "details",
+          "type": "jsonb",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "field_usages_chart_id_fkey",
+          "type": "f",
+          "object": "datalens.field_usages",
+          "columns": [
+            "chart_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "c",
+          "updateAction": "a"
+        },
+        {
+          "name": "field_usages_pkey",
+          "type": "p",
+          "object": "datalens.field_usages",
+          "columns": [
+            "chart_id",
+            "field_key",
+            "usage_type",
+            "usage_index"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "field_usages_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "chart_id",
+            "field_key",
+            "usage_type",
+            "usage_index"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.fields",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "owner_entry_id",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "field_key",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "guid",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "name",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "title",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "description",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "data_type",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 8,
+          "name": "cast_type",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 9,
+          "name": "calc_mode",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 10,
+          "name": "formula",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 11,
+          "name": "dataset_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 12,
+          "name": "source",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 13,
+          "name": "rev_id",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "fields_owner_entry_id_fkey",
+          "type": "f",
+          "object": "datalens.fields",
+          "columns": [
+            "owner_entry_id"
+          ],
+          "refObject": "datalens.entries",
+          "refColumns": [
+            "entry_id"
+          ],
+          "deleteAction": "c",
+          "updateAction": "a"
+        },
+        {
+          "name": "fields_pkey",
+          "type": "p",
+          "object": "datalens.fields",
+          "columns": [
+            "owner_entry_id",
+            "field_key"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "fields_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "owner_entry_id",
+            "field_key"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "idx_datalens_fields_dataset",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "dataset_id"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.sync_runs",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "id",
+          "type": "bigint",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "sequence"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "mode",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "status",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 4,
+          "name": "checkpoint_from",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 5,
+          "name": "checkpoint_to",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 6,
+          "name": "started_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 7,
+          "name": "finished_at",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 8,
+          "name": "stats",
+          "type": "jsonb",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 9,
+          "name": "error",
+          "type": "text",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "sync_runs_pkey",
+          "type": "p",
+          "object": "datalens.sync_runs",
+          "columns": [
+            "id"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_datalens_sync_runs_started",
+          "type": "btree",
+          "unique": false,
+          "primary": false,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "started_at"
+          ],
+          "includeColumns": []
+        },
+        {
+          "name": "sync_runs_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "id"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
+      "name": "datalens.sync_state",
+      "columns": [
+        {
+          "attnum": 1,
+          "name": "id",
+          "type": "boolean",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "raw",
+            "expression": "true"
+          }
+        },
+        {
+          "attnum": 2,
+          "name": "checkpoint",
+          "type": "timestamp with time zone",
+          "notNull": false,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        },
+        {
+          "attnum": 3,
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "none"
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "name": "sync_state_id_check",
+          "type": "c",
+          "object": "datalens.sync_state",
+          "columns": [
+            "id"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        },
+        {
+          "name": "sync_state_pkey",
+          "type": "p",
+          "object": "datalens.sync_state",
+          "columns": [
+            "id"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sync_state_pkey",
+          "type": "btree",
+          "unique": true,
+          "primary": true,
+          "valid": true,
+          "partial": false,
+          "hasExpressions": false,
+          "keyColumns": [
+            "id"
+          ],
+          "includeColumns": []
+        }
+      ]
+    },
+    {
       "name": "ga4.web_vitals",
       "columns": [
         {
