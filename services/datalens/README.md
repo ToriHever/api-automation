@@ -46,11 +46,10 @@ DATALENS_FULL_SYNC=true node scripts/run-service.js datalens
 Cron на VDS:
 
 ```cron
-*/15 * * * * cd /opt/api-automation && cron/datalens-metadata.sh >> logs/services/datalens/sync_$(date +\%Y\%m\%d).log 2>&1
-17 3 * * * cd /opt/api-automation && DATALENS_FULL_SYNC=true cron/datalens-metadata.sh >> logs/services/datalens/full_$(date +\%Y\%m\%d).log 2>&1
+17 3 * * 1 cd /opt/api-automation && DATALENS_FULL_SYNC=true cron/datalens-metadata.sh >> logs/services/datalens/full_$(date +\%Y\%m\%d).log 2>&1
 ```
 
-`flock` предотвращает одновременное выполнение двух синхронизаций. Сервис `enabled: false` в общем `config/services.json`: расписание отдельное, в общий батч он не входит.
+Полная синхронизация выполняется раз в неделю, по понедельникам в 03:17. `flock` предотвращает одновременное выполнение двух синхронизаций. Сервис `enabled: false` в общем `config/services.json`: расписание отдельное, в общий батч он не входит.
 
 ## Read-only API
 
