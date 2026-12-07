@@ -62,7 +62,7 @@ class DatalensCollector extends BaseCollector {
         } catch (error) {
             this.stats.errors++;
             if (runId) await repositorySafeFinish(this.dbManager, runId, this.stats, error, this.logger);
-            this.logger.error('DataLens sync failed', { error: error.message });
+            this.logger.error('DataLens sync failed', error);
             await this.notifications.sendError(this.serviceName, error, this.getExecutionTime());
             throw error;
         } finally {
@@ -130,10 +130,9 @@ class DatalensCollector extends BaseCollector {
             }
         } catch (error) {
             this.stats.errors++;
-            this.logger.error('DataLens entry sync failed', {
+            this.logger.error('DataLens entry sync failed', error, {
                 entryId: entry.entryId,
-                scope: entry.scope,
-                error: error.message
+                scope: entry.scope
             });
         }
     }
