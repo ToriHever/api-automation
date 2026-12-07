@@ -4,7 +4,8 @@ const {
     redactSecrets,
     stableStringify,
     contentHash,
-    normalizeDetails
+    normalizeDetails,
+    extractDashboardPresentations
 } = require('../services/datalens/normalize');
 const DatalensApiClient = require('../services/datalens/DatalensApiClient');
 const { chartMethod } = require('../services/datalens/DatalensApiClient');
@@ -140,6 +141,43 @@ test('normalizers adapt dashboard, dataset and connection API wrappers', () => {
     assert.equal(connection.raw.host, undefined);
     assert.equal(connection.raw.username, undefined);
     assert.equal(connection.raw.data.dataExportForbidden, false);
+});
+
+test('dashboard descriptions enrich charts even when widget display is disabled', async () => {
+    const dashboard = {
+        data: {
+            tabs: [{
+                items: [{
+                    data: {
+                        tabs: [{
+                            id: 'me0',
+                            title: 'Релевантность по запросам',
+                            description: 'Описание виджета дашборда',
+                            enableDescription: false,
+                            chartId: 'chart12345678'
+                        }]
+                    }
+                }]
+            }]
+        }
+    };
+    const presentations = extractDashboardPresentations(dashboard);
+    assert.equal(presentations.length, 1);
+    assert.equal(presentations[0].chartId, 'chart12345678');
+    assert.equal(presentations[0].descriptionEnabled, false);
+
+    const repository = new DatalensRepository({
+        query: async () => ({ rows: [{ entry_id: 'dash12345678', config: dashboard }] })
+    });
+    const [chart] = await repository.attachDashboardPresentations([{
+        entryId: 'chart12345678',
+        scope: 'widget',
+        description: null
+    }]);
+    assert.equal(chart.description, 'Описание виджета дашборда');
+    assert.equal(chart.dashboardDescription, 'Описание виджета дашборда');
+    assert.equal(chart.descriptionEnabled, false);
+    assert.equal(chart.presentations[0].dashboardId, 'dash12345678');
 });
 
 test('stableStringify and contentHash ignore object key order and revision ids', () => {

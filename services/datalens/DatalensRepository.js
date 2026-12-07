@@ -1,3 +1,5 @@
+const { extractDashboardPresentations } = require('./normalize');
+
 class DatalensRepository {
     constructor(dbManager) {
         this.db = dbManager;
@@ -191,6 +193,40 @@ class DatalensRepository {
         return result.rowCount;
     }
 
+    async getDashboardPresentations() {
+        const result = await this.db.query(
+            `SELECT DISTINCT ON (entry_id) entry_id, config
+             FROM datalens.entry_versions
+             WHERE entry_id IN (SELECT entry_id FROM datalens.entries WHERE scope = $1)
+               AND branch = $2
+             ORDER BY entry_id, id DESC`,
+            ['dash', 'saved']
+        );
+        return result.rows.flatMap(row => extractDashboardPresentations(row.config).map(presentation => ({
+            ...presentation,
+            dashboardId: row.entry_id
+        })));
+    }
+
+    async attachDashboardPresentations(entries) {
+        const charts = entries.filter(entry => entry.scope === 'widget');
+        if (charts.length === 0) return entries;
+        const presentations = await this.getDashboardPresentations();
+        return entries.map(entry => {
+            if (entry.scope !== 'widget') return entry;
+            const own = presentations.filter(item => item.chartId === entry.entryId);
+            if (own.length === 0) return { ...entry, presentations: [] };
+            const preferred = own.find(item => item.description) || own[0];
+            return {
+                ...entry,
+                description: entry.description || preferred.description || null,
+                dashboardDescription: preferred.description || null,
+                descriptionEnabled: preferred.descriptionEnabled,
+                presentations: own
+            };
+        });
+    }
+
     mapEntry(row) {
         return {
             entryId: row.entry_id,
@@ -240,7 +276,7 @@ class DatalensRepository {
             values
         );
         return {
-            items: result.rows.map(row => this.mapEntry(row)),
+            items: await this.attachDashboardPresentations(result.rows.map(row => this.mapEntry(row))),
             page: filters.page,
             pageSize: filters.pageSize,
             total: count.rows[0].count
@@ -249,7 +285,9 @@ class DatalensRepository {
 
     async getEntry(entryId) {
         const result = await this.db.query('SELECT * FROM datalens.entries WHERE entry_id = $1', [entryId]);
-        return result.rows[0] ? this.mapEntry(result.rows[0]) : null;
+        if (!result.rows[0]) return null;
+        const [entry] = await this.attachDashboardPresentations([this.mapEntry(result.rows[0])]);
+        return entry;
     }
 
     async getParams(entryId) {
