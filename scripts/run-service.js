@@ -16,7 +16,8 @@ async function getCollector(serviceName) {
         'google-alerts': () => require('../services/google-alerts/GoogleAlertsCollector'),
         'google-updates': () => require('../services/google-updates/GoogleUpdatesCollector'),
         'domains-meta': () => require('../services/domains-meta/DomainsMetaCollector'),
-        'checkhost': () => require('../services/checkhost/CheckHostCollector')
+        'checkhost': () => require('../services/checkhost/CheckHostCollector'),
+        'datalens': () => require('../services/datalens/DatalensCollector')
     };
 
     if (!collectorsMap[serviceName]) {

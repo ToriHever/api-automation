@@ -34,6 +34,14 @@
       "common.topics",
       "common.type_request",
       "common.wordstat_phrases",
+      "datalens.chart_params",
+      "datalens.entries",
+      "datalens.entry_relations",
+      "datalens.entry_versions",
+      "datalens.field_usages",
+      "datalens.fields",
+      "datalens.sync_runs",
+      "datalens.sync_state",
       "ga4.web_vitals",
       "gsc.page_totals_by_period",
       "gsc.search_console",
@@ -173,6 +181,18 @@
     "unreviewed": "presence-only"
   },
   "restrictedObjects": {
+    "datalens.entry_versions": {
+      "mode": "structure-only",
+      "allowExamples": false,
+      "allowValues": false,
+      "valueRestrictedColumns": ["config", "rev_id"]
+    },
+    "datalens.sync_runs": {
+      "mode": "structure-only",
+      "allowExamples": false,
+      "allowValues": false,
+      "valueRestrictedColumns": ["error", "stats"]
+    },
     "reports.ga4_customer_events": {
       "mode": "structure-only",
       "allowExamples": false,

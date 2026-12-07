@@ -1,0 +1,15 @@
+{
+  "orgId": "bpfgjuqo1guku40crb91",
+  "workbookIds": ["quup5u811twmb"],
+  "serviceAccountKeyPath": "/opt/api-automation/tokens/datalens-service-account.json",
+  "apiUrl": "https://api.datalens.tech/rpc",
+  "iamTokenUrl": "https://iam.api.cloud.yandex.net/iam/v1/tokens",
+  "apiVersion": "3",
+  "pageSize": 100,
+  "requestTimeout": 30000,
+  "requestDelayMs": 1100,
+  "retries": 4,
+  "overlapMinutes": 5,
+  "apiHost": "127.0.0.1",
+  "apiPort": 3080
+}
