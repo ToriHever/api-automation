@@ -59,6 +59,17 @@ test('normalizeDetails extracts QL metadata, params, fields and usages', () => {
     assert.equal(result.raw.data.apiToken, '[redacted]');
 });
 
+test('normalizer deduplicates chart parameters by name', () => {
+    const fixture = qlFixture();
+    fixture.data.params = [
+        { name: 'date_from', type: 'date', defaultValue: '2026-01-01' },
+        { name: 'date_from', type: 'date', defaultValue: '2026-01-01' }
+    ];
+    const result = normalizeDetails(fixture);
+    assert.equal(result.params.length, 1);
+    assert.equal(result.params[0].name, 'date_from');
+});
+
 test('normalizers support dataset fields and secret redaction', () => {
     const result = normalizeDetails({
         entryId: 'dataset123456',
