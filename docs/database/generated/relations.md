@@ -3,7 +3,7 @@
 
 > Автоматически сгенерировано. Не редактировать вручную.
 
-Физических внешних ключей между разрешёнными таблицами: 41.
+Физических внешних ключей между разрешёнными таблицами: 47.
 
 | Таблица | Ограничение | Колонки | Ссылается на | ON DELETE | ON UPDATE |
 |---|---|---|---|---|---|
@@ -30,6 +30,12 @@
 | `common.requests` | `fk_type_request` | `type_request_id` | `common.type_request` (`type_request_id`) | NO ACTION | NO ACTION |
 | `common.requests` | `requests_group_id_fkey` | `group_id` | `common.request_groups` (`group_id`) | NO ACTION | NO ACTION |
 | `common.requests` | `requests_topic_id_fkey` | `topic_id` | `common.topics` (`topic_id`) | NO ACTION | NO ACTION |
+| `datalens.chart_params` | `chart_params_entry_id_fkey` | `entry_id` | `datalens.entries` (`entry_id`) | CASCADE | NO ACTION |
+| `datalens.entry_relations` | `entry_relations_related_entry_id_fkey` | `related_entry_id` | `datalens.entries` (`entry_id`) | NO ACTION | NO ACTION |
+| `datalens.entry_relations` | `entry_relations_source_entry_id_fkey` | `source_entry_id` | `datalens.entries` (`entry_id`) | CASCADE | NO ACTION |
+| `datalens.entry_versions` | `entry_versions_entry_id_fkey` | `entry_id` | `datalens.entries` (`entry_id`) | NO ACTION | NO ACTION |
+| `datalens.field_usages` | `field_usages_chart_id_fkey` | `chart_id` | `datalens.entries` (`entry_id`) | CASCADE | NO ACTION |
+| `datalens.fields` | `fields_owner_entry_id_fkey` | `owner_entry_id` | `datalens.entries` (`entry_id`) | CASCADE | NO ACTION |
 | `ga4.web_vitals` | `web_vitals_target_url_fkey` | `target_url` | `common.site_map` (`id`) | NO ACTION | NO ACTION |
 | `gsc.top_queries_by_page` | `top_queries_by_page_group_id_fkey` | `group_id` | `common.request_groups` (`group_id`) | NO ACTION | NO ACTION |
 | `public.jira_issue_links` | `jira_issue_links_source_issue_key_fkey` | `source_issue_key` | `public.jira_issues` (`issue_key`) | CASCADE | NO ACTION |

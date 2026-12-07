@@ -98,5 +98,13 @@
     "retries": 1,
     "description": "IP/Location/AS/ISP-Org по доменам из l7.clients (категория задаётся site_type, по умолчанию 'СМИ') через Check-Host API (check-dns) + ip-api.com. Разовый/ручной запуск.",
     "env_prefix": "CHECKHOST_"
+  },
+  "datalens": {
+    "enabled": false,
+    "priority": 10,
+    "timeout": 1800000,
+    "retries": 4,
+    "description": "Метаданные чартов, датасетов, дашбордов и связей DataLens. Отдельный cron каждые 15 минут и полная сверка ночью; строки данных чартов не собираются.",
+    "env_prefix": "DATALENS_"
   }
 }

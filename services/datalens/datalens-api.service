@@ -1,0 +1,16 @@
+[Unit]
+Description=DataLens metadata read-only API
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/api-automation
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /opt/api-automation/scripts/datalens-api.js
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target
