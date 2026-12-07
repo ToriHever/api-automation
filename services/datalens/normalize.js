@@ -81,12 +81,12 @@ function fieldFromItem(item, source) {
 
 function extractChart(raw) {
     const data = raw.data || {};
-    const params = (Array.isArray(data.params) ? data.params : []).map((param, index) => ({
+    const params = [...new Map((Array.isArray(data.params) ? data.params : []).map((param, index) => ({
         name: param.name,
         type: param.type || null,
         defaultValue: param.defaultValue !== undefined ? param.defaultValue : null,
         position: index
-    })).filter(param => param.name);
+    })).filter(param => param.name).map(param => [param.name, param])).values()];
     const fields = new Map();
     const usages = [];
 
