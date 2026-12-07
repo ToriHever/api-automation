@@ -47,6 +47,8 @@ class DatalensRepository {
     async saveEntry(normalized, syncedAt, { branch = 'saved', versionOnly = false } = {}) {
         const { entry, raw, params, fields, usages } = normalized;
         if (!entry.entryId) throw new Error('Cannot save DataLens entry without entryId');
+        let inserted = false;
+        let changed = true;
         await this.db.query('BEGIN');
         try {
             if (versionOnly) {
@@ -56,8 +58,8 @@ class DatalensRepository {
                     'SELECT content_hash, deleted_at FROM datalens.entries WHERE entry_id = $1',
                     [entry.entryId]
                 );
-                const inserted = previous.rows.length === 0;
-                const changed = inserted || previous.rows[0].content_hash !== entry.contentHash || previous.rows[0].deleted_at;
+                inserted = previous.rows.length === 0;
+                changed = inserted || previous.rows[0].content_hash !== entry.contentHash || Boolean(previous.rows[0].deleted_at);
                 await this.db.query(
                     `INSERT INTO datalens.entries (
                         entry_id, scope, type, workbook_id, collection_id, parent_folder_id,
@@ -120,7 +122,7 @@ class DatalensRepository {
                 }
             }
             await this.db.query('COMMIT');
-            return versionOnly ? { inserted: false, changed: true } : { inserted, changed };
+            return { inserted, changed };
         } catch (error) {
             await this.db.query('ROLLBACK');
             throw error;
@@ -284,7 +286,7 @@ class DatalensRepository {
              FROM datalens.entry_relations r
              JOIN datalens.entries e ON e.entry_id = r.related_entry_id
              WHERE r.source_entry_id = $1
-             UNION ALL
+             UNION
              SELECT r.related_entry_id, r.source_entry_id,
                     CASE r.direction WHEN 'from' THEN 'to' ELSE 'from' END,
                     e.scope, e.type, e.name, e.workbook_id, e.deleted_at

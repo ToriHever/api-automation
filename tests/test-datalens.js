@@ -9,6 +9,7 @@ const {
 const DatalensApiClient = require('../services/datalens/DatalensApiClient');
 const { chartMethod } = require('../services/datalens/DatalensApiClient');
 const { createDatalensApi, integerQuery, stringQuery, safeTokenMatch } = require('../services/datalens/api');
+const DatalensRepository = require('../services/datalens/DatalensRepository');
 const defaults = require('../services/datalens/config.json');
 
 function qlFixture() {
@@ -141,6 +142,28 @@ test('chart method detects QL, Editor and Wizard charts', () => {
     assert.equal(chartMethod({ type: 'table_ql_node' }), 'getQLChart');
     assert.equal(chartMethod({ type: 'editor' }), 'getEditorChart');
     assert.equal(chartMethod({ type: 'table_datalens_node' }), 'getWizardChart');
+});
+
+test('repository saveEntry returns insert and update status without scope errors', async () => {
+    const statements = [];
+    let previousRows = [];
+    const db = {
+        query: async (sql, params) => {
+            statements.push(sql);
+            if (sql.startsWith('SELECT content_hash')) return { rows: previousRows };
+            return { rows: [], rowCount: 0 };
+        }
+    };
+    const repository = new DatalensRepository(db);
+    const normalized = normalizeDetails(qlFixture());
+
+    const inserted = await repository.saveEntry(normalized, new Date());
+    assert.deepEqual(inserted, { inserted: true, changed: true });
+
+    previousRows = [{ content_hash: normalized.entry.contentHash, deleted_at: null }];
+    const unchanged = await repository.saveEntry(normalized, new Date());
+    assert.deepEqual(unchanged, { inserted: false, changed: false });
+    assert.equal(statements.filter(sql => sql === 'COMMIT').length, 2);
 });
 
 test('query and authorization helpers validate input', () => {
