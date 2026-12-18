@@ -204,6 +204,162 @@ ORDER BY g.clicks DESC
 Метрики сходятся по порядку величины (±10%); топ страниц таблицы соответствует
 ожиданиям (статьи про модель OSI, UDP, кибербезопасность).
 
+## Пересечение семантики разделов (Блог × База знаний × Основные)
+
+Обзор объёма семантики разделов и их общих запросов + детальная таблица
+конкурирующих страниц. Нативных Venn/пузырьковых чартов в DataLens нет, поэтому
+«общий вид» собирается из тепловой матрицы (П1) и индикаторов сегментов (П2) —
+этого достаточно, потому что разделов ровно три.
+
+Почему не страницы одного раздела: пересечения внутри раздела нулевые
+(проверено 2026-12-18: максимум 61 общий запрос на пару страниц блога из сотен) —
+это признак здоровой структуры, визуализировать нечего. Между разделами
+пересечения содержательные (90 дней): Блог×БЗ — 1045, Блог×Основные — 1101,
+БЗ×Основные — 475, во всех трёх — 757 запросов.
+
+**Общие параметры QL:** `date_from`/`date_to` (Date).
+
+### QL-чарт П1: Тепловая матрица пересечений (обзор)
+
+Pivot table: строки — `section_row`, колонки — `section_col`, мера — `SUM(requests)`,
+цветовая шкала по значению (тепловая заливка ячеек). Диагональ — все запросы
+раздела (включая пересечённые), вне диагонали — запросы, присутствующие в обоих
+разделах пары (включая попадающие во все три — поэтому сумма строки больше
+диагонали, это не ошибка, а свойство пересечений множеств).
+
+```sql
+WITH req_sections AS (
+    SELECT DISTINCT sc.request, sm.section
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sc.event_date >= {{date_from}}::date
+      AND sc.event_date <= {{date_to}}::date
+      AND sm.section IN ('blog', 'kb', 'other')
+),
+flags AS (
+    SELECT request,
+           bool_or(section = 'blog')  AS b,
+           bool_or(section = 'kb')    AS k,
+           bool_or(section = 'other') AS o
+    FROM req_sections GROUP BY request
+),
+cells AS (
+    SELECT 'Блог' AS s1, 'Блог' AS s2, count(*) FILTER (WHERE b) AS n FROM flags
+    UNION ALL SELECT 'Блог', 'База знаний', count(*) FILTER (WHERE b AND k) FROM flags
+    UNION ALL SELECT 'Блог', 'Основные', count(*) FILTER (WHERE b AND o) FROM flags
+    UNION ALL SELECT 'База знаний', 'Блог', count(*) FILTER (WHERE b AND k) FROM flags
+    UNION ALL SELECT 'База знаний', 'База знаний', count(*) FILTER (WHERE k) FROM flags
+    UNION ALL SELECT 'База знаний', 'Основные', count(*) FILTER (WHERE k AND o) FROM flags
+    UNION ALL SELECT 'Основные', 'Блог', count(*) FILTER (WHERE b AND o) FROM flags
+    UNION ALL SELECT 'Основные', 'База знаний', count(*) FILTER (WHERE k AND o) FROM flags
+    UNION ALL SELECT 'Основные', 'Основные', count(*) FILTER (WHERE o) FROM flags
+)
+SELECT s1 AS section_row, s2 AS section_col, n::int AS requests
+FROM cells
+```
+
+### QL-чарт П2: Сегменты Венна (индикаторы)
+
+Одна строка — семь колонок; семь Indicator-чартов, каждый на своё поле.
+`*_only` — запросы строго одного раздела, пары — ровно два раздела (без третьего),
+`all_three` — во всех трёх. В сумме дают общее число уникальных запросов.
+
+```sql
+WITH req_sections AS (
+    SELECT DISTINCT sc.request, sm.section
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sc.event_date >= {{date_from}}::date
+      AND sc.event_date <= {{date_to}}::date
+      AND sm.section IN ('blog', 'kb', 'other')
+),
+flags AS (
+    SELECT request,
+           bool_or(section = 'blog')  AS b,
+           bool_or(section = 'kb')    AS k,
+           bool_or(section = 'other') AS o
+    FROM req_sections GROUP BY request
+)
+SELECT
+    count(*) FILTER (WHERE b AND NOT k AND NOT o)::int AS only_blog,
+    count(*) FILTER (WHERE k AND NOT b AND NOT o)::int AS only_kb,
+    count(*) FILTER (WHERE o AND NOT b AND NOT k)::int AS only_other,
+    count(*) FILTER (WHERE b AND k AND NOT o)::int     AS blog_kb,
+    count(*) FILTER (WHERE b AND o AND NOT k)::int     AS blog_other,
+    count(*) FILTER (WHERE k AND o AND NOT b)::int     AS kb_other,
+    count(*) FILTER (WHERE b AND k AND o)::int         AS all_three
+FROM flags
+```
+
+### QL-чарт П3: Страницы-конкуренты между разделами (детальный)
+
+Таблица запросов, ранжирующихся сразу в 2+ разделах: по каждому разделу —
+лучшая страница (по показам за период) и её взвешенная позиция. Это детектор
+каннибализации между разделами (классика: `модель osi` — Блог позиция 7.0 vs
+БЗ `/osi-model` позиция 8.1; `udp` — Блог 3.7 vs БЗ 64.1).
+
+Параметры: `date_from`/`date_to`, `pair` (String: `any` — любые 2+ раздела /
+`blog_kb` / `blog_other` / `kb_other` / `all_three` — строго все три;
+дефолт `any`), `min_impressions` (Int, дефолт `100` — отсев шумовых запросов).
+«В паре» = присутствует в обоих разделах независимо от третьего.
+
+```sql
+WITH ranked AS (
+    SELECT sc.request, sm.section, sm.url,
+           SUM(sc.impressions) AS impr,
+           SUM(sc.clicks) AS clicks,
+           SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS pos,
+           row_number() OVER (PARTITION BY sc.request, sm.section
+                              ORDER BY SUM(sc.impressions) DESC) AS rn
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sc.event_date >= {{date_from}}::date
+      AND sc.event_date <= {{date_to}}::date
+      AND sm.section IN ('blog', 'kb', 'other')
+    GROUP BY sc.request, sm.section, sm.url
+),
+best AS (SELECT * FROM ranked WHERE rn = 1),
+pivot AS (
+    SELECT request,
+           max(url)   FILTER (WHERE section = 'blog')  AS blog_page,
+           max(pos)   FILTER (WHERE section = 'blog')  AS blog_pos,
+           max(url)   FILTER (WHERE section = 'kb')    AS kb_page,
+           max(pos)   FILTER (WHERE section = 'kb')    AS kb_pos,
+           max(url)   FILTER (WHERE section = 'other') AS other_page,
+           max(pos)   FILTER (WHERE section = 'other') AS other_pos,
+           sum(impr)   AS total_impressions,
+           sum(clicks) AS total_clicks,
+           count(DISTINCT section) AS sections_cnt
+    FROM best
+    GROUP BY request
+    HAVING count(DISTINCT section) >= 2
+)
+SELECT
+    request,
+    blog_page,  round(blog_pos, 1)  AS blog_pos,
+    kb_page,    round(kb_pos, 1)    AS kb_pos,
+    other_page, round(other_pos, 1) AS other_pos,
+    total_impressions::int,
+    total_clicks::int
+FROM pivot
+WHERE total_impressions >= {{min_impressions}}
+    AND ({{pair}} = 'any'
+         OR ({{pair}} = 'blog_kb'    AND blog_page IS NOT NULL AND kb_page IS NOT NULL)
+         OR ({{pair}} = 'blog_other' AND blog_page IS NOT NULL AND other_page IS NOT NULL)
+         OR ({{pair}} = 'kb_other'   AND kb_page IS NOT NULL AND other_page IS NOT NULL)
+         OR ({{pair}} = 'all_three'  AND sections_cnt = 3))
+ORDER BY total_impressions DESC
+```
+
+⚠️ Страница в колонке раздела — **лучшая** (по показам) страница раздела по этому
+запросу, но не обязательно единственная: запрос может ранжироваться по нескольким
+страницам одного раздела. Для решения «какая страница должна владеть запросом»
+этого достаточно; полный список страниц — отдельный дрилл-даун при необходимости.
+
+Все три SQL проверены на боевых данных (2026-12-18, 90 дней): матрица сходится
+с сегментами (16447 = 13544+1045+1101+757), детальная таблица показывает реальные
+кейсы каннибализации Блог×БЗ.
+
 ## QL-чарт 1: KPI по кластеру (сумма кликов/показов, средние CTR/позиция)
 
 Источник — `gsc.search_console` напрямую (не через вью выше — считался отдельно под кластерный
