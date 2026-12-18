@@ -77,6 +77,133 @@ EXISTS (SELECT 1 FROM common.brand_keywords bk WHERE sc.request ILIKE '%' || bk.
 ```
 Список брендовых слов — таблица `common.brand_keywords`.
 
+## Вкладка «Блог» (раздел сайта `section = 'blog'`)
+
+Отдельная вкладка дашборда, v1: KPI-плитки GSC, график трафика (GA4 vs Метрика),
+таблица страниц с KPI и трафиком. Всё строится на колонке `common.site_map.section`
+(миграция `services/gsc/migrations/2026-12-18_site_map_section.sql`) и функции
+`common.url_section(url)` — она классифицирует URL по пути, оба домена (.ru/.net) и www.
+Для `traffic_organic_landing.page` используем функцию напрямую, а не JOIN на `site_map`:
+часть страниц (свежие дайджесты) есть в трафике, но ещё не попала в `site_map` через
+GSC — при JOIN они потеряются (~1% сессий, но это самые новые страницы блога).
+
+**Общие параметры QL:** `date_from`/`date_to` (Date, общие фильтры даты дашборда),
+`site` (String: `all`/`ru`/`en`, дефолт `all`).
+
+⚠️ **Трафик — только RU, только органика, помесячно.** Источник
+`reports.traffic_organic_landing` (source × engine × page × month, собирается с
+2024-10) не содержит `ddos-guard.net` — у страниц англ. блога колонки трафика будут 0.
+Если вкладка должна показывать трафик и по .net — это отдельная задача на сбор.
+`traffic_daily` (дневной, оба источника) не подходит: он на уровне хоста, без страниц,
+раздел из него не выделить.
+
+### QL-чарт Б1: KPI-плитки GSC блога
+
+Четыре Indicator-чарта с одинаковым SQL, каждый берёт своё поле
+(`clicks` / `impressions` / `ctr` / `avg_position`). CTR — взвешенный
+(`SUM(clicks)/SUM(impressions)`), позиция — взвешенная по показам, как везде в этом файле.
+
+```sql
+SELECT
+    SUM(sc.clicks) AS clicks,
+    SUM(sc.impressions) AS impressions,
+    SUM(sc.clicks)::float / NULLIF(SUM(sc.impressions), 0) AS ctr,
+    SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS avg_position
+FROM gsc.search_console sc
+JOIN common.site_map sm ON sm.id = sc.target_url
+WHERE sm.section = 'blog'
+    AND sc.event_date >= {{date_from}}::date
+    AND sc.event_date <= {{date_to}}::date
+    AND ({{site}} = 'all'
+         OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = {{site}})
+```
+
+### QL-чарт Б2: Трафик блога — две линии (GA4 vs Метрика)
+
+Линейный график: ось X — `month`, линии — `source`, значение — `sessions`.
+Опциональный параметр `engine` (String: `all`/`Google`/`Yandex`/`Other`, дефолт `all`)
+— селектором на дашборде.
+
+```sql
+SELECT
+    l.month,
+    l.source,
+    SUM(l.sessions) AS sessions
+FROM reports.traffic_organic_landing l
+WHERE common.url_section(l.page) = 'blog'
+    AND l.month >= date_trunc('month', {{date_from}}::date)::date
+    AND l.month <= date_trunc('month', {{date_to}}::date)::date
+    AND ({{engine}} = 'all' OR l.engine = {{engine}})
+GROUP BY l.month, l.source
+ORDER BY l.month
+```
+
+Точки — месяцы (дневных данных по страницам нет, см. предупреждение выше), поэтому
+`date_from`/`date_to` округляются до границ месяцев. Фильтр `site` тут не нужен —
+в таблице только RU.
+
+### QL-чарт Б3: Таблица страниц блога — KPI + трафик обеих аналитик
+
+Строка = страница. GSC суммируется за выбранный период, трафик — за полные месяцы,
+покрывающие период (та же логика `date_trunc`, что в Б2). Драйвер таблицы — GSC
+(`LEFT JOIN` трафика): страница без GSC-показов, но с трафиком (редкий хвост свежих
+дайджестов) в таблицу не попадёт — осознанное упрощение v1.
+
+```sql
+WITH gsc AS (
+    SELECT
+        sm.url,
+        SUM(sc.clicks) AS clicks,
+        SUM(sc.impressions) AS impressions,
+        SUM(sc.clicks)::float / NULLIF(SUM(sc.impressions), 0) AS ctr,
+        SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS position
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sm.section = 'blog'
+        AND sc.event_date >= {{date_from}}::date
+        AND sc.event_date <= {{date_to}}::date
+        AND ({{site}} = 'all'
+             OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = {{site}})
+    GROUP BY sm.url
+),
+ga4 AS (
+    SELECT l.page AS url, SUM(l.sessions) AS sessions
+    FROM reports.traffic_organic_landing l
+    WHERE common.url_section(l.page) = 'blog' AND l.source = 'ga4'
+        AND l.month BETWEEN date_trunc('month', {{date_from}}::date)::date
+                        AND date_trunc('month', {{date_to}}::date)::date
+    GROUP BY l.page
+),
+metrika AS (
+    SELECT l.page AS url, SUM(l.sessions) AS sessions
+    FROM reports.traffic_organic_landing l
+    WHERE common.url_section(l.page) = 'blog' AND l.source = 'metrika'
+        AND l.month BETWEEN date_trunc('month', {{date_from}}::date)::date
+                        AND date_trunc('month', {{date_to}}::date)::date
+    GROUP BY l.page
+)
+SELECT
+    g.url,
+    g.clicks,
+    g.impressions,
+    g.ctr,
+    g.position,
+    COALESCE(a.sessions, 0) AS ga4_sessions,
+    COALESCE(m.sessions, 0) AS metrika_sessions
+FROM gsc g
+LEFT JOIN ga4 a ON a.url = g.url
+LEFT JOIN metrika m ON m.url = g.url
+ORDER BY g.clicks DESC
+```
+
+⚠️ При `site = 'en'` колонки `ga4_sessions`/`metrika_sessions` будут нулями (трафика
+.net в базе нет) — это ограничение сбора, не баг чарта.
+
+Все три SQL проверены на боевых данных (2026-12-18): KPI блога за сен–ноя 2026 —
+2386 кликов / 734k показов / CTR 0.33% / позиция 13.16; помесячный трафик GA4 и
+Метрики сходятся по порядку величины (±10%); топ страниц таблицы соответствует
+ожиданиям (статьи про модель OSI, UDP, кибербезопасность).
+
 ## QL-чарт 1: KPI по кластеру (сумма кликов/показов, средние CTR/позиция)
 
 Источник — `gsc.search_console` напрямую (не через вью выше — считался отдельно под кластерный
