@@ -1,0 +1,53 @@
+const fs = require('fs');
+const path = require('path');
+const assert = require('assert');
+const dir = __dirname;
+const summary = require('./report-summary.json');
+const report = fs.readFileSync(path.join(dir, 'annual-seo-report-2026.md'), 'utf8');
+const html = fs.readFileSync(path.join(dir, 'executive-presentation-2026.html'), 'utf8');
+const close = (actual, expected, tolerance = 0.051) => assert(Math.abs(actual - expected) <= tolerance, `${actual} != ${expected}`);
+
+assert.deepStrictEqual(summary.dataChecks.apiErrors, []);
+assert.deepStrictEqual(summary.dataChecks.gscDimensionApiErrors, []);
+assert.strictEqual(summary.traffic.metrika_ru_2026.sessions, 71045);
+assert.strictEqual(summary.traffic.metrika_ru_2025.sessions, 93330);
+assert.strictEqual(summary.traffic.metrika_en_2026.sessions, 27343);
+assert.strictEqual(summary.traffic.metrika_en_2025.sessions, 40958);
+close((summary.traffic.metrika_ru_2026.sessions / summary.traffic.metrika_ru_2025.sessions - 1) * 100, -23.9);
+close((summary.traffic.metrika_en_2026.sessions / summary.traffic.metrika_en_2025.sessions - 1) * 100, -33.2);
+assert.strictEqual(summary.gsc.ru.year2026.clicks, 76908);
+assert.strictEqual(summary.gsc.en.year2026.clicks, 42205);
+assert.strictEqual(summary.gsc.ru.year2026.clicks + summary.gsc.en.year2026.clicks, 119113);
+close(summary.gsc.ru.q4_yoy.clicks_pct, -47.6);
+close(summary.gsc.en.q4_yoy.clicks_pct, -52.5);
+assert.strictEqual(summary.purchases[2026].new_payers_organic, 395);
+assert.strictEqual(summary.purchases[2026].new_payers_total, 1757);
+close(summary.purchases[2026].revenue_organic_rub, 6874340.10, 0.01);
+close(summary.purchases.yoy.new_payers_organic_pct, 5.9);
+close(summary.purchases.yoy.revenue_organic_pct, 6.9);
+close(summary.gscDimensions.ru.q4_yoy.nonbrand_clicks_pct, -48.0);
+close(summary.gscDimensions.en.q4_yoy.brand_clicks_pct, -39.4);
+close(summary.metrikaBehavior.ru_2026.bounce_rate_pct, 17.43);
+close(summary.metrikaBehavior.en_2026.page_depth, 3.14);
+assert.strictEqual(summary.dataChecks.notes, 117);
+assert.strictEqual(summary.dataChecks.googleUpdates, 7);
+assert.strictEqual(summary.dataChecks.topvisorMapping, 6);
+assert(!report.includes('+423,7%') && !report.includes('+185,7%'), 'Stale TopVisor/brand values found');
+
+const headings = [...report.matchAll(/^## (\d+)\./gm)].map(match => Number(match[1]));
+assert.deepStrictEqual(headings, Array.from({ length: 14 }, (_, i) => i + 1), 'The report must contain sections 1–14 in order');
+const slideCount = (html.match(/<section class="slide">/g) || []).length;
+assert.strictEqual(slideCount, 3);
+for (const text of ['+6,9%', '+5,9%', '−23,9%', '−47,6%', '−48,0%', '−39,4%', '01 / 03', '02 / 03', '03 / 03']) assert(html.includes(text), `Missing presentation value: ${text}`);
+for (const file of [...new Set([...report.matchAll(/`([^`]+\.(?:csv|json|js|html))`/g)].map(match => match[1]))]) {
+    if (file === 'blog-post.json') continue;
+    assert(fs.existsSync(path.join(dir, file)), `Missing referenced file: ${file}`);
+}
+const csvLines = name => fs.readFileSync(path.join(dir, name), 'utf8').trim().split(/\r?\n/);
+assert.strictEqual(csvLines('gsc-queries-2026.csv').length - 1, 90034);
+assert.strictEqual(csvLines('gsc-pages-2026.csv').length - 1, 1796);
+assert(csvLines('monthly-traffic.csv')[0].includes('source;site;month'));
+assert(csvLines('q4-query-changes.csv')[0].includes('new_in_q4_comparison') || csvLines('q4-query-changes.csv').slice(1).some(line => line.includes('new_in_q4_comparison')));
+const files = fs.readdirSync(dir);
+for (const file of ['annual-seo-report-2026.md', 'executive-presentation-2026.html', 'report-summary.json']) assert(files.includes(file));
+console.log(JSON.stringify({ status: 'ok', sections: headings.length, slides: slideCount, queryRows: 90034, pageRows: 1796, referencedFilesChecked: true, apiErrors: 0 }, null, 2));

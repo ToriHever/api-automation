@@ -5,7 +5,7 @@
 -- Связь запрос <-> слово — многие-ко-многим (в одном запросе несколько слов,
 -- одно слово встречается во многих запросах), поэтому отдельная связующая таблица.
 --
--- Наполняется/обновляется скриптом scripts/lemmatize-requests.js.
+-- Наполняется/обновляется скриптом scripts/categorization/lemmatize-requests.js.
 -- Безопасно перезапускать.
 
 CREATE SCHEMA IF NOT EXISTS common;
@@ -59,7 +59,7 @@ COMMENT ON COLUMN common.request_groups.lemma_signature IS 'Отсортиров
 COMMENT ON COLUMN common.request_groups.canonical_request IS 'Самый короткий исходный запрос группы — показывается как название группы.';
 
 ALTER TABLE common.requests ADD COLUMN IF NOT EXISTS group_id INTEGER REFERENCES common.request_groups(group_id);
-COMMENT ON COLUMN common.requests.group_id IS 'Группа запроса (common.request_groups) по совпадению набора лемм — проставляется scripts/lemmatize-requests.js.';
+COMMENT ON COLUMN common.requests.group_id IS 'Группа запроса (common.request_groups) по совпадению набора лемм — проставляется scripts/categorization/lemmatize-requests.js.';
 
 CREATE INDEX IF NOT EXISTS idx_requests_group ON common.requests(group_id);
 
@@ -80,10 +80,10 @@ COMMENT ON VIEW common.v_request_groups IS 'Группы запросов с п�
 -- Та же группировка по леммам, но для запросов из GSC (gsc.top_queries_by_page.query) —
 -- переиспользует common.request_words/common.request_groups: если запрос уже
 -- встречался в common.requests, попадёт в ту же группу. Заполняется
--- scripts/lemmatize-gsc-queries.js. У таблицы нет serial id (PK — url+period+query),
+-- scripts/categorization/lemmatize-gsc-queries.js. У таблицы нет serial id (PK — url+period+query),
 -- поэтому group_id проставляется по совпадению текста query, а не по id строки.
 -- Обёрнуто в DO-блок с проверкой to_regclass — этот schema.sql применяется и
--- scripts/lemmatize-requests.js, где gsc.top_queries_by_page может ещё не
+-- scripts/categorization/lemmatize-requests.js, где gsc.top_queries_by_page может ещё не
 -- существовать (её создаёт отдельный gsc-сборщик), иначе ALTER упал бы с
 -- ошибкой "relation does not exist".
 DO $$
@@ -91,6 +91,6 @@ BEGIN
     IF to_regclass('gsc.top_queries_by_page') IS NOT NULL THEN
         ALTER TABLE gsc.top_queries_by_page ADD COLUMN IF NOT EXISTS group_id INTEGER REFERENCES common.request_groups(group_id);
         CREATE INDEX IF NOT EXISTS idx_top_queries_group ON gsc.top_queries_by_page(group_id);
-        COMMENT ON COLUMN gsc.top_queries_by_page.group_id IS 'Группа запроса (common.request_groups) по совпадению набора лемм — проставляется scripts/lemmatize-gsc-queries.js.';
+        COMMENT ON COLUMN gsc.top_queries_by_page.group_id IS 'Группа запроса (common.request_groups) по совпадению набора лемм — проставляется scripts/categorization/lemmatize-gsc-queries.js.';
     END IF;
 END $$;

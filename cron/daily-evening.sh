@@ -12,9 +12,6 @@ echo "🕐 Время запуска: $(date)"
 
 cd "$PROJECT_DIR" || exit 1
 
-# Запуск определенных сервисов вечером (например, менее критичных)
+# Дополнительные сервисы можно запускать вечером (например, менее критичные)
 # node scripts/run-service.js clarity
 # node scripts/run-service.js yandex-metrika
-
-# Или отправка дневного отчета
-node scripts/send-daily-report.js >> logs/system/evening_$(date +%Y%m%d).log 2>&1

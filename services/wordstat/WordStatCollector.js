@@ -523,8 +523,7 @@ class WordStatCollector extends BaseCollector {
     }
 
     /**
-     * Список фраз для проверки — из wordstat.check_list (БД), не из .txt-файлов
-     * (см. миграцию 2026-09-30, scripts/migrate-wordstat-checklist.js).
+     * Список фраз для проверки — из wordstat.check_list (БД), не из .txt-файлов.
      * Порядок сохраняет старое поведение файлов: commercial раньше content
      * (для method='dynamics'; category NULL для 'top' не влияет на сортировку).
      * Очередь (wordstat.collection_queue) сеется один раз за период и

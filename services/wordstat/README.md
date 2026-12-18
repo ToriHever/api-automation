@@ -29,7 +29,6 @@ services/wordstat/
 ├── README.md                  # Этот файл
 └── keywords/
     ├── dynamics_keywords.txt             # legacy, коллектором по умолчанию больше не используется
-    │                                     # (ещё нужен как вход scripts/wordstat-merge-untracked.js)
     └── dynamics_range_keywords.txt       # читается напрямую, см. scripts/wordstat-dynamics-range-daily.js
 ```
 
@@ -37,10 +36,9 @@ services/wordstat/
 см. "Управление списком проверяемых фраз" ниже.
 
 ⚠️ **2026-09-30**: `dynamics_keywords_commercial.txt`, `dynamics_keywords_content.txt`
-и `top_keywords.txt` перенесены в `wordstat.check_list`
-(`scripts/migrate-wordstat-checklist.js`, 1289+3148+48 фраз) и **удалены из
-репозитория** — коллектор их больше не читает, хранить их дальше было бы
-дублирующимся источником правды. Если нужно свериться с историческим
+и `top_keywords.txt` перенесены в `wordstat.check_list` (1289+3148+48 фраз) и
+**удалены из репозитория** — коллектор их больше не читает, хранить их дальше
+было бы дублирующимся источником правды. Если нужно свериться с историческим
 состоянием списков — смотрите git-историю файла до коммита, удалившего их.
 
 ### Почему у dynamics есть category (commercial/content)
@@ -289,13 +287,48 @@ LIMIT 20;
 ## 🛠️ Управление списком проверяемых фраз
 
 ⚠️ **С 2026-09-30 список фраз для `dynamics`/`top` хранится в таблице
-`wordstat.check_list`, не в `.txt`-файлах.** Файлы в `keywords/`
-(`dynamics_keywords_commercial.txt`, `dynamics_keywords_content.txt`,
-`top_keywords.txt`) больше не читаются коллектором — оставлены только как
-архив на случай отката (перенесены один раз скриптом
-`scripts/migrate-wordstat-checklist.js`). `dynamics_range_keywords.txt` не
-переносился — отдельный скрипт `wordstat-dynamics-range-daily.js` всё ещё
+`wordstat.check_list`, не в `.txt`-файлах.** Старые файлы
+`dynamics_keywords_commercial.txt`, `dynamics_keywords_content.txt` и
+`top_keywords.txt` больше не читаются коллектором. `dynamics_range_keywords.txt`
+не переносился — отдельный скрипт `wordstat-dynamics-range-daily.js` всё ещё
 читает его напрямую, не через `check_list`.
+
+### Массовое добавление новых кандидатов
+
+Используйте `scripts/add-wordstat-candidates.js`, когда появился новый
+тематический список фраз, который нужно подготовить к отслеживанию. Это
+многократно используемый инструмент, а не миграция существующих данных. Он:
+
+1. добавляет исходные фразы в `common.requests`, если их там ещё нет;
+2. проверяет, что все фразы лемматизированы и имеют `group_id`;
+3. оставляет только `canonical_request` из каждой группы лемм, чтобы не собирать
+   Wordstat для разных словоформ одного запроса;
+4. добавляет канонические фразы в `wordstat.check_list` с `is_active = false` —
+   автоматический сбор не начинается до отдельной активации.
+
+Входной TXT-файл содержит по одной фразе на строку; пустые строки и строки,
+начинающиеся с `#`, игнорируются. Для `dynamics` обязательно укажите категорию
+`commercial` или `content`:
+
+```bash
+node scripts/add-wordstat-candidates.js services/wordstat/keywords/candidates/2026-09-30_ddos-hosting-protection.txt dynamics commercial
+```
+
+Для `top` категория не указывается:
+
+```bash
+node scripts/add-wordstat-candidates.js путь/к/фразам.txt top
+```
+
+Если скрипт сообщает, что часть фраз не лемматизирована, запустите
+`services/lemmatizer/app.py`, затем `node scripts/categorization/lemmatize-requests.js` и
+повторите команду добавления. Повторный запуск безопасен: существующие фразы и
+записи `check_list` не дублируются.
+
+После проверки кандидатов активируйте нужные фразы SQL-примерами ниже. Новые
+фразы попадут в очередь только на новый период сбора.
+
+### Добавление и активация отдельных фраз
 
 ```sql
 -- Добавить/включить фразу

@@ -5,7 +5,7 @@
 // Порядок:
 //   1. Фразы из .txt-файла вставляются в common.requests (если их там ещё нет).
 //   2. Проверяется, что ВСЕ они уже лемматизированы (есть group_id) — если нет,
-//      скрипт останавливается и просит сначала прогнать scripts/lemmatize-requests.js
+//      скрипт останавливается и просит сначала прогнать scripts/categorization/lemmatize-requests.js
 //      (требует запущенный python services/lemmatizer/app.py).
 //   3. Из групп лемм этих фраз берётся ТОЛЬКО canonical_request (самый короткий
 //      вариант в группе) — то есть разные словоформы одного смысла схлопываются
@@ -89,7 +89,7 @@ async function main() {
             if (notLemmatized.length > 10) console.error(`   ...и ещё ${notLemmatized.length - 10}`);
             console.error('\nСначала прогоните:');
             console.error('  python services/lemmatizer/app.py   (в отдельном терминале)');
-            console.error('  node scripts/lemmatize-requests.js');
+            console.error('  node scripts/categorization/lemmatize-requests.js');
             console.error('Потом запустите этот скрипт заново — он идемпотентен.');
             process.exit(1);
         }

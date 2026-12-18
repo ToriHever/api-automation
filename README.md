@@ -52,11 +52,7 @@
 │       └── 📄 schema.sql
 │
 ├── 📁 scripts/                         # Исполняемые скрипты
-│   ├── 📄 run-all.js                   # Запуск всех коллекторов
-│   ├── 📄 run-service.js               # Запуск конкретного сервиса
-│   ├── 📄 health-check.js              # Проверка состояния системы
-│   ├── 📄 migrate-db.js                # Миграции БД
-│   └── 📄 send-daily-report.js         # Отправка дневного отчета
+│   └── 📄 run-service.js               # Запуск коллекторов
 │
 ├── 📁 cron/                            # Скрипты для автоматизации
 │   ├── 📄 daily-morning.sh             # Утренний запуск (08:00)
@@ -198,7 +194,6 @@ node utils/debug-universal.js topvisor 2025-09-10
 
 # Мониторинг
 npm run dashboard
-npm run health-check
 
 # Отправка отчета
 npm run report:daily

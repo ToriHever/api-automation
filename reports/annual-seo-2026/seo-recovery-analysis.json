@@ -1,0 +1,389 @@
+{
+  "generatedAt": "2026-12-15T14:12:23.416Z",
+  "sourceErrors": [],
+  "articles": [
+    {
+      "page": "/blog/kiberbezopasnost",
+      "published": "2026-10-29",
+      "beforeStart": "2026-10-01",
+      "beforeEnd": "2026-10-28",
+      "afterStart": "2026-10-29",
+      "afterEnd": "2026-11-25",
+      "beforeDays": 28,
+      "afterDays": 28,
+      "before_clicks_per_day": 3.9286,
+      "after_clicks_per_day": 3.8929,
+      "clicks_change_pct": -0.91,
+      "before_impressions_per_day": 1190.6429,
+      "after_impressions_per_day": 636.7143,
+      "impressions_change_pct": -46.52,
+      "before_ctr_pct": 0.33,
+      "after_ctr_pct": 0.6114,
+      "ctr_change_pp": 0.2814,
+      "before_position": 6.7994,
+      "after_position": 6.9362,
+      "position_change": 0.14,
+      "before": {
+        "clicks": 110,
+        "impressions": 33338,
+        "ctr_pct": 0.33,
+        "avg_position": 6.7994
+      },
+      "after": {
+        "clicks": 109,
+        "impressions": 17828,
+        "ctr_pct": 0.6114,
+        "avg_position": 6.9362
+      }
+    },
+    {
+      "page": "/blog/zashita-ot-ddos-atak-besplatno-chto-mozhet-predlozhit-rynok",
+      "published": "2026-11-06",
+      "beforeStart": "2026-10-09",
+      "beforeEnd": "2026-11-05",
+      "afterStart": "2026-11-06",
+      "afterEnd": "2026-12-03",
+      "beforeDays": 28,
+      "afterDays": 28,
+      "before_clicks_per_day": 0.5357,
+      "after_clicks_per_day": 1.0357,
+      "clicks_change_pct": 93.33,
+      "before_impressions_per_day": 16.5,
+      "after_impressions_per_day": 21.9286,
+      "impressions_change_pct": 32.9,
+      "before_ctr_pct": 3.2468,
+      "after_ctr_pct": 4.7231,
+      "ctr_change_pp": 1.4763,
+      "before_position": 5.7727,
+      "after_position": 4.3176,
+      "position_change": -1.46,
+      "before": {
+        "clicks": 15,
+        "impressions": 462,
+        "ctr_pct": 3.2468,
+        "avg_position": 5.7727
+      },
+      "after": {
+        "clicks": 29,
+        "impressions": 614,
+        "ctr_pct": 4.7231,
+        "avg_position": 4.3176
+      }
+    },
+    {
+      "page": "/blog/stoimost-zashchiti-ot-ddos-atak",
+      "published": "2026-11-06",
+      "beforeStart": "2026-10-09",
+      "beforeEnd": "2026-11-05",
+      "afterStart": "2026-11-06",
+      "afterEnd": "2026-12-03",
+      "beforeDays": 28,
+      "afterDays": 28,
+      "before_clicks_per_day": 0.3929,
+      "after_clicks_per_day": 1.0714,
+      "clicks_change_pct": 172.73,
+      "before_impressions_per_day": 16.1786,
+      "after_impressions_per_day": 24.7143,
+      "impressions_change_pct": 52.76,
+      "before_ctr_pct": 2.4283,
+      "after_ctr_pct": 4.3353,
+      "ctr_change_pp": 1.907,
+      "before_position": 8.9117,
+      "after_position": 6.396,
+      "position_change": -2.52,
+      "before": {
+        "clicks": 11,
+        "impressions": 453,
+        "ctr_pct": 2.4283,
+        "avg_position": 8.9117
+      },
+      "after": {
+        "clicks": 30,
+        "impressions": 692,
+        "ctr_pct": 4.3353,
+        "avg_position": 6.396
+      }
+    },
+    {
+      "page": "/blog/chto-delat-pri-ddos-atake",
+      "published": "2026-11-11",
+      "beforeStart": "2026-10-14",
+      "beforeEnd": "2026-11-10",
+      "afterStart": "2026-11-11",
+      "afterEnd": "2026-12-08",
+      "beforeDays": 28,
+      "afterDays": 28,
+      "before_clicks_per_day": 0.75,
+      "after_clicks_per_day": 1.2143,
+      "clicks_change_pct": 61.9,
+      "before_impressions_per_day": 70.7857,
+      "after_impressions_per_day": 102.8929,
+      "impressions_change_pct": 45.36,
+      "before_ctr_pct": 1.0595,
+      "after_ctr_pct": 1.1801,
+      "ctr_change_pp": 0.1206,
+      "before_position": 5.4879,
+      "after_position": 4.2687,
+      "position_change": -1.22,
+      "before": {
+        "clicks": 21,
+        "impressions": 1982,
+        "ctr_pct": 1.0595,
+        "avg_position": 5.4879
+      },
+      "after": {
+        "clicks": 34,
+        "impressions": 2881,
+        "ctr_pct": 1.1801,
+        "avg_position": 4.2687
+      }
+    },
+    {
+      "page": "/blog/dns-server",
+      "published": "2026-11-23",
+      "beforeStart": "2026-10-26",
+      "beforeEnd": "2026-11-22",
+      "afterStart": "2026-11-23",
+      "afterEnd": "2026-12-12",
+      "beforeDays": 28,
+      "afterDays": 20,
+      "before_clicks_per_day": 0.9643,
+      "after_clicks_per_day": 0.45,
+      "clicks_change_pct": -53.33,
+      "before_impressions_per_day": 208.1786,
+      "after_impressions_per_day": 213.1,
+      "impressions_change_pct": 2.36,
+      "before_ctr_pct": 0.4632,
+      "after_ctr_pct": 0.2112,
+      "ctr_change_pp": -0.252,
+      "before_position": 8.7723,
+      "after_position": 7.8099,
+      "position_change": -0.96,
+      "before": {
+        "clicks": 27,
+        "impressions": 5829,
+        "ctr_pct": 0.4632,
+        "avg_position": 8.7723
+      },
+      "after": {
+        "clicks": 9,
+        "impressions": 4262,
+        "ctr_pct": 0.2112,
+        "avg_position": 7.8099
+      }
+    }
+  ],
+  "recovery": [
+    {
+      "group": "blog",
+      "metric": "impressions_per_day",
+      "jan": 22319.129,
+      "nov": 13500.5667,
+      "dec": 10935.1667,
+      "decline_to_nov": 8818.5624,
+      "decline_pct": -39.51,
+      "dec_vs_nov_pct": -19,
+      "recovery_of_decline_pct": -29.09
+    },
+    {
+      "group": "blog",
+      "metric": "clicks_per_day",
+      "jan": 134.1935,
+      "nov": 75.5333,
+      "dec": 33.4167,
+      "decline_to_nov": 58.6602,
+      "decline_pct": -43.71,
+      "dec_vs_nov_pct": -55.76,
+      "recovery_of_decline_pct": -71.8
+    },
+    {
+      "group": "total",
+      "metric": "impressions_per_day",
+      "jan": 49238.0968,
+      "nov": 24963.3,
+      "dec": 25646.75,
+      "decline_to_nov": 24274.7968,
+      "decline_pct": -49.3,
+      "dec_vs_nov_pct": 2.74,
+      "recovery_of_decline_pct": 2.82
+    },
+    {
+      "group": "total",
+      "metric": "clicks_per_day",
+      "jan": 390.4194,
+      "nov": 303.2333,
+      "dec": 226.8333,
+      "decline_to_nov": 87.186,
+      "decline_pct": -22.33,
+      "dec_vs_nov_pct": -25.2,
+      "recovery_of_decline_pct": -87.63
+    }
+  ],
+  "monthlyCombined": [
+    {
+      "month": "2026-01",
+      "group": "main",
+      "days": 31,
+      "clicks": 4514,
+      "impressions": 258789,
+      "ctr_pct": 1.7443,
+      "avg_position": 0,
+      "clicks_per_day": 145.6129,
+      "impressions_per_day": 8348.0323
+    },
+    {
+      "month": "2026-01",
+      "group": "knowledge",
+      "days": 31,
+      "clicks": 3429,
+      "impressions": 575699,
+      "ctr_pct": 0.5956,
+      "avg_position": 0,
+      "clicks_per_day": 110.6129,
+      "impressions_per_day": 18570.9355
+    },
+    {
+      "month": "2026-01",
+      "group": "blog",
+      "days": 31,
+      "clicks": 4160,
+      "impressions": 691893,
+      "ctr_pct": 0.6012,
+      "avg_position": 0,
+      "clicks_per_day": 134.1935,
+      "impressions_per_day": 22319.129
+    },
+    {
+      "month": "2026-09",
+      "group": "main",
+      "days": 30,
+      "clicks": 4597,
+      "impressions": 194483,
+      "ctr_pct": 2.3637,
+      "avg_position": 0,
+      "clicks_per_day": 153.2333,
+      "impressions_per_day": 6482.7667
+    },
+    {
+      "month": "2026-09",
+      "group": "knowledge",
+      "days": 30,
+      "clicks": 1645,
+      "impressions": 276668,
+      "ctr_pct": 0.5946,
+      "avg_position": 0,
+      "clicks_per_day": 54.8333,
+      "impressions_per_day": 9222.2667
+    },
+    {
+      "month": "2026-09",
+      "group": "blog",
+      "days": 30,
+      "clicks": 2142,
+      "impressions": 485328,
+      "ctr_pct": 0.4414,
+      "avg_position": 0,
+      "clicks_per_day": 71.4,
+      "impressions_per_day": 16177.6
+    },
+    {
+      "month": "2026-10",
+      "group": "main",
+      "days": 31,
+      "clicks": 5770,
+      "impressions": 202722,
+      "ctr_pct": 2.8463,
+      "avg_position": 0,
+      "clicks_per_day": 186.129,
+      "impressions_per_day": 6539.4194
+    },
+    {
+      "month": "2026-10",
+      "group": "knowledge",
+      "days": 31,
+      "clicks": 1268,
+      "impressions": 182365,
+      "ctr_pct": 0.6953,
+      "avg_position": 0,
+      "clicks_per_day": 40.9032,
+      "impressions_per_day": 5882.7419
+    },
+    {
+      "month": "2026-10",
+      "group": "blog",
+      "days": 31,
+      "clicks": 2121,
+      "impressions": 600222,
+      "ctr_pct": 0.3534,
+      "avg_position": 0,
+      "clicks_per_day": 68.4194,
+      "impressions_per_day": 19362
+    },
+    {
+      "month": "2026-11",
+      "group": "main",
+      "days": 30,
+      "clicks": 5529,
+      "impressions": 186542,
+      "ctr_pct": 2.9639,
+      "avg_position": 0,
+      "clicks_per_day": 184.3,
+      "impressions_per_day": 6218.0667
+    },
+    {
+      "month": "2026-11",
+      "group": "knowledge",
+      "days": 30,
+      "clicks": 1302,
+      "impressions": 157340,
+      "ctr_pct": 0.8275,
+      "avg_position": 0,
+      "clicks_per_day": 43.4,
+      "impressions_per_day": 5244.6667
+    },
+    {
+      "month": "2026-11",
+      "group": "blog",
+      "days": 30,
+      "clicks": 2266,
+      "impressions": 405017,
+      "ctr_pct": 0.5595,
+      "avg_position": 0,
+      "clicks_per_day": 75.5333,
+      "impressions_per_day": 13500.5667
+    },
+    {
+      "month": "2026-12",
+      "group": "main",
+      "days": 12,
+      "clicks": 1836,
+      "impressions": 88904,
+      "ctr_pct": 2.0651,
+      "avg_position": 0,
+      "clicks_per_day": 153,
+      "impressions_per_day": 7408.6667
+    },
+    {
+      "month": "2026-12",
+      "group": "knowledge",
+      "days": 12,
+      "clicks": 485,
+      "impressions": 87635,
+      "ctr_pct": 0.5534,
+      "avg_position": 0,
+      "clicks_per_day": 40.4167,
+      "impressions_per_day": 7302.9167
+    },
+    {
+      "month": "2026-12",
+      "group": "blog",
+      "days": 12,
+      "clicks": 401,
+      "impressions": 131222,
+      "ctr_pct": 0.3056,
+      "avg_position": 0,
+      "clicks_per_day": 33.4167,
+      "impressions_per_day": 10935.1667
+    }
+  ]
+}

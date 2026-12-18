@@ -1,4 +1,4 @@
-# Список URL для scripts/gsc-top-queries-by-url.js
+# Исторический список URL для сравнения периодов 2025-H1 и 2026-H1
 # Один URL на строку, схлопнуто с 97 (дубли + расхождение по слэшу) до 40 уникальных
 
 https://ddos-guard.ru/technologies/waf

@@ -14,7 +14,7 @@
 1. **Python-сервис** (`app.py`) — HTTP-обёртка над `pymorphy3`, отдаёт лемму
    по слову. Работает отдельно от основного Node.js-проекта, т.к. библиотек
    лемматизации русского языка уровня pymorphy в экосистеме Node нет.
-2. **Node-скрипт** (`scripts/lemmatize-requests.js`) — читает
+2. **Node-скрипт** (`scripts/categorization/lemmatize-requests.js`) — читает
    `common.requests`, токенизирует текст запроса на слова, зовёт Python-сервис
    только для новых (ещё не встречавшихся) слов, пишет результат в БД и
    группирует запросы по совпадению набора лемм.
@@ -29,9 +29,9 @@ services/lemmatizer/
 └── README.md            # Этот файл
 ```
 
-Сам скрипт запуска — `scripts/lemmatize-requests.js` (в корне проекта, как и
-остальные скрипты). Для CSV-файлов без БД есть отдельный
-`scripts/lemmatize_file.py` — см. раздел «Лемматизация файла без БД».
+Скрипты запуска находятся в `scripts/categorization/`. Их описание и команды —
+в `scripts/categorization/README.md`. Для CSV-файлов без БД есть отдельный
+`scripts/categorization/lemmatize_file.py` — см. раздел «Лемматизация файла без БД».
 
 ## 🔑 Настройка
 
@@ -74,7 +74,7 @@ npm run lemmatize
 семантического ядра) подхватит только новые запросы, не трогая уже
 обработанные.
 
-## 📄 Лемматизация файла без БД (`scripts/lemmatize_file.py`)
+## 📄 Лемматизация файла без БД (`scripts/categorization/lemmatize_file.py`)
 
 Автономный скрипт: берёт CSV со списком фраз и добавляет колонки с леммами.
 Не использует БД, Flask-сервис и сеть — только `pymorphy3` из venv. Подходит
@@ -85,9 +85,9 @@ npm run lemmatize
 # один раз: pandas в venv сервиса (pymorphy3 там уже есть)
 services/lemmatizer/venv/bin/pip install pandas
 
-services/lemmatizer/venv/bin/python scripts/lemmatize_file.py файл.csv
-services/lemmatizer/venv/bin/python scripts/lemmatize_file.py файл.csv --col query   # другое имя колонки
-services/lemmatizer/venv/bin/python scripts/lemmatize_file.py файл.csv --sep ";"      # CSV из русского Excel
+services/lemmatizer/venv/bin/python scripts/categorization/lemmatize_file.py файл.csv
+services/lemmatizer/venv/bin/python scripts/categorization/lemmatize_file.py файл.csv --col query   # другое имя колонки
+services/lemmatizer/venv/bin/python scripts/categorization/lemmatize_file.py файл.csv --sep ";"      # CSV из русского Excel
 ```
 
 - Вход: CSV в UTF-8 с колонкой `request` (имя — через `--col`), разделитель по
@@ -101,7 +101,7 @@ services/lemmatizer/venv/bin/python scripts/lemmatize_file.py файл.csv --sep
   либо запускайте с `--sep ";"`, либо сохраняйте через Google Таблицы.
 - Нужна кодировка UTF-8; для cp1251 пересохраните файл.
 
-Рядом лежит `scripts/cluster_requests_local.py` — локальная кластеризация
+Рядом лежит `scripts/categorization/cluster_requests_local.py` — локальная кластеризация
 фраз (TF-IDF + KMeans, `pip install scikit-learn pandas`).
 
 ## 🗄️ Структура БД
@@ -186,7 +186,7 @@ WHERE r.group_id = (SELECT group_id FROM common.request_groups WHERE canonical_r
 Исправлено (разбито на два последовательных запроса) в коммите
 `fix(lemmatizer): исправить группировку запросов по леммам`. Если у вас
 такое всё ещё происходит — проверьте, что подтянут актуальный
-`scripts/lemmatize-requests.js`.
+`scripts/categorization/lemmatize-requests.js`.
 
 ### Часть запросов не разбирается ни на слова, ни на группы
 Ожидаемо для пустых запросов или запросов без букв (только цифры/спецсимволы,

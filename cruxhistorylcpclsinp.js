@@ -1,4 +1,4 @@
-// scripts/crux-history-lcp-cls-inp.js
+// cruxhistorylcpclsinp.js
 // Разовый скрипт для тикета: тянет из Chrome UX Report (CrUX) History API
 // динамику LCP/CLS/INP по датам для конкретных URL.
 //
@@ -15,7 +15,7 @@
 //   CRUX_API_KEY=your_google_api_key
 //
 // Запуск:
-//   node scripts/crux-history-lcp-cls-inp.js https://example.com/page1 https://example.com/page2
+//   node cruxhistorylcpclsinp.js https://example.com/page1 https://example.com/page2
 //
 // Результат выводится в консоль и сохраняется в
 //   scripts/output/crux-history_<timestamp>.csv
@@ -75,7 +75,7 @@ async function main() {
 
     const urls = process.argv.slice(2);
     if (urls.length === 0) {
-        console.error('Использование: node scripts/crux-history-lcp-cls-inp.js <url1> [url2] ...');
+        console.error('Использование: node cruxhistorylcpclsinp.js <url1> [url2] ...');
         process.exit(1);
     }
 

@@ -1,0 +1,3309 @@
+{
+  "generatedAt": "2026-12-16T12:36:23.809Z",
+  "fixedNonbrandPairs": [
+    {
+      "label": "jan_nov",
+      "group": "main",
+      "pairs": 778,
+      "before": {
+        "clicks": 226,
+        "impressions": 32976,
+        "ctr_pct": 0.6853,
+        "position": 10.8741
+      },
+      "after": {
+        "clicks": 234,
+        "impressions": 17942,
+        "ctr_pct": 1.3042,
+        "position": 9.0127
+      },
+      "clicks_change_pct": 3.54,
+      "impressions_change_pct": -45.59,
+      "ctr_change_pp": 0.6189,
+      "position_change": -1.8614,
+      "all_before": {
+        "clicks": 253,
+        "impressions": 43492,
+        "ctr_pct": 0.5817,
+        "position": 12.2854
+      },
+      "all_after": {
+        "clicks": 531,
+        "impressions": 23925,
+        "ctr_pct": 2.2194,
+        "position": 11.4286
+      },
+      "lost_pairs": 1350,
+      "lost": {
+        "clicks": 27,
+        "impressions": 10516,
+        "ctr_pct": 0.2568,
+        "position": 16.711
+      },
+      "added_pairs": 1400,
+      "added": {
+        "clicks": 297,
+        "impressions": 5983,
+        "ctr_pct": 4.9641,
+        "position": 18.6736
+      }
+    },
+    {
+      "label": "aug_dec_yoy",
+      "group": "main",
+      "pairs": 1619,
+      "before": {
+        "clicks": 792,
+        "impressions": 215432,
+        "ctr_pct": 0.3676,
+        "position": 9.2059
+      },
+      "after": {
+        "clicks": 799,
+        "impressions": 85879,
+        "ctr_pct": 0.9304,
+        "position": 9.695
+      },
+      "clicks_change_pct": 0.88,
+      "impressions_change_pct": -60.14,
+      "ctr_change_pp": 0.5628,
+      "position_change": 0.4891,
+      "all_before": {
+        "clicks": 843,
+        "impressions": 336837,
+        "ctr_pct": 0.2503,
+        "position": 9.5387
+      },
+      "all_after": {
+        "clicks": 1520,
+        "impressions": 103972,
+        "ctr_pct": 1.4619,
+        "position": 11.48
+      },
+      "lost_pairs": 5594,
+      "lost": {
+        "clicks": 51,
+        "impressions": 121405,
+        "ctr_pct": 0.042,
+        "position": 10.1294
+      },
+      "added_pairs": 3338,
+      "added": {
+        "clicks": 721,
+        "impressions": 18093,
+        "ctr_pct": 3.985,
+        "position": 19.9522
+      }
+    }
+  ],
+  "fixedPairPages": {
+    "jan_nov": [
+      {
+        "page": "/migration",
+        "before": {
+          "clicks": 18,
+          "impressions": 1097,
+          "ctr_pct": 1.6408,
+          "position": 6.6773
+        },
+        "after": {
+          "clicks": 56,
+          "impressions": 836,
+          "ctr_pct": 6.6986,
+          "position": 4.3278
+        },
+        "clicks_change_pct": 211.11,
+        "impressions_change_pct": -23.79,
+        "ctr_change_pp": 5.0578,
+        "position_change": -2.3495,
+        "click_delta": 38,
+        "impression_delta": -261
+      },
+      {
+        "page": "/web-protection",
+        "before": {
+          "clicks": 2,
+          "impressions": 2700,
+          "ctr_pct": 0.0741,
+          "position": 20.7685
+        },
+        "after": {
+          "clicks": 16,
+          "impressions": 1213,
+          "ctr_pct": 1.319,
+          "position": 15.6579
+        },
+        "clicks_change_pct": 700,
+        "impressions_change_pct": -55.07,
+        "ctr_change_pp": 1.2449,
+        "position_change": -5.1106,
+        "click_delta": 14,
+        "impression_delta": -1487
+      },
+      {
+        "page": "/hosting",
+        "before": {
+          "clicks": 5,
+          "impressions": 2554,
+          "ctr_pct": 0.1958,
+          "position": 2.2557
+        },
+        "after": {
+          "clicks": 10,
+          "impressions": 1815,
+          "ctr_pct": 0.551,
+          "position": 2.2645
+        },
+        "clicks_change_pct": 100,
+        "impressions_change_pct": -28.94,
+        "ctr_change_pp": 0.3552,
+        "position_change": 0.0088,
+        "click_delta": 5,
+        "impression_delta": -739
+      },
+      {
+        "page": "/server",
+        "before": {
+          "clicks": 3,
+          "impressions": 804,
+          "ctr_pct": 0.3731,
+          "position": 12.2998
+        },
+        "after": {
+          "clicks": 7,
+          "impressions": 601,
+          "ctr_pct": 1.1647,
+          "position": 12.5973
+        },
+        "clicks_change_pct": 133.33,
+        "impressions_change_pct": -25.25,
+        "ctr_change_pp": 0.7916,
+        "position_change": 0.2975,
+        "click_delta": 4,
+        "impression_delta": -203
+      },
+      {
+        "page": "/bot-mitigation",
+        "before": {
+          "clicks": 0,
+          "impressions": 1111,
+          "ctr_pct": 0,
+          "position": 18.2079
+        },
+        "after": {
+          "clicks": 2,
+          "impressions": 307,
+          "ctr_pct": 0.6515,
+          "position": 11.3844
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -72.37,
+        "ctr_change_pp": 0.6515,
+        "position_change": -6.8235,
+        "click_delta": 2,
+        "impression_delta": -804
+      },
+      {
+        "page": "/case-studies/alternativa-cloudflare-dlya-onlajn-apteki",
+        "before": {
+          "clicks": 0,
+          "impressions": 136,
+          "ctr_pct": 0,
+          "position": 32.8456
+        },
+        "after": {
+          "clicks": 2,
+          "impressions": 31,
+          "ctr_pct": 6.4516,
+          "position": 8.5806
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -77.21,
+        "ctr_change_pp": 6.4516,
+        "position_change": -24.265,
+        "click_delta": 2,
+        "impression_delta": -105
+      },
+      {
+        "page": "/about-us",
+        "before": {
+          "clicks": 0,
+          "impressions": 31,
+          "ctr_pct": 0,
+          "position": 3.129
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 72,
+          "ctr_pct": 1.3889,
+          "position": 26.8611
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 132.26,
+        "ctr_change_pp": 1.3889,
+        "position_change": 23.7321,
+        "click_delta": 1,
+        "impression_delta": 41
+      },
+      {
+        "page": "/case-studies/firstvds",
+        "before": {
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 4
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 182,
+          "ctr_pct": 0.5495,
+          "position": 8.6429
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 9000,
+        "ctr_change_pp": 0.5495,
+        "position_change": 4.6429,
+        "click_delta": 1,
+        "impression_delta": 180
+      },
+      {
+        "page": "/security-audit/vulnerability-management",
+        "before": {
+          "clicks": 0,
+          "impressions": 58,
+          "ctr_pct": 0,
+          "position": 20.1552
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 42,
+          "ctr_pct": 2.381,
+          "position": 13.0476
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -27.59,
+        "ctr_change_pp": 2.381,
+        "position_change": -7.1076,
+        "click_delta": 1,
+        "impression_delta": -16
+      },
+      {
+        "page": "/security-audit",
+        "before": {
+          "clicks": 1,
+          "impressions": 145,
+          "ctr_pct": 0.6897,
+          "position": 28.0138
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 79,
+          "ctr_pct": 1.2658,
+          "position": 28.8228
+        },
+        "clicks_change_pct": 0,
+        "impressions_change_pct": -45.52,
+        "ctr_change_pp": 0.5761,
+        "position_change": 0.809,
+        "click_delta": 0,
+        "impression_delta": -66
+      },
+      {
+        "page": "/partnership",
+        "before": {
+          "clicks": 0,
+          "impressions": 12,
+          "ctr_pct": 0,
+          "position": 38.0833
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 18.3333
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -75,
+        "ctr_change_pp": 0,
+        "position_change": -19.75,
+        "click_delta": 0,
+        "impression_delta": -9
+      },
+      {
+        "page": "/case-studies/agrosignal",
+        "before": {
+          "clicks": 0,
+          "impressions": 59,
+          "ctr_pct": 0,
+          "position": 7.7627
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 329,
+          "ctr_pct": 0,
+          "position": 5.997
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 457.63,
+        "ctr_change_pp": 0,
+        "position_change": -1.7657,
+        "click_delta": 0,
+        "impression_delta": 270
+      },
+      {
+        "page": "/case-studies/sofi-i-partnery",
+        "before": {
+          "clicks": 0,
+          "impressions": 19,
+          "ctr_pct": 0,
+          "position": 6.8421
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 24,
+          "ctr_pct": 0,
+          "position": 6.7917
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 26.32,
+        "ctr_change_pp": 0,
+        "position_change": -0.0504,
+        "click_delta": 0,
+        "impression_delta": 5
+      },
+      {
+        "page": "/presentations",
+        "before": {
+          "clicks": 1,
+          "impressions": 16,
+          "ctr_pct": 6.25,
+          "position": 11.875
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 28,
+          "ctr_pct": 0,
+          "position": 2.0714
+        },
+        "clicks_change_pct": -100,
+        "impressions_change_pct": 75,
+        "ctr_change_pp": -6.25,
+        "position_change": -9.8036,
+        "click_delta": -1,
+        "impression_delta": 12
+      },
+      {
+        "page": "/network-protection",
+        "before": {
+          "clicks": 1,
+          "impressions": 221,
+          "ctr_pct": 0.4525,
+          "position": 2.7376
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 258,
+          "ctr_pct": 0,
+          "position": 9.4806
+        },
+        "clicks_change_pct": -100,
+        "impressions_change_pct": 16.74,
+        "ctr_change_pp": -0.4525,
+        "position_change": 6.743,
+        "click_delta": -1,
+        "impression_delta": 37
+      },
+      {
+        "page": "/waf",
+        "before": {
+          "clicks": 6,
+          "impressions": 1051,
+          "ctr_pct": 0.5709,
+          "position": 11.627
+        },
+        "after": {
+          "clicks": 4,
+          "impressions": 395,
+          "ctr_pct": 1.0127,
+          "position": 12.4962
+        },
+        "clicks_change_pct": -33.33,
+        "impressions_change_pct": -62.42,
+        "ctr_change_pp": 0.4418,
+        "position_change": 0.8692,
+        "click_delta": -2,
+        "impression_delta": -656
+      },
+      {
+        "page": "/vds-vps",
+        "before": {
+          "clicks": 15,
+          "impressions": 7090,
+          "ctr_pct": 0.2116,
+          "position": 14.7518
+        },
+        "after": {
+          "clicks": 10,
+          "impressions": 1624,
+          "ctr_pct": 0.6158,
+          "position": 30.4421
+        },
+        "clicks_change_pct": -33.33,
+        "impressions_change_pct": -77.09,
+        "ctr_change_pp": 0.4042,
+        "position_change": 15.6903,
+        "click_delta": -5,
+        "impression_delta": -5466
+      },
+      {
+        "page": "/",
+        "before": {
+          "clicks": 174,
+          "impressions": 15870,
+          "ctr_pct": 1.0964,
+          "position": 8.2452
+        },
+        "after": {
+          "clicks": 123,
+          "impressions": 10103,
+          "ctr_pct": 1.2175,
+          "position": 5.7657
+        },
+        "clicks_change_pct": -29.31,
+        "impressions_change_pct": -36.34,
+        "ctr_change_pp": 0.1211,
+        "position_change": -2.4795,
+        "click_delta": -51,
+        "impression_delta": -5767
+      }
+    ],
+    "aug_dec_yoy": [
+      {
+        "page": "/migration",
+        "before": {
+          "clicks": 34,
+          "impressions": 4672,
+          "ctr_pct": 0.7277,
+          "position": 7.0068
+        },
+        "after": {
+          "clicks": 167,
+          "impressions": 3930,
+          "ctr_pct": 4.2494,
+          "position": 3.912
+        },
+        "clicks_change_pct": 391.18,
+        "impressions_change_pct": -15.88,
+        "ctr_change_pp": 3.5217,
+        "position_change": -3.0948,
+        "click_delta": 133,
+        "impression_delta": -742
+      },
+      {
+        "page": "/web-protection",
+        "before": {
+          "clicks": 25,
+          "impressions": 45747,
+          "ctr_pct": 0.0546,
+          "position": 6.5491
+        },
+        "after": {
+          "clicks": 41,
+          "impressions": 10418,
+          "ctr_pct": 0.3935,
+          "position": 17.506
+        },
+        "clicks_change_pct": 64,
+        "impressions_change_pct": -77.23,
+        "ctr_change_pp": 0.3389,
+        "position_change": 10.9569,
+        "click_delta": 16,
+        "impression_delta": -35329
+      },
+      {
+        "page": "/server",
+        "before": {
+          "clicks": 4,
+          "impressions": 5516,
+          "ctr_pct": 0.0725,
+          "position": 7.9637
+        },
+        "after": {
+          "clicks": 19,
+          "impressions": 3785,
+          "ctr_pct": 0.502,
+          "position": 16.5334
+        },
+        "clicks_change_pct": 375,
+        "impressions_change_pct": -31.38,
+        "ctr_change_pp": 0.4295,
+        "position_change": 8.5697,
+        "click_delta": 15,
+        "impression_delta": -1731
+      },
+      {
+        "page": "/about-us",
+        "before": {
+          "clicks": 0,
+          "impressions": 4970,
+          "ctr_pct": 0,
+          "position": 3.392
+        },
+        "after": {
+          "clicks": 4,
+          "impressions": 289,
+          "ctr_pct": 1.3841,
+          "position": 32.4706
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -94.19,
+        "ctr_change_pp": 1.3841,
+        "position_change": 29.0786,
+        "click_delta": 4,
+        "impression_delta": -4681
+      },
+      {
+        "page": "/bot-mitigation",
+        "before": {
+          "clicks": 8,
+          "impressions": 16246,
+          "ctr_pct": 0.0492,
+          "position": 13.2889
+        },
+        "after": {
+          "clicks": 11,
+          "impressions": 1510,
+          "ctr_pct": 0.7285,
+          "position": 14.8086
+        },
+        "clicks_change_pct": 37.5,
+        "impressions_change_pct": -90.71,
+        "ctr_change_pp": 0.6793,
+        "position_change": 1.5197,
+        "click_delta": 3,
+        "impression_delta": -14736
+      },
+      {
+        "page": "/case-studies/alternativa-cloudflare-dlya-onlajn-apteki",
+        "before": {
+          "clicks": 0,
+          "impressions": 548,
+          "ctr_pct": 0,
+          "position": 25.8358
+        },
+        "after": {
+          "clicks": 2,
+          "impressions": 93,
+          "ctr_pct": 2.1505,
+          "position": 10.1828
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -83.03,
+        "ctr_change_pp": 2.1505,
+        "position_change": -15.653,
+        "click_delta": 2,
+        "impression_delta": -455
+      },
+      {
+        "page": "/case-studies/agrosignal",
+        "before": {
+          "clicks": 0,
+          "impressions": 43,
+          "ctr_pct": 0,
+          "position": 15.7209
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 2143,
+          "ctr_pct": 0.0467,
+          "position": 5.3458
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 4883.72,
+        "ctr_change_pp": 0.0467,
+        "position_change": -10.3751,
+        "click_delta": 1,
+        "impression_delta": 2100
+      },
+      {
+        "page": "/security-audit/vulnerability-management",
+        "before": {
+          "clicks": 1,
+          "impressions": 1970,
+          "ctr_pct": 0.0508,
+          "position": 17.6305
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 243,
+          "ctr_pct": 0.4115,
+          "position": 15.0782
+        },
+        "clicks_change_pct": 0,
+        "impressions_change_pct": -87.66,
+        "ctr_change_pp": 0.3607,
+        "position_change": -2.5523,
+        "click_delta": 0,
+        "impression_delta": -1727
+      },
+      {
+        "page": "/contacts",
+        "before": {
+          "clicks": 0,
+          "impressions": 21,
+          "ctr_pct": 0,
+          "position": 5.8571
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 6,
+          "ctr_pct": 0,
+          "position": 34.1667
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -71.43,
+        "ctr_change_pp": 0,
+        "position_change": 28.3096,
+        "click_delta": 0,
+        "impression_delta": -15
+      },
+      {
+        "page": "/partnership",
+        "before": {
+          "clicks": 0,
+          "impressions": 52,
+          "ctr_pct": 0,
+          "position": 25.4808
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 16,
+          "ctr_pct": 0,
+          "position": 9.8125
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -69.23,
+        "ctr_change_pp": 0,
+        "position_change": -15.6683,
+        "click_delta": 0,
+        "impression_delta": -36
+      },
+      {
+        "page": "/presentations",
+        "before": {
+          "clicks": 0,
+          "impressions": 28,
+          "ctr_pct": 0,
+          "position": 12.1429
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 137,
+          "ctr_pct": 0,
+          "position": 2.0292
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 389.29,
+        "ctr_change_pp": 0,
+        "position_change": -10.1137,
+        "click_delta": 0,
+        "impression_delta": 109
+      },
+      {
+        "page": "/media",
+        "before": {
+          "clicks": 0,
+          "impressions": 88,
+          "ctr_pct": 0,
+          "position": 5.8182
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_pct": 0,
+          "position": 15.8
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -94.32,
+        "ctr_change_pp": 0,
+        "position_change": 9.9818,
+        "click_delta": 0,
+        "impression_delta": -83
+      },
+      {
+        "page": "/press",
+        "before": {
+          "clicks": 0,
+          "impressions": 2,
+          "ctr_pct": 0,
+          "position": 40
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_pct": 0,
+          "position": 12.6
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 150,
+        "ctr_change_pp": 0,
+        "position_change": -27.4,
+        "click_delta": 0,
+        "impression_delta": 3
+      },
+      {
+        "page": "/case-studies/firstvds",
+        "before": {
+          "clicks": 0,
+          "impressions": 48,
+          "ctr_pct": 0,
+          "position": 30.5208
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 256,
+          "ctr_pct": 0,
+          "position": 9.0391
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": 433.33,
+        "ctr_change_pp": 0,
+        "position_change": -21.4817,
+        "click_delta": 0,
+        "impression_delta": 208
+      },
+      {
+        "page": "/careers",
+        "before": {
+          "clicks": 0,
+          "impressions": 130,
+          "ctr_pct": 0,
+          "position": 12.1385
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 50,
+          "ctr_pct": 0,
+          "position": 15.1
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -61.54,
+        "ctr_change_pp": 0,
+        "position_change": 2.9615,
+        "click_delta": 0,
+        "impression_delta": -80
+      },
+      {
+        "page": "/case-studies/hostkey",
+        "before": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr_pct": 0,
+          "position": 13
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 5
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -66.67,
+        "ctr_change_pp": 0,
+        "position_change": -8,
+        "click_delta": 0,
+        "impression_delta": -2
+      },
+      {
+        "page": "/case-studies/zashita-po-bgp-regru",
+        "before": {
+          "clicks": 0,
+          "impressions": 16,
+          "ctr_pct": 0,
+          "position": 7.8125
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_pct": 0,
+          "position": 8.875
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -50,
+        "ctr_change_pp": 0,
+        "position_change": 1.0625,
+        "click_delta": 0,
+        "impression_delta": -8
+      },
+      {
+        "page": "/case-studies",
+        "before": {
+          "clicks": 0,
+          "impressions": 39,
+          "ctr_pct": 0,
+          "position": 8.8205
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_pct": 0,
+          "position": 79.5
+        },
+        "clicks_change_pct": null,
+        "impressions_change_pct": -89.74,
+        "ctr_change_pp": 0,
+        "position_change": 70.6795,
+        "click_delta": 0,
+        "impression_delta": -35
+      },
+      {
+        "page": "/reports",
+        "before": {
+          "clicks": 1,
+          "impressions": 10,
+          "ctr_pct": 10,
+          "position": 6.7
+        },
+        "after": {
+          "clicks": 0,
+          "impressions": 8,
+          "ctr_pct": 0,
+          "position": 4.25
+        },
+        "clicks_change_pct": -100,
+        "impressions_change_pct": -20,
+        "ctr_change_pp": -10,
+        "position_change": -2.45,
+        "click_delta": -1,
+        "impression_delta": -2
+      },
+      {
+        "page": "/network-protection",
+        "before": {
+          "clicks": 6,
+          "impressions": 11523,
+          "ctr_pct": 0.0521,
+          "position": 2.6437
+        },
+        "after": {
+          "clicks": 3,
+          "impressions": 965,
+          "ctr_pct": 0.3109,
+          "position": 18.4176
+        },
+        "clicks_change_pct": -50,
+        "impressions_change_pct": -91.63,
+        "ctr_change_pp": 0.2588,
+        "position_change": 15.7739,
+        "click_delta": -3,
+        "impression_delta": -10558
+      },
+      {
+        "page": "/security-audit",
+        "before": {
+          "clicks": 5,
+          "impressions": 1638,
+          "ctr_pct": 0.3053,
+          "position": 30.2827
+        },
+        "after": {
+          "clicks": 1,
+          "impressions": 493,
+          "ctr_pct": 0.2028,
+          "position": 38.5497
+        },
+        "clicks_change_pct": -80,
+        "impressions_change_pct": -69.9,
+        "ctr_change_pp": -0.1025,
+        "position_change": 8.267,
+        "click_delta": -4,
+        "impression_delta": -1145
+      },
+      {
+        "page": "/waf",
+        "before": {
+          "clicks": 12,
+          "impressions": 5515,
+          "ctr_pct": 0.2176,
+          "position": 15.6256
+        },
+        "after": {
+          "clicks": 6,
+          "impressions": 1714,
+          "ctr_pct": 0.3501,
+          "position": 17.8646
+        },
+        "clicks_change_pct": -50,
+        "impressions_change_pct": -68.92,
+        "ctr_change_pp": 0.1325,
+        "position_change": 2.239,
+        "click_delta": -6,
+        "impression_delta": -3801
+      },
+      {
+        "page": "/hosting",
+        "before": {
+          "clicks": 24,
+          "impressions": 10662,
+          "ctr_pct": 0.2251,
+          "position": 3.049
+        },
+        "after": {
+          "clicks": 18,
+          "impressions": 6608,
+          "ctr_pct": 0.2724,
+          "position": 3.3633
+        },
+        "clicks_change_pct": -25,
+        "impressions_change_pct": -38.02,
+        "ctr_change_pp": 0.0473,
+        "position_change": 0.3143,
+        "click_delta": -6,
+        "impression_delta": -4054
+      },
+      {
+        "page": "/vds-vps",
+        "before": {
+          "clicks": 42,
+          "impressions": 32335,
+          "ctr_pct": 0.1299,
+          "position": 13.6599
+        },
+        "after": {
+          "clicks": 22,
+          "impressions": 4767,
+          "ctr_pct": 0.4615,
+          "position": 24.4231
+        },
+        "clicks_change_pct": -47.62,
+        "impressions_change_pct": -85.26,
+        "ctr_change_pp": 0.3316,
+        "position_change": 10.7632,
+        "click_delta": -20,
+        "impression_delta": -27568
+      },
+      {
+        "page": "/",
+        "before": {
+          "clicks": 630,
+          "impressions": 73610,
+          "ctr_pct": 0.8559,
+          "position": 9.2138
+        },
+        "after": {
+          "clicks": 503,
+          "impressions": 48425,
+          "ctr_pct": 1.0387,
+          "position": 6.4869
+        },
+        "clicks_change_pct": -20.16,
+        "impressions_change_pct": -34.21,
+        "ctr_change_pp": 0.1828,
+        "position_change": -2.7269,
+        "click_delta": -127,
+        "impression_delta": -25185
+      }
+    ]
+  },
+  "aprilSeasonality": [
+    {
+      "2025": {
+        "sessions": 9757,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 314.7419
+      },
+      "2026": {
+        "sessions": 11240,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 362.5806
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "mar",
+      "yoy_sessions_per_day_pct": 15.2
+    },
+    {
+      "2025": {
+        "sessions": 10233,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 341.1
+      },
+      "2026": {
+        "sessions": 9172,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 305.7333
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "apr",
+      "yoy_sessions_per_day_pct": -10.37
+    },
+    {
+      "2025": {
+        "sessions": 8143,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 262.6774
+      },
+      "2026": {
+        "sessions": 8013,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 258.4839
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "may",
+      "yoy_sessions_per_day_pct": -1.6
+    },
+    {
+      "2025": {
+        "sessions": 8656,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 288.5333
+      },
+      "2026": {
+        "sessions": 7029,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 234.3
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "jun",
+      "yoy_sessions_per_day_pct": -18.8
+    },
+    {
+      "2025": {
+        "sessions": 6402,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 206.5161
+      },
+      "2026": {
+        "sessions": 4448,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 143.4839
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "mar",
+      "yoy_sessions_per_day_pct": -30.52
+    },
+    {
+      "2025": {
+        "sessions": 5602,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 186.7333
+      },
+      "2026": {
+        "sessions": 4243,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 141.4333
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "apr",
+      "yoy_sessions_per_day_pct": -24.26
+    },
+    {
+      "2025": {
+        "sessions": 5060,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 163.2258
+      },
+      "2026": {
+        "sessions": 3945,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 127.2581
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "may",
+      "yoy_sessions_per_day_pct": -22.04
+    },
+    {
+      "2025": {
+        "sessions": 4664,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 155.4667
+      },
+      "2026": {
+        "sessions": 3809,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 126.9667
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "jun",
+      "yoy_sessions_per_day_pct": -18.33
+    },
+    {
+      "2025": {
+        "sessions": 7017,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 226.3548
+      },
+      "2026": {
+        "sessions": 7272,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 234.5806
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "mar",
+      "yoy_sessions_per_day_pct": 3.63
+    },
+    {
+      "2025": {
+        "sessions": 7042,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 234.7333
+      },
+      "2026": {
+        "sessions": 5741,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 191.3667
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "apr",
+      "yoy_sessions_per_day_pct": -18.47
+    },
+    {
+      "2025": {
+        "sessions": 5863,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 189.129
+      },
+      "2026": {
+        "sessions": 4908,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 158.3226
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "may",
+      "yoy_sessions_per_day_pct": -16.29
+    },
+    {
+      "2025": {
+        "sessions": 5762,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 192.0667
+      },
+      "2026": {
+        "sessions": 4033,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 134.4333
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "jun",
+      "yoy_sessions_per_day_pct": -30.01
+    },
+    {
+      "2025": {
+        "sessions": 4237,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 136.6774
+      },
+      "2026": {
+        "sessions": 2503,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 80.7419
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "mar",
+      "yoy_sessions_per_day_pct": -40.93
+    },
+    {
+      "2025": {
+        "sessions": 3760,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 125.3333
+      },
+      "2026": {
+        "sessions": 2570,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 85.6667
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "apr",
+      "yoy_sessions_per_day_pct": -31.65
+    },
+    {
+      "2025": {
+        "sessions": 3338,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 107.6774
+      },
+      "2026": {
+        "sessions": 2280,
+        "observed_days": 31,
+        "calendar_days": 31,
+        "sessions_per_day": 73.5484
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "may",
+      "yoy_sessions_per_day_pct": -31.7
+    },
+    {
+      "2025": {
+        "sessions": 2829,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 94.3
+      },
+      "2026": {
+        "sessions": 2275,
+        "observed_days": 30,
+        "calendar_days": 30,
+        "sessions_per_day": 75.8333
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "jun",
+      "yoy_sessions_per_day_pct": -19.58
+    }
+  ],
+  "aprilWindows": [
+    {
+      "2025": {
+        "sessions": 8250,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 317.3077
+      },
+      "2026": {
+        "sessions": 9693,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 372.8077
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "baseline_mar1_26",
+      "yoy_sessions_per_day_pct": 17.49
+    },
+    {
+      "2025": {
+        "sessions": 6913,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 345.65
+      },
+      "2026": {
+        "sessions": 6251,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 312.55
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "core_mar27_apr15",
+      "yoy_sessions_per_day_pct": -9.58
+    },
+    {
+      "2025": {
+        "sessions": 7882,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 281.5
+      },
+      "2026": {
+        "sessions": 7980,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 285
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "post_nuxt_apr16_may13",
+      "yoy_sessions_per_day_pct": 1.24
+    },
+    {
+      "2025": {
+        "sessions": 7630,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 272.5
+      },
+      "2026": {
+        "sessions": 8004,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 285.8571
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "pre_may_apr23_may20",
+      "yoy_sessions_per_day_pct": 4.9
+    },
+    {
+      "2025": {
+        "sessions": 3543,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 272.5385
+      },
+      "2026": {
+        "sessions": 3228,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 248.3077
+      },
+      "source": "ga4",
+      "site": "ru",
+      "engine": "Google",
+      "window": "may_update_may21_jun2",
+      "yoy_sessions_per_day_pct": -8.89
+    },
+    {
+      "2025": {
+        "sessions": 5544,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 213.2308
+      },
+      "2026": {
+        "sessions": 3781,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 145.4231
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "baseline_mar1_26",
+      "yoy_sessions_per_day_pct": -31.8
+    },
+    {
+      "2025": {
+        "sessions": 3815,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 190.75
+      },
+      "2026": {
+        "sessions": 2827,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 141.35
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "core_mar27_apr15",
+      "yoy_sessions_per_day_pct": -25.9
+    },
+    {
+      "2025": {
+        "sessions": 4658,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 166.3571
+      },
+      "2026": {
+        "sessions": 3669,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 131.0357
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "post_nuxt_apr16_may13",
+      "yoy_sessions_per_day_pct": -21.23
+    },
+    {
+      "2025": {
+        "sessions": 4601,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 164.3214
+      },
+      "2026": {
+        "sessions": 3612,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 129
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "pre_may_apr23_may20",
+      "yoy_sessions_per_day_pct": -21.5
+    },
+    {
+      "2025": {
+        "sessions": 2161,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 166.2308
+      },
+      "2026": {
+        "sessions": 1706,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 131.2308
+      },
+      "source": "ga4",
+      "site": "en",
+      "engine": "Google",
+      "window": "may_update_may21_jun2",
+      "yoy_sessions_per_day_pct": -21.06
+    },
+    {
+      "2025": {
+        "sessions": 5955,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 229.0385
+      },
+      "2026": {
+        "sessions": 6246,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 240.2308
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "baseline_mar1_26",
+      "yoy_sessions_per_day_pct": 4.89
+    },
+    {
+      "2025": {
+        "sessions": 4739,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 236.95
+      },
+      "2026": {
+        "sessions": 4069,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 203.45
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "core_mar27_apr15",
+      "yoy_sessions_per_day_pct": -14.14
+    },
+    {
+      "2025": {
+        "sessions": 5622,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 200.7857
+      },
+      "2026": {
+        "sessions": 4856,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 173.4286
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "post_nuxt_apr16_may13",
+      "yoy_sessions_per_day_pct": -13.63
+    },
+    {
+      "2025": {
+        "sessions": 5523,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 197.25
+      },
+      "2026": {
+        "sessions": 4879,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 174.25
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "pre_may_apr23_may20",
+      "yoy_sessions_per_day_pct": -11.66
+    },
+    {
+      "2025": {
+        "sessions": 2469,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 189.9231
+      },
+      "2026": {
+        "sessions": 1970,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 151.5385
+      },
+      "source": "metrika",
+      "site": "ru",
+      "engine": "Google",
+      "window": "may_update_may21_jun2",
+      "yoy_sessions_per_day_pct": -20.21
+    },
+    {
+      "2025": {
+        "sessions": 3632,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 139.6923
+      },
+      "2026": {
+        "sessions": 2104,
+        "observed_days": 26,
+        "calendar_days": 26,
+        "sessions_per_day": 80.9231
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "baseline_mar1_26",
+      "yoy_sessions_per_day_pct": -42.07
+    },
+    {
+      "2025": {
+        "sessions": 2574,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 128.7
+      },
+      "2026": {
+        "sessions": 1708,
+        "observed_days": 20,
+        "calendar_days": 20,
+        "sessions_per_day": 85.4
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "core_mar27_apr15",
+      "yoy_sessions_per_day_pct": -33.64
+    },
+    {
+      "2025": {
+        "sessions": 3119,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 111.3929
+      },
+      "2026": {
+        "sessions": 2205,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 78.75
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "post_nuxt_apr16_may13",
+      "yoy_sessions_per_day_pct": -29.3
+    },
+    {
+      "2025": {
+        "sessions": 3100,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 110.7143
+      },
+      "2026": {
+        "sessions": 2101,
+        "observed_days": 28,
+        "calendar_days": 28,
+        "sessions_per_day": 75.0357
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "pre_may_apr23_may20",
+      "yoy_sessions_per_day_pct": -32.23
+    },
+    {
+      "2025": {
+        "sessions": 1402,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 107.8462
+      },
+      "2026": {
+        "sessions": 985,
+        "observed_days": 13,
+        "calendar_days": 13,
+        "sessions_per_day": 75.7692
+      },
+      "source": "metrika",
+      "site": "en",
+      "engine": "Google",
+      "window": "may_update_may21_jun2",
+      "yoy_sessions_per_day_pct": -29.74
+    }
+  ],
+  "homepageCoverage": {
+    "ru": {
+      "comparison_2025": {
+        "full": null,
+        "query": {
+          "clicks": 5254,
+          "impressions": 95848,
+          "ctr_pct": 5.4816,
+          "position": 10.6363
+        },
+        "clicks_coverage_pct": null,
+        "impressions_coverage_pct": null,
+        "brand_clicks_share_pct": 87.38,
+        "brand_impressions_share_pct": 15.74
+      },
+      "comparison_2026": {
+        "full": {
+          "clicks": 9403,
+          "impressions": 104193,
+          "ctr_pct": 9.0246,
+          "position": 6.564
+        },
+        "query": {
+          "clicks": 7362,
+          "impressions": 74754,
+          "ctr_pct": 9.8483,
+          "position": 6.7337
+        },
+        "clicks_coverage_pct": 78.29,
+        "impressions_coverage_pct": 71.75,
+        "brand_clicks_share_pct": 92.47,
+        "brand_impressions_share_pct": 27.47
+      }
+    },
+    "en": {
+      "comparison_2025": {
+        "full": null,
+        "query": {
+          "clicks": 8361,
+          "impressions": 503038,
+          "ctr_pct": 1.6621,
+          "position": 12.9715
+        },
+        "clicks_coverage_pct": null,
+        "impressions_coverage_pct": null,
+        "brand_clicks_share_pct": 83.45,
+        "brand_impressions_share_pct": 8.02
+      },
+      "comparison_2026": {
+        "full": {
+          "clicks": 7688,
+          "impressions": 415905,
+          "ctr_pct": 1.8485,
+          "position": 7.3196
+        },
+        "query": {
+          "clicks": 6105,
+          "impressions": 357239,
+          "ctr_pct": 1.7089,
+          "position": 7.55
+        },
+        "clicks_coverage_pct": 79.41,
+        "impressions_coverage_pct": 85.89,
+        "brand_clicks_share_pct": 77.66,
+        "brand_impressions_share_pct": 10.58
+      }
+    }
+  },
+  "productMonthly": {
+    "/": {
+      "ru": [
+        {
+          "month": "2026-01",
+          "clicks": 1618,
+          "impressions": 26718,
+          "ctr_pct": 6.0558,
+          "position": 7.7431
+        },
+        {
+          "month": "2026-02",
+          "clicks": 1910,
+          "impressions": 25913,
+          "ctr_pct": 7.3708,
+          "position": 6.8447
+        },
+        {
+          "month": "2026-03",
+          "clicks": 2396,
+          "impressions": 36411,
+          "ctr_pct": 6.5804,
+          "position": 11.4478
+        },
+        {
+          "month": "2026-04",
+          "clicks": 2236,
+          "impressions": 34533,
+          "ctr_pct": 6.475,
+          "position": 12.4581
+        },
+        {
+          "month": "2026-05",
+          "clicks": 1926,
+          "impressions": 28082,
+          "ctr_pct": 6.8585,
+          "position": 7.1983
+        },
+        {
+          "month": "2026-06",
+          "clicks": 2113,
+          "impressions": 32215,
+          "ctr_pct": 6.5591,
+          "position": 6.2912
+        },
+        {
+          "month": "2026-07",
+          "clicks": 1979,
+          "impressions": 28573,
+          "ctr_pct": 6.9261,
+          "position": 5.9787
+        },
+        {
+          "month": "2026-08",
+          "clicks": 2223,
+          "impressions": 31639,
+          "ctr_pct": 7.0261,
+          "position": 7.1978
+        },
+        {
+          "month": "2026-09",
+          "clicks": 1945,
+          "impressions": 21587,
+          "ctr_pct": 9.0101,
+          "position": 5.8525
+        },
+        {
+          "month": "2026-10",
+          "clicks": 2804,
+          "impressions": 25990,
+          "ctr_pct": 10.7888,
+          "position": 6.037
+        },
+        {
+          "month": "2026-11",
+          "clicks": 2327,
+          "impressions": 24378,
+          "ctr_pct": 9.5455,
+          "position": 6.1165
+        },
+        {
+          "month": "2026-12",
+          "clicks": 846,
+          "impressions": 11361,
+          "ctr_pct": 7.4465,
+          "position": 8.7413
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-01",
+          "clicks": 2279,
+          "impressions": 124230,
+          "ctr_pct": 1.8345,
+          "position": 12.6945
+        },
+        {
+          "month": "2026-02",
+          "clicks": 2388,
+          "impressions": 104264,
+          "ctr_pct": 2.2903,
+          "position": 12.0772
+        },
+        {
+          "month": "2026-03",
+          "clicks": 2659,
+          "impressions": 96230,
+          "ctr_pct": 2.7632,
+          "position": 9.8734
+        },
+        {
+          "month": "2026-04",
+          "clicks": 2417,
+          "impressions": 104910,
+          "ctr_pct": 2.3039,
+          "position": 9.0408
+        },
+        {
+          "month": "2026-05",
+          "clicks": 2227,
+          "impressions": 105748,
+          "ctr_pct": 2.1059,
+          "position": 8.6102
+        },
+        {
+          "month": "2026-06",
+          "clicks": 2362,
+          "impressions": 107901,
+          "ctr_pct": 2.189,
+          "position": 7.9347
+        },
+        {
+          "month": "2026-07",
+          "clicks": 2131,
+          "impressions": 92166,
+          "ctr_pct": 2.3121,
+          "position": 8.4463
+        },
+        {
+          "month": "2026-08",
+          "clicks": 2317,
+          "impressions": 121883,
+          "ctr_pct": 1.901,
+          "position": 7.6811
+        },
+        {
+          "month": "2026-09",
+          "clicks": 1849,
+          "impressions": 95495,
+          "ctr_pct": 1.9362,
+          "position": 6.8928
+        },
+        {
+          "month": "2026-10",
+          "clicks": 1847,
+          "impressions": 100206,
+          "ctr_pct": 1.8432,
+          "position": 6.8042
+        },
+        {
+          "month": "2026-11",
+          "clicks": 1980,
+          "impressions": 90789,
+          "ctr_pct": 2.1809,
+          "position": 7.9541
+        },
+        {
+          "month": "2026-12",
+          "clicks": 580,
+          "impressions": 48511,
+          "ctr_pct": 1.1956,
+          "position": 7.9061
+        }
+      ]
+    },
+    "/network-protection": {
+      "ru": [
+        {
+          "month": "2026-01",
+          "clicks": 20,
+          "impressions": 1407,
+          "ctr_pct": 1.4215,
+          "position": 5.2338
+        },
+        {
+          "month": "2026-02",
+          "clicks": 28,
+          "impressions": 868,
+          "ctr_pct": 3.2258,
+          "position": 6.3963
+        },
+        {
+          "month": "2026-03",
+          "clicks": 21,
+          "impressions": 1129,
+          "ctr_pct": 1.8601,
+          "position": 7.597
+        },
+        {
+          "month": "2026-04",
+          "clicks": 22,
+          "impressions": 1052,
+          "ctr_pct": 2.0913,
+          "position": 8.499
+        },
+        {
+          "month": "2026-05",
+          "clicks": 15,
+          "impressions": 989,
+          "ctr_pct": 1.5167,
+          "position": 7.2487
+        },
+        {
+          "month": "2026-06",
+          "clicks": 16,
+          "impressions": 1223,
+          "ctr_pct": 1.3083,
+          "position": 9.5732
+        },
+        {
+          "month": "2026-07",
+          "clicks": 16,
+          "impressions": 958,
+          "ctr_pct": 1.6701,
+          "position": 6.2818
+        },
+        {
+          "month": "2026-08",
+          "clicks": 13,
+          "impressions": 1322,
+          "ctr_pct": 0.9834,
+          "position": 19.0136
+        },
+        {
+          "month": "2026-09",
+          "clicks": 11,
+          "impressions": 505,
+          "ctr_pct": 2.1782,
+          "position": 9.3941
+        },
+        {
+          "month": "2026-10",
+          "clicks": 15,
+          "impressions": 617,
+          "ctr_pct": 2.4311,
+          "position": 7.6386
+        },
+        {
+          "month": "2026-11",
+          "clicks": 8,
+          "impressions": 741,
+          "ctr_pct": 1.0796,
+          "position": 8.4629
+        },
+        {
+          "month": "2026-12",
+          "clicks": 3,
+          "impressions": 317,
+          "ctr_pct": 0.9464,
+          "position": 8.3817
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-01",
+          "clicks": 8,
+          "impressions": 1700,
+          "ctr_pct": 0.4706,
+          "position": 15.9388
+        },
+        {
+          "month": "2026-02",
+          "clicks": 5,
+          "impressions": 1180,
+          "ctr_pct": 0.4237,
+          "position": 14.1263
+        },
+        {
+          "month": "2026-03",
+          "clicks": 9,
+          "impressions": 1638,
+          "ctr_pct": 0.5495,
+          "position": 9.4664
+        },
+        {
+          "month": "2026-04",
+          "clicks": 9,
+          "impressions": 1859,
+          "ctr_pct": 0.4841,
+          "position": 8.737
+        },
+        {
+          "month": "2026-05",
+          "clicks": 3,
+          "impressions": 2563,
+          "ctr_pct": 0.1171,
+          "position": 9.9208
+        },
+        {
+          "month": "2026-06",
+          "clicks": 4,
+          "impressions": 1617,
+          "ctr_pct": 0.2474,
+          "position": 13.8386
+        },
+        {
+          "month": "2026-07",
+          "clicks": 2,
+          "impressions": 1181,
+          "ctr_pct": 0.1693,
+          "position": 16.4124
+        },
+        {
+          "month": "2026-08",
+          "clicks": 4,
+          "impressions": 1633,
+          "ctr_pct": 0.2449,
+          "position": 27.1212
+        },
+        {
+          "month": "2026-09",
+          "clicks": 1,
+          "impressions": 988,
+          "ctr_pct": 0.1012,
+          "position": 21.0628
+        },
+        {
+          "month": "2026-10",
+          "clicks": 4,
+          "impressions": 1085,
+          "ctr_pct": 0.3687,
+          "position": 15.0949
+        },
+        {
+          "month": "2026-11",
+          "clicks": 16,
+          "impressions": 2022,
+          "ctr_pct": 0.7913,
+          "position": 15.6152
+        },
+        {
+          "month": "2026-12",
+          "clicks": 3,
+          "impressions": 772,
+          "ctr_pct": 0.3886,
+          "position": 24.7966
+        }
+      ]
+    },
+    "/captcha": {
+      "ru": [
+        {
+          "month": "2026-09",
+          "clicks": 22,
+          "impressions": 236,
+          "ctr_pct": 9.322,
+          "position": 11.5
+        },
+        {
+          "month": "2026-10",
+          "clicks": 109,
+          "impressions": 906,
+          "ctr_pct": 12.0309,
+          "position": 7.4382
+        },
+        {
+          "month": "2026-11",
+          "clicks": 88,
+          "impressions": 796,
+          "ctr_pct": 11.0553,
+          "position": 4.9309
+        },
+        {
+          "month": "2026-12",
+          "clicks": 35,
+          "impressions": 341,
+          "ctr_pct": 10.2639,
+          "position": 6.3372
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-09",
+          "clicks": 8,
+          "impressions": 173,
+          "ctr_pct": 4.6243,
+          "position": 6.0462
+        },
+        {
+          "month": "2026-10",
+          "clicks": 26,
+          "impressions": 597,
+          "ctr_pct": 4.3551,
+          "position": 4.732
+        },
+        {
+          "month": "2026-11",
+          "clicks": 32,
+          "impressions": 700,
+          "ctr_pct": 4.5714,
+          "position": 4.4614
+        },
+        {
+          "month": "2026-12",
+          "clicks": 12,
+          "impressions": 216,
+          "ctr_pct": 5.5556,
+          "position": 7.588
+        }
+      ]
+    },
+    "/server": {
+      "ru": [
+        {
+          "month": "2026-01",
+          "clicks": 16,
+          "impressions": 2684,
+          "ctr_pct": 0.5961,
+          "position": 6.3782
+        },
+        {
+          "month": "2026-02",
+          "clicks": 29,
+          "impressions": 2011,
+          "ctr_pct": 1.4421,
+          "position": 8.5922
+        },
+        {
+          "month": "2026-03",
+          "clicks": 28,
+          "impressions": 2297,
+          "ctr_pct": 1.219,
+          "position": 8.6217
+        },
+        {
+          "month": "2026-04",
+          "clicks": 80,
+          "impressions": 3234,
+          "ctr_pct": 2.4737,
+          "position": 9.2307
+        },
+        {
+          "month": "2026-05",
+          "clicks": 230,
+          "impressions": 5287,
+          "ctr_pct": 4.3503,
+          "position": 7.6599
+        },
+        {
+          "month": "2026-06",
+          "clicks": 40,
+          "impressions": 5466,
+          "ctr_pct": 0.7318,
+          "position": 8.296
+        },
+        {
+          "month": "2026-07",
+          "clicks": 22,
+          "impressions": 2168,
+          "ctr_pct": 1.0148,
+          "position": 14.5858
+        },
+        {
+          "month": "2026-08",
+          "clicks": 20,
+          "impressions": 2529,
+          "ctr_pct": 0.7908,
+          "position": 17.4468
+        },
+        {
+          "month": "2026-09",
+          "clicks": 16,
+          "impressions": 2052,
+          "ctr_pct": 0.7797,
+          "position": 13.905
+        },
+        {
+          "month": "2026-10",
+          "clicks": 32,
+          "impressions": 2143,
+          "ctr_pct": 1.4932,
+          "position": 10.8497
+        },
+        {
+          "month": "2026-11",
+          "clicks": 38,
+          "impressions": 2311,
+          "ctr_pct": 1.6443,
+          "position": 12.5244
+        },
+        {
+          "month": "2026-12",
+          "clicks": 16,
+          "impressions": 879,
+          "ctr_pct": 1.8203,
+          "position": 7.7543
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-01",
+          "clicks": 30,
+          "impressions": 7421,
+          "ctr_pct": 0.4043,
+          "position": 16.3597
+        },
+        {
+          "month": "2026-02",
+          "clicks": 23,
+          "impressions": 7820,
+          "ctr_pct": 0.2941,
+          "position": 12.7584
+        },
+        {
+          "month": "2026-03",
+          "clicks": 30,
+          "impressions": 9167,
+          "ctr_pct": 0.3273,
+          "position": 6.6488
+        },
+        {
+          "month": "2026-04",
+          "clicks": 28,
+          "impressions": 8907,
+          "ctr_pct": 0.3144,
+          "position": 8.905
+        },
+        {
+          "month": "2026-05",
+          "clicks": 26,
+          "impressions": 9713,
+          "ctr_pct": 0.2677,
+          "position": 8.5605
+        },
+        {
+          "month": "2026-06",
+          "clicks": 21,
+          "impressions": 7537,
+          "ctr_pct": 0.2786,
+          "position": 9.8664
+        },
+        {
+          "month": "2026-07",
+          "clicks": 15,
+          "impressions": 7422,
+          "ctr_pct": 0.2021,
+          "position": 10.0046
+        },
+        {
+          "month": "2026-08",
+          "clicks": 18,
+          "impressions": 7932,
+          "ctr_pct": 0.2269,
+          "position": 9.9474
+        },
+        {
+          "month": "2026-09",
+          "clicks": 22,
+          "impressions": 5604,
+          "ctr_pct": 0.3926,
+          "position": 8.0635
+        },
+        {
+          "month": "2026-10",
+          "clicks": 15,
+          "impressions": 4259,
+          "ctr_pct": 0.3522,
+          "position": 10.3668
+        },
+        {
+          "month": "2026-11",
+          "clicks": 23,
+          "impressions": 5383,
+          "ctr_pct": 0.4273,
+          "position": 9.9716
+        },
+        {
+          "month": "2026-12",
+          "clicks": 10,
+          "impressions": 2714,
+          "ctr_pct": 0.3685,
+          "position": 12.2704
+        }
+      ]
+    },
+    "/radar": {
+      "ru": [
+        {
+          "month": "2026-04",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr_pct": 0,
+          "position": 1
+        },
+        {
+          "month": "2026-05",
+          "clicks": 2,
+          "impressions": 32,
+          "ctr_pct": 6.25,
+          "position": 7.3125
+        },
+        {
+          "month": "2026-06",
+          "clicks": 7,
+          "impressions": 62,
+          "ctr_pct": 11.2903,
+          "position": 6.9839
+        },
+        {
+          "month": "2026-07",
+          "clicks": 40,
+          "impressions": 346,
+          "ctr_pct": 11.5607,
+          "position": 6.8757
+        },
+        {
+          "month": "2026-08",
+          "clicks": 157,
+          "impressions": 1732,
+          "ctr_pct": 9.0647,
+          "position": 6.7685
+        },
+        {
+          "month": "2026-09",
+          "clicks": 145,
+          "impressions": 1678,
+          "ctr_pct": 8.6412,
+          "position": 6.9172
+        },
+        {
+          "month": "2026-10",
+          "clicks": 205,
+          "impressions": 1629,
+          "ctr_pct": 12.5844,
+          "position": 5.6562
+        },
+        {
+          "month": "2026-11",
+          "clicks": 320,
+          "impressions": 1411,
+          "ctr_pct": 22.679,
+          "position": 3.3544
+        },
+        {
+          "month": "2026-12",
+          "clicks": 144,
+          "impressions": 578,
+          "ctr_pct": 24.9135,
+          "position": 4.9135
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-01",
+          "clicks": 2,
+          "impressions": 483,
+          "ctr_pct": 0.4141,
+          "position": 21.0704
+        },
+        {
+          "month": "2026-02",
+          "clicks": 4,
+          "impressions": 390,
+          "ctr_pct": 1.0256,
+          "position": 16.6641
+        },
+        {
+          "month": "2026-03",
+          "clicks": 5,
+          "impressions": 342,
+          "ctr_pct": 1.462,
+          "position": 11.6433
+        },
+        {
+          "month": "2026-04",
+          "clicks": 2,
+          "impressions": 200,
+          "ctr_pct": 1,
+          "position": 21.455
+        },
+        {
+          "month": "2026-05",
+          "clicks": 5,
+          "impressions": 273,
+          "ctr_pct": 1.8315,
+          "position": 17.337
+        },
+        {
+          "month": "2026-06",
+          "clicks": 3,
+          "impressions": 188,
+          "ctr_pct": 1.5957,
+          "position": 11.7606
+        },
+        {
+          "month": "2026-07",
+          "clicks": 8,
+          "impressions": 226,
+          "ctr_pct": 3.5398,
+          "position": 8.0575
+        },
+        {
+          "month": "2026-08",
+          "clicks": 3,
+          "impressions": 274,
+          "ctr_pct": 1.0949,
+          "position": 11.3978
+        },
+        {
+          "month": "2026-09",
+          "clicks": 1,
+          "impressions": 181,
+          "ctr_pct": 0.5525,
+          "position": 7.9945
+        },
+        {
+          "month": "2026-10",
+          "clicks": 8,
+          "impressions": 180,
+          "ctr_pct": 4.4444,
+          "position": 6.7611
+        },
+        {
+          "month": "2026-11",
+          "clicks": 10,
+          "impressions": 195,
+          "ctr_pct": 5.1282,
+          "position": 6.8308
+        },
+        {
+          "month": "2026-12",
+          "clicks": 0,
+          "impressions": 104,
+          "ctr_pct": 0,
+          "position": 8.0577
+        }
+      ]
+    },
+    "/hosting": {
+      "ru": [
+        {
+          "month": "2026-01",
+          "clicks": 23,
+          "impressions": 3325,
+          "ctr_pct": 0.6917,
+          "position": 4.0556
+        },
+        {
+          "month": "2026-02",
+          "clicks": 42,
+          "impressions": 4148,
+          "ctr_pct": 1.0125,
+          "position": 4.8161
+        },
+        {
+          "month": "2026-03",
+          "clicks": 44,
+          "impressions": 5436,
+          "ctr_pct": 0.8094,
+          "position": 5.011
+        },
+        {
+          "month": "2026-04",
+          "clicks": 35,
+          "impressions": 4928,
+          "ctr_pct": 0.7102,
+          "position": 2.9982
+        },
+        {
+          "month": "2026-05",
+          "clicks": 29,
+          "impressions": 4624,
+          "ctr_pct": 0.6272,
+          "position": 3.335
+        },
+        {
+          "month": "2026-06",
+          "clicks": 30,
+          "impressions": 4336,
+          "ctr_pct": 0.6919,
+          "position": 4.6098
+        },
+        {
+          "month": "2026-07",
+          "clicks": 32,
+          "impressions": 3664,
+          "ctr_pct": 0.8734,
+          "position": 5.1717
+        },
+        {
+          "month": "2026-08",
+          "clicks": 35,
+          "impressions": 4506,
+          "ctr_pct": 0.7767,
+          "position": 7.4514
+        },
+        {
+          "month": "2026-09",
+          "clicks": 25,
+          "impressions": 4126,
+          "ctr_pct": 0.6059,
+          "position": 6.4542
+        },
+        {
+          "month": "2026-10",
+          "clicks": 25,
+          "impressions": 4571,
+          "ctr_pct": 0.5469,
+          "position": 4.8095
+        },
+        {
+          "month": "2026-11",
+          "clicks": 49,
+          "impressions": 5304,
+          "ctr_pct": 0.9238,
+          "position": 3.7945
+        },
+        {
+          "month": "2026-12",
+          "clicks": 15,
+          "impressions": 1985,
+          "ctr_pct": 0.7557,
+          "position": 2.7602
+        }
+      ],
+      "en": [
+        {
+          "month": "2026-01",
+          "clicks": 44,
+          "impressions": 12872,
+          "ctr_pct": 0.3418,
+          "position": 8.0443
+        },
+        {
+          "month": "2026-02",
+          "clicks": 34,
+          "impressions": 9306,
+          "ctr_pct": 0.3654,
+          "position": 7.2157
+        },
+        {
+          "month": "2026-03",
+          "clicks": 30,
+          "impressions": 9897,
+          "ctr_pct": 0.3031,
+          "position": 4.8468
+        },
+        {
+          "month": "2026-04",
+          "clicks": 32,
+          "impressions": 11265,
+          "ctr_pct": 0.2841,
+          "position": 3.356
+        },
+        {
+          "month": "2026-05",
+          "clicks": 41,
+          "impressions": 12674,
+          "ctr_pct": 0.3235,
+          "position": 3.8761
+        },
+        {
+          "month": "2026-06",
+          "clicks": 34,
+          "impressions": 11398,
+          "ctr_pct": 0.2983,
+          "position": 3.9655
+        },
+        {
+          "month": "2026-07",
+          "clicks": 29,
+          "impressions": 9766,
+          "ctr_pct": 0.2969,
+          "position": 5.1457
+        },
+        {
+          "month": "2026-08",
+          "clicks": 25,
+          "impressions": 10165,
+          "ctr_pct": 0.2459,
+          "position": 5.6381
+        },
+        {
+          "month": "2026-09",
+          "clicks": 27,
+          "impressions": 8913,
+          "ctr_pct": 0.3029,
+          "position": 4.0114
+        },
+        {
+          "month": "2026-10",
+          "clicks": 49,
+          "impressions": 9264,
+          "ctr_pct": 0.5289,
+          "position": 4.0124
+        },
+        {
+          "month": "2026-11",
+          "clicks": 21,
+          "impressions": 8365,
+          "ctr_pct": 0.251,
+          "position": 4.1662
+        },
+        {
+          "month": "2026-12",
+          "clicks": 13,
+          "impressions": 4007,
+          "ctr_pct": 0.3244,
+          "position": 8.7939
+        }
+      ]
+    }
+  },
+  "hostingEngines": {
+    "metrika": {
+      "Google": {
+        "2025": [
+          {
+            "month": "2025-08",
+            "sessions": 18
+          },
+          {
+            "month": "2025-09",
+            "sessions": 15
+          },
+          {
+            "month": "2025-10",
+            "sessions": 12
+          },
+          {
+            "month": "2025-11",
+            "sessions": 13
+          }
+        ],
+        "2026": [
+          {
+            "month": "2026-08",
+            "sessions": 15
+          },
+          {
+            "month": "2026-09",
+            "sessions": 11
+          },
+          {
+            "month": "2026-10",
+            "sessions": 10
+          },
+          {
+            "month": "2026-11",
+            "sessions": 24
+          }
+        ]
+      },
+      "Yandex": {
+        "2025": [
+          {
+            "month": "2025-08",
+            "sessions": 68
+          },
+          {
+            "month": "2025-09",
+            "sessions": 94
+          },
+          {
+            "month": "2025-10",
+            "sessions": 42
+          },
+          {
+            "month": "2025-11",
+            "sessions": 15
+          }
+        ],
+        "2026": [
+          {
+            "month": "2026-08",
+            "sessions": 4
+          },
+          {
+            "month": "2026-09",
+            "sessions": 4
+          },
+          {
+            "month": "2026-10",
+            "sessions": 11
+          },
+          {
+            "month": "2026-11",
+            "sessions": 10
+          }
+        ]
+      }
+    },
+    "ga4": {
+      "Google": {
+        "2025": [
+          {
+            "month": "2025-08",
+            "sessions": 10
+          },
+          {
+            "month": "2025-09",
+            "sessions": 22
+          },
+          {
+            "month": "2025-10",
+            "sessions": 22
+          },
+          {
+            "month": "2025-11",
+            "sessions": 18
+          }
+        ],
+        "2026": [
+          {
+            "month": "2026-08",
+            "sessions": 22
+          },
+          {
+            "month": "2026-09",
+            "sessions": 29
+          },
+          {
+            "month": "2026-10",
+            "sessions": 31
+          },
+          {
+            "month": "2026-11",
+            "sessions": 48
+          }
+        ]
+      },
+      "Yandex": {
+        "2025": [
+          {
+            "month": "2025-08",
+            "sessions": 33
+          },
+          {
+            "month": "2025-09",
+            "sessions": 100
+          },
+          {
+            "month": "2025-10",
+            "sessions": 43
+          },
+          {
+            "month": "2025-11",
+            "sessions": 25
+          }
+        ],
+        "2026": [
+          {
+            "month": "2026-08",
+            "sessions": 6
+          },
+          {
+            "month": "2026-09",
+            "sessions": 4
+          },
+          {
+            "month": "2026-10",
+            "sessions": 8
+          },
+          {
+            "month": "2026-11",
+            "sessions": 11
+          }
+        ]
+      }
+    }
+  },
+  "ga4Comparisons": [
+    {
+      "site": "ru",
+      "page": "/",
+      "label": "aug_dec_yoy",
+      "before_period": "comparison_2025",
+      "after_period": "comparison_2026",
+      "before_sessions": 10484,
+      "after_sessions": 12571,
+      "sessions_change_pct": 19.91,
+      "before_engagement_pct": 81.99,
+      "after_engagement_pct": 86.7,
+      "events": {
+        "add_to_cart": {
+          "before_sessions": 395,
+          "after_sessions": 725,
+          "before_rate_pct": 3.7676,
+          "after_rate_pct": 5.7672,
+          "change_pct": 83.54
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 42,
+          "after_sessions": 78,
+          "before_rate_pct": 0.4006,
+          "after_rate_pct": 0.6205,
+          "change_pct": 85.71
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "label": "l3_pre_post_2025",
+      "before_period": "l3_pre_2025",
+      "after_period": "l3_post_2025",
+      "before_sessions": 2602,
+      "after_sessions": 1983,
+      "sessions_change_pct": -23.79,
+      "before_engagement_pct": 87.43,
+      "after_engagement_pct": 84.52,
+      "events": {
+        "add_to_cart": {
+          "before_sessions": 104,
+          "after_sessions": 64,
+          "before_rate_pct": 3.9969,
+          "after_rate_pct": 3.2274,
+          "change_pct": -38.46
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 19,
+          "after_sessions": 8,
+          "before_rate_pct": 0.7302,
+          "after_rate_pct": 0.4034,
+          "change_pct": -57.89
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 2930,
+      "after_sessions": 2904,
+      "sessions_change_pct": -0.89,
+      "before_engagement_pct": 85.09,
+      "after_engagement_pct": 86.23,
+      "events": {
+        "add_to_cart": {
+          "before_sessions": 108,
+          "after_sessions": 118,
+          "before_rate_pct": 3.686,
+          "after_rate_pct": 4.0634,
+          "change_pct": 9.26
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 231,
+          "after_sessions": 202,
+          "before_rate_pct": 7.884,
+          "after_rate_pct": 6.9559,
+          "change_pct": -12.55
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "label": "aug_dec_yoy",
+      "before_period": "comparison_2025",
+      "after_period": "comparison_2026",
+      "before_sessions": 219,
+      "after_sessions": 265,
+      "sessions_change_pct": 21,
+      "before_engagement_pct": 64.38,
+      "after_engagement_pct": 72.45,
+      "events": {
+        "l3_trial": {
+          "before_sessions": 5,
+          "after_sessions": 5,
+          "before_rate_pct": 2.2831,
+          "after_rate_pct": 1.8868,
+          "change_pct": 0
+        },
+        "l3_activate": {
+          "before_sessions": 0,
+          "after_sessions": 19,
+          "before_rate_pct": 0,
+          "after_rate_pct": 7.1698,
+          "change_pct": null
+        },
+        "l3_choose_tariff": {
+          "before_sessions": 0,
+          "after_sessions": 22,
+          "before_rate_pct": 0,
+          "after_rate_pct": 8.3019,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 3,
+          "after_sessions": 10,
+          "before_rate_pct": 1.3699,
+          "after_rate_pct": 3.7736,
+          "change_pct": 233.33
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "label": "l3_pre_post_2025",
+      "before_period": "l3_pre_2025",
+      "after_period": "l3_post_2025",
+      "before_sessions": 49,
+      "after_sessions": 33,
+      "sessions_change_pct": -32.65,
+      "before_engagement_pct": 46.94,
+      "after_engagement_pct": 51.52,
+      "events": {
+        "l3_trial": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "l3_activate": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "l3_choose_tariff": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 3.0303,
+          "change_pct": null
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 73,
+      "after_sessions": 96,
+      "sessions_change_pct": 31.51,
+      "before_engagement_pct": 61.64,
+      "after_engagement_pct": 76.04,
+      "events": {
+        "l3_trial": {
+          "before_sessions": 2,
+          "after_sessions": 0,
+          "before_rate_pct": 2.7397,
+          "after_rate_pct": 0,
+          "change_pct": -100
+        },
+        "l3_activate": {
+          "before_sessions": 0,
+          "after_sessions": 7,
+          "before_rate_pct": 0,
+          "after_rate_pct": 7.2917,
+          "change_pct": null
+        },
+        "l3_choose_tariff": {
+          "before_sessions": 0,
+          "after_sessions": 4,
+          "before_rate_pct": 0,
+          "after_rate_pct": 4.1667,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 2,
+          "after_sessions": 0,
+          "before_rate_pct": 2.7397,
+          "after_rate_pct": 0,
+          "change_pct": -100
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "label": "aug_dec_yoy",
+      "before_period": "comparison_2025",
+      "after_period": "comparison_2026",
+      "before_sessions": 154,
+      "after_sessions": 197,
+      "sessions_change_pct": 27.92,
+      "before_engagement_pct": 75.97,
+      "after_engagement_pct": 73.1,
+      "events": {
+        "server": {
+          "before_sessions": 8,
+          "after_sessions": 2,
+          "before_rate_pct": 5.1948,
+          "after_rate_pct": 1.0152,
+          "change_pct": -75
+        },
+        "add_to_cart": {
+          "before_sessions": 5,
+          "after_sessions": 10,
+          "before_rate_pct": 3.2468,
+          "after_rate_pct": 5.0761,
+          "change_pct": 100
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "label": "l3_pre_post_2025",
+      "before_period": "l3_pre_2025",
+      "after_period": "l3_post_2025",
+      "before_sessions": 35,
+      "after_sessions": 35,
+      "sessions_change_pct": 0,
+      "before_engagement_pct": 71.43,
+      "after_engagement_pct": 74.29,
+      "events": {
+        "server": {
+          "before_sessions": 0,
+          "after_sessions": 5,
+          "before_rate_pct": 0,
+          "after_rate_pct": 14.2857,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 2.8571,
+          "change_pct": null
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 43,
+      "after_sessions": 183,
+      "sessions_change_pct": 325.58,
+      "before_engagement_pct": 69.77,
+      "after_engagement_pct": 92.9,
+      "events": {
+        "server": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0.5464,
+          "change_pct": null
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "label": "aug_dec_yoy",
+      "before_period": "comparison_2025",
+      "after_period": "comparison_2026",
+      "before_sessions": 150,
+      "after_sessions": 993,
+      "sessions_change_pct": 562,
+      "before_engagement_pct": 72.67,
+      "after_engagement_pct": 80.87,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "label": "l3_pre_post_2025",
+      "before_period": "l3_pre_2025",
+      "after_period": "l3_post_2025",
+      "before_sessions": 9,
+      "after_sessions": 25,
+      "sessions_change_pct": 177.78,
+      "before_engagement_pct": 77.78,
+      "after_engagement_pct": 80,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 23,
+      "after_sessions": 20,
+      "sessions_change_pct": -13.04,
+      "before_engagement_pct": 73.91,
+      "after_engagement_pct": 70,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 2287,
+      "after_sessions": 2205,
+      "sessions_change_pct": -3.59,
+      "before_engagement_pct": 78.14,
+      "after_engagement_pct": 76.64,
+      "events": {
+        "add_to_cart": {
+          "before_sessions": 81,
+          "after_sessions": 68,
+          "before_rate_pct": 3.5418,
+          "after_rate_pct": 3.0839,
+          "change_pct": -16.05
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 182,
+          "after_sessions": 167,
+          "before_rate_pct": 7.958,
+          "after_rate_pct": 7.5737,
+          "change_pct": -8.24
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 25,
+      "after_sessions": 38,
+      "sessions_change_pct": 52,
+      "before_engagement_pct": 68,
+      "after_engagement_pct": 73.68,
+      "events": {
+        "l3_trial": {
+          "before_sessions": 0,
+          "after_sessions": 0,
+          "before_rate_pct": 0,
+          "after_rate_pct": 0,
+          "change_pct": null
+        },
+        "l3_activate": {
+          "before_sessions": 0,
+          "after_sessions": 4,
+          "before_rate_pct": 0,
+          "after_rate_pct": 10.5263,
+          "change_pct": null
+        },
+        "l3_choose_tariff": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 2.6316,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 1,
+          "after_sessions": 1,
+          "before_rate_pct": 4,
+          "after_rate_pct": 2.6316,
+          "change_pct": 0
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 37,
+      "after_sessions": 25,
+      "sessions_change_pct": -32.43,
+      "before_engagement_pct": 64.86,
+      "after_engagement_pct": 48,
+      "events": {
+        "server": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 4,
+          "change_pct": null
+        },
+        "add_to_cart": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 4,
+          "change_pct": null
+        },
+        "Задать вопрос (main)": {
+          "before_sessions": 0,
+          "after_sessions": 1,
+          "before_rate_pct": 0,
+          "after_rate_pct": 4,
+          "change_pct": null
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "label": "l3_pre_post_2026",
+      "before_period": "l3_pre_2026",
+      "after_period": "l3_post_2026",
+      "before_sessions": 9,
+      "after_sessions": 6,
+      "sessions_change_pct": -33.33,
+      "before_engagement_pct": 55.56,
+      "after_engagement_pct": 50,
+      "events": {}
+    }
+  ]
+}

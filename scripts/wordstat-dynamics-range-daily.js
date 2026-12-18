@@ -1,5 +1,5 @@
 // scripts/wordstat-dynamics-range-daily.js
-// То же самое, что scripts/wordstat-dynamics-range.js, но period: PERIOD_DAILY —
+// Сбор динамики Wordstat с period: PERIOD_DAILY —
 // частотность по ДНЯМ за диапазон RANGE_START..RANGE_END одним запросом на фразу.
 // Пишет в ОТДЕЛЬНУЮ таблицу wordstat.dynamics_range_daily (не смешивается с
 // помесячными данными в wordstat.dynamics_range).

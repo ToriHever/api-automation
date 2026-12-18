@@ -68,26 +68,8 @@ node tests/test-telegram.js
 node tests/test-connections.js
 ```
 
-## 📊 Мониторинг и отчеты
-```bash
-# Отправка дневного отчета
-node scripts/send-daily-report.js
-
-# Проверка здоровья системы
-node scripts/health-check.js
-
-# Тихая проверка здоровья
-node scripts/health-check.js --silent
-```
-
 ## 🗄️ Управление базой данных
 ```bash
-# Миграция БД
-node scripts/migrate-db.js
-
-# Запуск всех сервисов (альтернативный скрипт)
-node scripts/run-all.js
-
 # Категоризация common.requests (cluster/topic/hub по ключевым словам).
 # Идемпотентно — трогает только строки с NULL. Автоматически запускается
 # после успешного сбора GSC (scripts/run-service.js).
@@ -252,9 +234,8 @@ node scripts/demand-pool-dedupe.js --apply  # отключить дубли (is_
 ```
 
 **Контрольная корзина** (ряд `demand_Контроль`: 12 общих запросов, не связанных с темой): если она упала так же, как продуктовые ряды,
-изменение спроса — общий эффект Яндекса/Wordstat, а не рынок защиты.
+изменение спроса — общий эффект Яндекса/Wordstat, а не рынок защиты. Записи настроенной корзины хранятся в `reports.demand_phrases` с `source = 'control'`.
 ```bash
-node scripts/demand-pool-control.js --apply
 node scripts/wordstat-product-demand.js
 ```
 

@@ -1,0 +1,586 @@
+{
+  "generatedAt": "2026-12-15T08:42:57.260Z",
+  "traffic": {
+    "ga4_en_2025": {
+      "sessions": 60885,
+      "user_days": 52087,
+      "new_users": 38745,
+      "pageviews": 97778,
+      "days": 327
+    },
+    "ga4_en_2026": {
+      "sessions": 47176,
+      "user_days": 40993,
+      "new_users": 29195,
+      "pageviews": 74989,
+      "days": 347
+    },
+    "ga4_ru_2025": {
+      "sessions": 130741,
+      "user_days": 107097,
+      "new_users": 78977,
+      "pageviews": 185910,
+      "days": 327
+    },
+    "ga4_ru_2026": {
+      "sessions": 116179,
+      "user_days": 93775,
+      "new_users": 62908,
+      "pageviews": 179743,
+      "days": 347
+    },
+    "metrika_en_2025": {
+      "sessions": 40958,
+      "user_days": 40360,
+      "new_users": 35049,
+      "pageviews": 94565,
+      "days": 347
+    },
+    "metrika_en_2026": {
+      "sessions": 27343,
+      "user_days": 27158,
+      "new_users": 23233,
+      "pageviews": 85940,
+      "days": 347
+    },
+    "metrika_ru_2025": {
+      "sessions": 93330,
+      "user_days": 91110,
+      "new_users": 75415,
+      "pageviews": 151505,
+      "days": 347
+    },
+    "metrika_ru_2026": {
+      "sessions": 71045,
+      "user_days": 70218,
+      "new_users": 57523,
+      "pageviews": 159893,
+      "days": 347
+    },
+    "ga4_direct_ru_2025": {
+      "sessions": 131173,
+      "engaged_sessions": 90713,
+      "users": 82891,
+      "new_users": 78977,
+      "pageviews": 185910,
+      "engagement_rate_pct": 69.16
+    },
+    "ga4_direct_ru_2026": {
+      "sessions": 115224,
+      "engaged_sessions": 80793,
+      "users": 67358,
+      "new_users": 62908,
+      "pageviews": 179743,
+      "engagement_rate_pct": 70.12
+    },
+    "ga4_direct_en_2025": {
+      "sessions": 61913,
+      "engaged_sessions": 42577,
+      "users": 40963,
+      "new_users": 38745,
+      "pageviews": 97778,
+      "engagement_rate_pct": 68.77
+    },
+    "ga4_direct_en_2026": {
+      "sessions": 47330,
+      "engaged_sessions": 33684,
+      "users": 31595,
+      "new_users": 29195,
+      "pageviews": 74989,
+      "engagement_rate_pct": 71.17
+    }
+  },
+  "metrikaBehavior": {
+    "ru_2025": {
+      "visits": 93330,
+      "bounce_rate_pct": 17.78,
+      "page_depth": 1.62,
+      "avg_visit_duration_seconds": 586.97
+    },
+    "ru_2026": {
+      "visits": 71045,
+      "bounce_rate_pct": 17.43,
+      "page_depth": 2.25,
+      "avg_visit_duration_seconds": 972.12
+    },
+    "en_2025": {
+      "visits": 40958,
+      "bounce_rate_pct": 26.79,
+      "page_depth": 2.31,
+      "avg_visit_duration_seconds": 595.35
+    },
+    "en_2026": {
+      "visits": 27343,
+      "bounce_rate_pct": 25.59,
+      "page_depth": 3.14,
+      "avg_visit_duration_seconds": 937.93
+    }
+  },
+  "gsc": {
+    "ru": {
+      "year2026": {
+        "clicks": 76908,
+        "impressions": 7496960,
+        "ctr_pct": 1.0259,
+        "avg_position": 7.6107
+      },
+      "q4_2026": {
+        "clicks": 13842,
+        "impressions": 934502,
+        "ctr_pct": 1.4812,
+        "avg_position": 7.5146
+      },
+      "q4_2025": {
+        "clicks": 26414,
+        "impressions": 2628150,
+        "ctr_pct": 1.005,
+        "avg_position": 7.5125
+      },
+      "q4_yoy": {
+        "clicks_pct": -47.6,
+        "impressions_pct": -64.44
+      }
+    },
+    "en": {
+      "year2026": {
+        "clicks": 42205,
+        "impressions": 4882838,
+        "ctr_pct": 0.8644,
+        "avg_position": 13.5006
+      },
+      "q4_2026": {
+        "clicks": 6652,
+        "impressions": 620139,
+        "ctr_pct": 1.0727,
+        "avg_position": 14.168
+      },
+      "q4_2025": {
+        "clicks": 14015,
+        "impressions": 1242308,
+        "ctr_pct": 1.1281,
+        "avg_position": 14.5066
+      },
+      "q4_yoy": {
+        "clicks_pct": -52.54,
+        "impressions_pct": -50.08
+      }
+    }
+  },
+  "purchases": {
+    "2025": {
+      "new_payers_total": 1494,
+      "new_payers_organic": 373,
+      "revenue_organic_rub": 6432048.27,
+      "invoices_organic": 474
+    },
+    "2026": {
+      "new_payers_total": 1757,
+      "new_payers_organic": 395,
+      "revenue_organic_rub": 6874340.1,
+      "invoices_organic": 461
+    },
+    "yoy": {
+      "new_payers_total_pct": 17.6,
+      "new_payers_organic_pct": 5.9,
+      "revenue_organic_pct": 6.88,
+      "invoices_organic_pct": -2.74
+    },
+    "products2026": [
+      {
+        "product": "L7",
+        "new_payers": 274,
+        "revenue_rub": 4294975.369999999,
+        "invoices": 305
+      },
+      {
+        "product": "VDS",
+        "new_payers": 47,
+        "revenue_rub": 969953.6799999999,
+        "invoices": 48
+      },
+      {
+        "product": "DS",
+        "new_payers": 15,
+        "revenue_rub": 910991.25,
+        "invoices": 15
+      },
+      {
+        "product": "Хостинг",
+        "new_payers": 33,
+        "revenue_rub": 251421.86,
+        "invoices": 36
+      },
+      {
+        "product": "L3-4",
+        "new_payers": 31,
+        "revenue_rub": 246044.47999999998,
+        "invoices": 32
+      }
+    ]
+  },
+  "ga4Events": {
+    "ru": {
+      "Organic Search": {
+        "sessions": 115224,
+        "key_events": 6379,
+        "per_100_sessions": 5.54
+      },
+      "Direct": {
+        "sessions": 65541,
+        "key_events": 4876,
+        "per_100_sessions": 7.44
+      },
+      "Paid Search": {
+        "sessions": 28584,
+        "key_events": 2086,
+        "per_100_sessions": 7.3
+      },
+      "Referral": {
+        "sessions": 18869,
+        "key_events": 819,
+        "per_100_sessions": 4.34
+      },
+      "Paid Other": {
+        "sessions": 4482,
+        "key_events": 228,
+        "per_100_sessions": 5.09
+      },
+      "Unassigned": {
+        "sessions": 3941,
+        "key_events": 337,
+        "per_100_sessions": 8.55
+      },
+      "AI Assistant": {
+        "sessions": 543,
+        "key_events": 36,
+        "per_100_sessions": 6.63
+      },
+      "Email": {
+        "sessions": 338,
+        "key_events": 29,
+        "per_100_sessions": 8.58
+      },
+      "Display": {
+        "sessions": 177,
+        "key_events": 13,
+        "per_100_sessions": 7.34
+      },
+      "Organic Social": {
+        "sessions": 151,
+        "key_events": 8,
+        "per_100_sessions": 5.3
+      },
+      "Organic Video": {
+        "sessions": 134,
+        "key_events": 9,
+        "per_100_sessions": 6.72
+      },
+      "Cross-network": {
+        "sessions": 101,
+        "key_events": 0,
+        "per_100_sessions": 0
+      },
+      "Mobile Push Notifications": {
+        "sessions": 4,
+        "key_events": 0,
+        "per_100_sessions": 0
+      }
+    },
+    "en": {
+      "Direct": {
+        "sessions": 96831,
+        "key_events": 5945,
+        "per_100_sessions": 6.14
+      },
+      "Organic Search": {
+        "sessions": 47330,
+        "key_events": 4331,
+        "per_100_sessions": 9.15
+      },
+      "Unassigned": {
+        "sessions": 31137,
+        "key_events": 194,
+        "per_100_sessions": 0.62
+      },
+      "Paid Search": {
+        "sessions": 14353,
+        "key_events": 2801,
+        "per_100_sessions": 19.52
+      },
+      "Referral": {
+        "sessions": 12048,
+        "key_events": 857,
+        "per_100_sessions": 7.11
+      },
+      "Cross-network": {
+        "sessions": 444,
+        "key_events": 45,
+        "per_100_sessions": 10.14
+      },
+      "AI Assistant": {
+        "sessions": 380,
+        "key_events": 32,
+        "per_100_sessions": 8.42
+      },
+      "Organic Social": {
+        "sessions": 227,
+        "key_events": 11,
+        "per_100_sessions": 4.85
+      },
+      "Email": {
+        "sessions": 125,
+        "key_events": 10,
+        "per_100_sessions": 8
+      },
+      "Paid Other": {
+        "sessions": 121,
+        "key_events": 3,
+        "per_100_sessions": 2.48
+      },
+      "Display": {
+        "sessions": 93,
+        "key_events": 0,
+        "per_100_sessions": 0
+      },
+      "Organic Video": {
+        "sessions": 7,
+        "key_events": 4,
+        "per_100_sessions": 57.14
+      },
+      "Mobile Push Notifications": {
+        "sessions": 1,
+        "key_events": 0,
+        "per_100_sessions": 0
+      },
+      "Organic Shopping": {
+        "sessions": 1,
+        "key_events": 0,
+        "per_100_sessions": 0
+      }
+    }
+  },
+  "topvisor": {
+    "october": [
+      {
+        "event_date": "2025-10-10",
+        "project": "ddos-guard.ru",
+        "engine": "Bing",
+        "keywords": "135",
+        "positioned": "135",
+        "top3": "117",
+        "top10": "134",
+        "top50": "135",
+        "avg_position": "1.8296296296296296"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "ddos-guard.ru",
+        "engine": "Bing",
+        "keywords": "115",
+        "positioned": "94",
+        "top3": "72",
+        "top10": "91",
+        "top50": "94",
+        "avg_position": "2.6063829787234043"
+      },
+      {
+        "event_date": "2025-10-10",
+        "project": "ddos-guard.ru",
+        "engine": "Google",
+        "keywords": "135",
+        "positioned": "135",
+        "top3": "51",
+        "top10": "96",
+        "top50": "129",
+        "avg_position": "11.1629629629629630"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "ddos-guard.ru",
+        "engine": "Google",
+        "keywords": "115",
+        "positioned": "102",
+        "top3": "21",
+        "top10": "60",
+        "top50": "101",
+        "avg_position": "12.4901960784313725"
+      },
+      {
+        "event_date": "2025-10-10",
+        "project": "Блог DDoS-Guard",
+        "engine": "Bing",
+        "keywords": "254",
+        "positioned": "254",
+        "top3": "193",
+        "top10": "254",
+        "top50": "254",
+        "avg_position": "2.4409448818897638"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "Блог DDoS-Guard",
+        "engine": "Bing",
+        "keywords": "248",
+        "positioned": "215",
+        "top3": "163",
+        "top10": "215",
+        "top50": "215",
+        "avg_position": "2.3534883720930233"
+      },
+      {
+        "event_date": "2025-10-10",
+        "project": "Блог DDoS-Guard",
+        "engine": "Google",
+        "keywords": "254",
+        "positioned": "254",
+        "top3": "59",
+        "top10": "149",
+        "top50": "249",
+        "avg_position": "12.4724409448818898"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "Блог DDoS-Guard",
+        "engine": "Google",
+        "keywords": "248",
+        "positioned": "244",
+        "top3": "74",
+        "top10": "150",
+        "top50": "243",
+        "avg_position": "10.6762295081967213"
+      },
+      {
+        "event_date": "2025-10-10",
+        "project": "Термины DDoS-Guard",
+        "engine": "Bing",
+        "keywords": "88",
+        "positioned": "88",
+        "top3": "48",
+        "top10": "88",
+        "top50": "88",
+        "avg_position": "3.2727272727272727"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "Термины DDoS-Guard",
+        "engine": "Bing",
+        "keywords": "114",
+        "positioned": "79",
+        "top3": "40",
+        "top10": "79",
+        "top50": "79",
+        "avg_position": "3.9620253164556962"
+      },
+      {
+        "event_date": "2025-10-10",
+        "project": "Термины DDoS-Guard",
+        "engine": "Google",
+        "keywords": "88",
+        "positioned": "88",
+        "top3": "2",
+        "top10": "24",
+        "top50": "84",
+        "avg_position": "22.2159090909090909"
+      },
+      {
+        "event_date": "2026-10-10",
+        "project": "Термины DDoS-Guard",
+        "engine": "Google",
+        "keywords": "114",
+        "positioned": "110",
+        "top3": "7",
+        "top10": "43",
+        "top50": "105",
+        "avg_position": "16.9818181818181818"
+      }
+    ]
+  },
+  "dataChecks": {
+    "apiErrors": [],
+    "notes": 117,
+    "googleUpdates": 7,
+    "gscQueries": 200,
+    "gscPages": 120,
+    "topvisorMapping": 6,
+    "cwvNovemberInp": 11254.028252873562,
+    "gscDimensionApiErrors": []
+  },
+  "gscDimensions": {
+    "ru": {
+      "year2026": {
+        "api_rows": 49568,
+        "clicks_in_query_rows": 38210,
+        "clicks_in_date_only_api": 76908,
+        "query_row_coverage_pct": 49.68,
+        "brand_clicks": 17651,
+        "nonbrand_clicks": 20559,
+        "brand_impressions": 59252,
+        "nonbrand_impressions": 4781024
+      },
+      "q4_2026": {
+        "api_rows": 15618,
+        "clicks_in_query_rows": 7597,
+        "clicks_in_date_only_api": 13842,
+        "query_row_coverage_pct": 54.88,
+        "brand_clicks": 4595,
+        "nonbrand_clicks": 3002,
+        "brand_impressions": 14258,
+        "nonbrand_impressions": 554297
+      },
+      "q4_2025": {
+        "api_rows": 22014,
+        "clicks_in_query_rows": 8806,
+        "clicks_in_date_only_api": 26414,
+        "query_row_coverage_pct": 33.34,
+        "brand_clicks": 3039,
+        "nonbrand_clicks": 5767,
+        "brand_impressions": 9626,
+        "nonbrand_impressions": 1317737
+      },
+      "q4_yoy": {
+        "brand_clicks_pct": 51.2,
+        "nonbrand_clicks_pct": -47.95,
+        "brand_impressions_pct": 48.12,
+        "nonbrand_impressions_pct": -57.94
+      }
+    },
+    "en": {
+      "year2026": {
+        "api_rows": 40466,
+        "clicks_in_query_rows": 25234,
+        "clicks_in_date_only_api": 42205,
+        "query_row_coverage_pct": 59.79,
+        "brand_clicks": 17104,
+        "nonbrand_clicks": 8130,
+        "brand_impressions": 129158,
+        "nonbrand_impressions": 2801164
+      },
+      "q4_2026": {
+        "api_rows": 12919,
+        "clicks_in_query_rows": 4216,
+        "clicks_in_date_only_api": 6652,
+        "query_row_coverage_pct": 63.38,
+        "brand_clicks": 2808,
+        "nonbrand_clicks": 1408,
+        "brand_impressions": 24363,
+        "nonbrand_impressions": 417656
+      },
+      "q4_2025": {
+        "api_rows": 13215,
+        "clicks_in_query_rows": 6693,
+        "clicks_in_date_only_api": 14015,
+        "query_row_coverage_pct": 47.76,
+        "brand_clicks": 4630,
+        "nonbrand_clicks": 2063,
+        "brand_impressions": 25452,
+        "nonbrand_impressions": 629645
+      },
+      "q4_yoy": {
+        "brand_clicks_pct": -39.35,
+        "nonbrand_clicks_pct": -31.75,
+        "brand_impressions_pct": -4.28,
+        "nonbrand_impressions_pct": -33.67
+      }
+    }
+  }
+}

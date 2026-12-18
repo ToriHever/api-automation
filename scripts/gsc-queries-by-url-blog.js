@@ -1,8 +1,8 @@
 // scripts/gsc-queries-by-url-blog.js
 // Все запросы (без ограничения топ-20) для списка статей блога ddos-guard.ru/blog
 // за последние 3 месяца. Использует существующую OAuth-авторизацию
-// (core/GoogleAuthManager.js) и ту же таблицу, что и gsc-top-queries-by-url.js
-// (gsc.top_queries_by_page) — те же колонки подходят, просто без среза по топ-20.
+// (core/GoogleAuthManager.js) и отдельную таблицу gsc.top_queries_by_page.
+// Запросы сохраняются без среза по топ-20.
 // Не трогает services/gsc/GSCCollector.js и его ежедневный сбор — отдельный процесс.
 //
 // Запуск: node scripts/gsc-queries-by-url-blog.js

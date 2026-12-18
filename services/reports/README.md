@@ -27,7 +27,7 @@
 | Норма, коридор, отклонение | `scripts/seo-traffic-norm.js` | `reports.seo_traffic_norm` |
 | Состав Google-трафика по сегментам (GSC) | `scripts/gsc-segments-monthly.js` | `reports.gsc_segment_monthly`, вью `v_gsc_segment_share` |
 | Спрос Wordstat: сбор частотности | `scripts/wordstat-product-demand.js` | `reports.demand_phrases`, `wordstat.dynamics_range` |
-| Пул фраз спроса: из GSC, бренд, контроль, дубли | `scripts/demand-pool-from-gsc.js`, `demand-pool-brand.js`, `demand-pool-control.js`, `demand-pool-dedupe.js` | `reports.demand_phrases` (source: topvisor / gsc / brand / control) |
+| Пул фраз спроса: из GSC, бренд, дубли | `scripts/demand-pool-from-gsc.js`, `demand-pool-brand.js`, `demand-pool-dedupe.js` | `reports.demand_phrases` (source: topvisor / gsc / brand / control) |
 | Спрос: индекс и год к году | `scripts/seasonality-index.js --series demand` | вью `v_demand_index_monthly`, `v_demand_index_yoy` (сумма — `v_demand_product_monthly`) |
 | Вью для отчёта | `services/reports/report_views.sql` | `reports.v_seo_norm_report`, `v_seo_norm_latest` |
 | HTML-отчёт для DataLens | `reports/seo-norm-datalens/` | — |

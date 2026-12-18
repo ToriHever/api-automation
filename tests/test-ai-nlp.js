@@ -4,8 +4,8 @@ const test = require('node:test');
 const assert = require('node:assert');
 const { extractJson, estimateTokens } = require('../services/ai-nlp/YandexAiClient');
 const { normalizeUrl, clusterBySerp, cosine, centroid, nearestCentroid, parseArgs } = require('../services/ai-nlp/lib');
-const { sanitize: sanitizeIntent } = require('../scripts/ai-classify-requests.js');
-const { sanitize: sanitizeSnippet } = require('../scripts/ai-analyze-snippets.js');
+const { sanitize: sanitizeIntent } = require('../scripts/AI-Yandex/ai-classify-requests.js');
+const { sanitize: sanitizeSnippet } = require('../scripts/AI-Yandex/ai-analyze-snippets.js');
 
 test('extractJson: чистый массив, ```-ограждение и текст вокруг', () => {
     assert.deepStrictEqual(extractJson('[{"i":1}]'), [{ i: 1 }]);

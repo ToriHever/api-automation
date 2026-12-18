@@ -1,0 +1,3804 @@
+{
+  "generatedAt": "2026-12-16T12:36:22.995Z",
+  "sourceErrors": [],
+  "gscPages": [
+    {
+      "site": "ru",
+      "page": "/",
+      "q4_2025": {
+        "clicks": 4207,
+        "impressions": 77780,
+        "ctr_pct": 5.4088,
+        "position": 8.6111
+      },
+      "q4_2026": {
+        "clicks": 5977,
+        "impressions": 61733,
+        "ctr_pct": 9.682,
+        "position": 6.5662
+      },
+      "comparison_2026": {
+        "clicks": 9403,
+        "impressions": 104193,
+        "ctr_pct": 9.0246,
+        "position": 6.564
+      },
+      "l3_pre_2026": {
+        "clicks": 2086,
+        "impressions": 31621,
+        "ctr_pct": 6.5969,
+        "position": 12.4398
+      },
+      "l3_post_2026": {
+        "clicks": 1923,
+        "impressions": 28353,
+        "ctr_pct": 6.7824,
+        "position": 10.1639
+      },
+      "captcha_post_2026": {
+        "clicks": 7084,
+        "impressions": 71505,
+        "ctr_pct": 9.907,
+        "position": 6.3534
+      },
+      "q4_clicks_yoy_pct": 42.07,
+      "q4_impressions_yoy_pct": -20.63
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "q4_2025": {
+        "clicks": 204,
+        "impressions": 49503,
+        "ctr_pct": 0.4121,
+        "position": 6.3669
+      },
+      "q4_2026": {
+        "clicks": 236,
+        "impressions": 16959,
+        "ctr_pct": 1.3916,
+        "position": 6.8023
+      },
+      "comparison_2026": {
+        "clicks": 373,
+        "impressions": 33623,
+        "ctr_pct": 1.1094,
+        "position": 8.6753
+      },
+      "l3_pre_2026": {
+        "clicks": 88,
+        "impressions": 6936,
+        "ctr_pct": 1.2687,
+        "position": 8.8382
+      },
+      "l3_post_2026": {
+        "clicks": 73,
+        "impressions": 7235,
+        "ctr_pct": 1.009,
+        "position": 9.4838
+      },
+      "captcha_post_2026": {
+        "clicks": 275,
+        "impressions": 21722,
+        "ctr_pct": 1.266,
+        "position": 6.9846
+      },
+      "q4_clicks_yoy_pct": 15.69,
+      "q4_impressions_yoy_pct": -65.74
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "q4_2025": {
+        "clicks": 42,
+        "impressions": 26857,
+        "ctr_pct": 0.1564,
+        "position": 4.5416
+      },
+      "q4_2026": {
+        "clicks": 26,
+        "impressions": 1675,
+        "ctr_pct": 1.5522,
+        "position": 8.1439
+      },
+      "comparison_2026": {
+        "clicks": 44,
+        "impressions": 3148,
+        "ctr_pct": 1.3977,
+        "position": 13.1652
+      },
+      "l3_pre_2026": {
+        "clicks": 21,
+        "impressions": 1098,
+        "ctr_pct": 1.9126,
+        "position": 8.2769
+      },
+      "l3_post_2026": {
+        "clicks": 15,
+        "impressions": 913,
+        "ctr_pct": 1.6429,
+        "position": 8.3067
+      },
+      "captcha_post_2026": {
+        "clicks": 31,
+        "impressions": 1910,
+        "ctr_pct": 1.623,
+        "position": 8.0314
+      },
+      "q4_clicks_yoy_pct": -38.1,
+      "q4_impressions_yoy_pct": -93.76
+    },
+    {
+      "site": "ru",
+      "page": "/captcha",
+      "q4_2025": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "q4_2026": {
+        "clicks": 232,
+        "impressions": 2043,
+        "ctr_pct": 11.3558,
+        "position": 6.2775
+      },
+      "comparison_2026": {
+        "clicks": 254,
+        "impressions": 2279,
+        "ctr_pct": 11.1452,
+        "position": 6.8183
+      },
+      "l3_pre_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "l3_post_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "captcha_post_2026": {
+        "clicks": 254,
+        "impressions": 2279,
+        "ctr_pct": 11.1452,
+        "position": 6.8183
+      },
+      "q4_clicks_yoy_pct": null,
+      "q4_impressions_yoy_pct": null
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "q4_2025": {
+        "clicks": 43,
+        "impressions": 7635,
+        "ctr_pct": 0.5632,
+        "position": 5.7785
+      },
+      "q4_2026": {
+        "clicks": 86,
+        "impressions": 5333,
+        "ctr_pct": 1.6126,
+        "position": 11.0653
+      },
+      "comparison_2026": {
+        "clicks": 114,
+        "impressions": 9023,
+        "ctr_pct": 1.2634,
+        "position": 12.9034
+      },
+      "l3_pre_2026": {
+        "clicks": 38,
+        "impressions": 3359,
+        "ctr_pct": 1.1313,
+        "position": 8.3525
+      },
+      "l3_post_2026": {
+        "clicks": 211,
+        "impressions": 3606,
+        "ctr_pct": 5.8514,
+        "position": 8.8505
+      },
+      "captcha_post_2026": {
+        "clicks": 95,
+        "impressions": 6261,
+        "ctr_pct": 1.5173,
+        "position": 10.8638
+      },
+      "q4_clicks_yoy_pct": 100,
+      "q4_impressions_yoy_pct": -30.15
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "q4_2025": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "q4_2026": {
+        "clicks": 669,
+        "impressions": 3618,
+        "ctr_pct": 18.4909,
+        "position": 4.6399
+      },
+      "comparison_2026": {
+        "clicks": 921,
+        "impressions": 6625,
+        "ctr_pct": 13.9019,
+        "position": 5.7085
+      },
+      "l3_pre_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "l3_post_2026": {
+        "clicks": 1,
+        "impressions": 16,
+        "ctr_pct": 6.25,
+        "position": 7.25
+      },
+      "captcha_post_2026": {
+        "clicks": 755,
+        "impressions": 4405,
+        "ctr_pct": 17.1396,
+        "position": 5.0009
+      },
+      "q4_clicks_yoy_pct": null,
+      "q4_impressions_yoy_pct": null
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "q4_2025": {
+        "clicks": 59,
+        "impressions": 8310,
+        "ctr_pct": 0.71,
+        "position": 3.5614
+      },
+      "q4_2026": {
+        "clicks": 89,
+        "impressions": 11860,
+        "ctr_pct": 0.7504,
+        "position": 4.0126
+      },
+      "comparison_2026": {
+        "clicks": 132,
+        "impressions": 18844,
+        "ctr_pct": 0.7005,
+        "position": 5.2425
+      },
+      "l3_pre_2026": {
+        "clicks": 30,
+        "impressions": 4696,
+        "ctr_pct": 0.6388,
+        "position": 3.5907
+      },
+      "l3_post_2026": {
+        "clicks": 29,
+        "impressions": 4433,
+        "ctr_pct": 0.6542,
+        "position": 2.7857
+      },
+      "captcha_post_2026": {
+        "clicks": 103,
+        "impressions": 13994,
+        "ctr_pct": 0.736,
+        "position": 4.5837
+      },
+      "q4_clicks_yoy_pct": 50.85,
+      "q4_impressions_yoy_pct": 42.72
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "q4_2025": {
+        "clicks": 124,
+        "impressions": 33593,
+        "ctr_pct": 0.3691,
+        "position": 13.0845
+      },
+      "q4_2026": {
+        "clicks": 106,
+        "impressions": 6550,
+        "ctr_pct": 1.6183,
+        "position": 21.1499
+      },
+      "comparison_2026": {
+        "clicks": 163,
+        "impressions": 9365,
+        "ctr_pct": 1.7405,
+        "position": 19.6814
+      },
+      "l3_pre_2026": {
+        "clicks": 43,
+        "impressions": 4641,
+        "ctr_pct": 0.9265,
+        "position": 10.0312
+      },
+      "l3_post_2026": {
+        "clicks": 27,
+        "impressions": 3197,
+        "ctr_pct": 0.8445,
+        "position": 15.2005
+      },
+      "captcha_post_2026": {
+        "clicks": 129,
+        "impressions": 7377,
+        "ctr_pct": 1.7487,
+        "position": 19.8452
+      },
+      "q4_clicks_yoy_pct": -14.52,
+      "q4_impressions_yoy_pct": -80.5
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "q4_2025": {
+        "clicks": 44,
+        "impressions": 5856,
+        "ctr_pct": 0.7514,
+        "position": 7.7213
+      },
+      "q4_2026": {
+        "clicks": 267,
+        "impressions": 5403,
+        "ctr_pct": 4.9417,
+        "position": 4.5205
+      },
+      "comparison_2026": {
+        "clicks": 418,
+        "impressions": 9735,
+        "ctr_pct": 4.2938,
+        "position": 4.6693
+      },
+      "l3_pre_2026": {
+        "clicks": 46,
+        "impressions": 2506,
+        "ctr_pct": 1.8356,
+        "position": 7.5726
+      },
+      "l3_post_2026": {
+        "clicks": 53,
+        "impressions": 2695,
+        "ctr_pct": 1.9666,
+        "position": 6.7328
+      },
+      "captcha_post_2026": {
+        "clicks": 325,
+        "impressions": 6629,
+        "ctr_pct": 4.9027,
+        "position": 4.477
+      },
+      "q4_clicks_yoy_pct": 506.82,
+      "q4_impressions_yoy_pct": -7.74
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "q4_2025": {
+        "clicks": 6603,
+        "impressions": 348067,
+        "ctr_pct": 1.897,
+        "position": 10.3145
+      },
+      "q4_2026": {
+        "clicks": 4407,
+        "impressions": 239506,
+        "ctr_pct": 1.84,
+        "position": 7.4633
+      },
+      "comparison_2026": {
+        "clicks": 7688,
+        "impressions": 415905,
+        "ctr_pct": 1.8485,
+        "position": 7.3196
+      },
+      "l3_pre_2026": {
+        "clicks": 2252,
+        "impressions": 93460,
+        "ctr_pct": 2.4096,
+        "position": 8.6712
+      },
+      "l3_post_2026": {
+        "clicks": 2227,
+        "impressions": 101181,
+        "ctr_pct": 2.201,
+        "position": 9.4267
+      },
+      "captcha_post_2026": {
+        "clicks": 5376,
+        "impressions": 284654,
+        "ctr_pct": 1.8886,
+        "position": 7.372
+      },
+      "q4_clicks_yoy_pct": -33.26,
+      "q4_impressions_yoy_pct": -31.19
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "q4_2025": {
+        "clicks": 152,
+        "impressions": 163735,
+        "ctr_pct": 0.0928,
+        "position": 8.5888
+      },
+      "q4_2026": {
+        "clicks": 51,
+        "impressions": 12395,
+        "ctr_pct": 0.4115,
+        "position": 3.9635
+      },
+      "comparison_2026": {
+        "clicks": 111,
+        "impressions": 24788,
+        "ctr_pct": 0.4478,
+        "position": 4.8511
+      },
+      "l3_pre_2026": {
+        "clicks": 23,
+        "impressions": 8018,
+        "ctr_pct": 0.2869,
+        "position": 9.3829
+      },
+      "l3_post_2026": {
+        "clicks": 23,
+        "impressions": 9405,
+        "ctr_pct": 0.2446,
+        "position": 6.6822
+      },
+      "captcha_post_2026": {
+        "clicks": 71,
+        "impressions": 15865,
+        "ctr_pct": 0.4475,
+        "position": 3.8865
+      },
+      "q4_clicks_yoy_pct": -66.45,
+      "q4_impressions_yoy_pct": -92.43
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "q4_2025": {
+        "clicks": 19,
+        "impressions": 63690,
+        "ctr_pct": 0.0298,
+        "position": 9.6121
+      },
+      "q4_2026": {
+        "clicks": 23,
+        "impressions": 3879,
+        "ctr_pct": 0.5929,
+        "position": 17.297
+      },
+      "comparison_2026": {
+        "clicks": 28,
+        "impressions": 6189,
+        "ctr_pct": 0.4524,
+        "position": 20.5914
+      },
+      "l3_pre_2026": {
+        "clicks": 10,
+        "impressions": 1626,
+        "ctr_pct": 0.615,
+        "position": 8.1863
+      },
+      "l3_post_2026": {
+        "clicks": 6,
+        "impressions": 1900,
+        "ctr_pct": 0.3158,
+        "position": 10.8058
+      },
+      "captcha_post_2026": {
+        "clicks": 24,
+        "impressions": 4173,
+        "ctr_pct": 0.5751,
+        "position": 17.7659
+      },
+      "q4_clicks_yoy_pct": 21.05,
+      "q4_impressions_yoy_pct": -93.91
+    },
+    {
+      "site": "en",
+      "page": "/captcha",
+      "q4_2025": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "q4_2026": {
+        "clicks": 70,
+        "impressions": 1513,
+        "ctr_pct": 4.6266,
+        "position": 5.0145
+      },
+      "comparison_2026": {
+        "clicks": 78,
+        "impressions": 1686,
+        "ctr_pct": 4.6263,
+        "position": 5.1204
+      },
+      "l3_pre_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "l3_post_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "captcha_post_2026": {
+        "clicks": 78,
+        "impressions": 1686,
+        "ctr_pct": 4.6263,
+        "position": 5.1204
+      },
+      "q4_clicks_yoy_pct": null,
+      "q4_impressions_yoy_pct": null
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "q4_2025": {
+        "clicks": 35,
+        "impressions": 16447,
+        "ctr_pct": 0.2128,
+        "position": 10.8177
+      },
+      "q4_2026": {
+        "clicks": 48,
+        "impressions": 12356,
+        "ctr_pct": 0.3885,
+        "position": 10.6127
+      },
+      "comparison_2026": {
+        "clicks": 82,
+        "impressions": 23097,
+        "ctr_pct": 0.355,
+        "position": 9.5647
+      },
+      "l3_pre_2026": {
+        "clicks": 29,
+        "impressions": 9347,
+        "ctr_pct": 0.3103,
+        "position": 7.3236
+      },
+      "l3_post_2026": {
+        "clicks": 26,
+        "impressions": 8116,
+        "ctr_pct": 0.3204,
+        "position": 10.0166
+      },
+      "captcha_post_2026": {
+        "clicks": 62,
+        "impressions": 15073,
+        "ctr_pct": 0.4113,
+        "position": 10.0676
+      },
+      "q4_clicks_yoy_pct": 37.14,
+      "q4_impressions_yoy_pct": -24.87
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "q4_2025": {
+        "clicks": 11,
+        "impressions": 853,
+        "ctr_pct": 1.2896,
+        "position": 16.6038
+      },
+      "q4_2026": {
+        "clicks": 18,
+        "impressions": 479,
+        "ctr_pct": 3.7578,
+        "position": 7.071
+      },
+      "comparison_2026": {
+        "clicks": 22,
+        "impressions": 845,
+        "ctr_pct": 2.6036,
+        "position": 8.1183
+      },
+      "l3_pre_2026": {
+        "clicks": 2,
+        "impressions": 192,
+        "ctr_pct": 1.0417,
+        "position": 13.9063
+      },
+      "l3_post_2026": {
+        "clicks": 3,
+        "impressions": 251,
+        "ctr_pct": 1.1952,
+        "position": 25.4143
+      },
+      "captcha_post_2026": {
+        "clicks": 19,
+        "impressions": 567,
+        "ctr_pct": 3.351,
+        "position": 7.1235
+      },
+      "q4_clicks_yoy_pct": 63.64,
+      "q4_impressions_yoy_pct": -43.85
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "q4_2025": {
+        "clicks": 90,
+        "impressions": 154357,
+        "ctr_pct": 0.0583,
+        "position": 8.3274
+      },
+      "q4_2026": {
+        "clicks": 83,
+        "impressions": 21636,
+        "ctr_pct": 0.3836,
+        "position": 4.9574
+      },
+      "comparison_2026": {
+        "clicks": 124,
+        "impressions": 36895,
+        "ctr_pct": 0.3361,
+        "position": 4.8714
+      },
+      "l3_pre_2026": {
+        "clicks": 30,
+        "impressions": 9951,
+        "ctr_pct": 0.3015,
+        "position": 3.6957
+      },
+      "l3_post_2026": {
+        "clicks": 45,
+        "impressions": 12034,
+        "ctr_pct": 0.3739,
+        "position": 3.2867
+      },
+      "captcha_post_2026": {
+        "clicks": 98,
+        "impressions": 26347,
+        "ctr_pct": 0.372,
+        "position": 4.7436
+      },
+      "q4_clicks_yoy_pct": -7.78,
+      "q4_impressions_yoy_pct": -85.98
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "q4_2025": {
+        "clicks": 117,
+        "impressions": 67964,
+        "ctr_pct": 0.1721,
+        "position": 9.3123
+      },
+      "q4_2026": {
+        "clicks": 62,
+        "impressions": 6172,
+        "ctr_pct": 1.0045,
+        "position": 18.2774
+      },
+      "comparison_2026": {
+        "clicks": 117,
+        "impressions": 10691,
+        "ctr_pct": 1.0944,
+        "position": 17.2012
+      },
+      "l3_pre_2026": {
+        "clicks": 34,
+        "impressions": 3961,
+        "ctr_pct": 0.8584,
+        "position": 9.7253
+      },
+      "l3_post_2026": {
+        "clicks": 34,
+        "impressions": 4444,
+        "ctr_pct": 0.7651,
+        "position": 11.7606
+      },
+      "captcha_post_2026": {
+        "clicks": 80,
+        "impressions": 7497,
+        "ctr_pct": 1.0671,
+        "position": 17.1082
+      },
+      "q4_clicks_yoy_pct": -47.01,
+      "q4_impressions_yoy_pct": -90.92
+    },
+    {
+      "site": "en",
+      "page": "/migration",
+      "q4_2025": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "q4_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "comparison_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "l3_pre_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "l3_post_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "captcha_post_2026": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr_pct": null,
+        "position": null
+      },
+      "q4_clicks_yoy_pct": null,
+      "q4_impressions_yoy_pct": null
+    }
+  ],
+  "homepageQueries": {
+    "ru": {
+      "comparison_2025": {
+        "all": {
+          "clicks": 5254,
+          "impressions": 95848,
+          "ctr_pct": 5.4816,
+          "position": 10.6363
+        },
+        "brand": {
+          "clicks": 4591,
+          "impressions": 15086,
+          "ctr_pct": 30.4322,
+          "position": 3.7768
+        },
+        "nonbrand": {
+          "clicks": 663,
+          "impressions": 80762,
+          "ctr_pct": 0.8209,
+          "position": 11.9176
+        }
+      },
+      "comparison_2026": {
+        "all": {
+          "clicks": 7362,
+          "impressions": 74754,
+          "ctr_pct": 9.8483,
+          "position": 6.7337
+        },
+        "brand": {
+          "clicks": 6808,
+          "impressions": 20538,
+          "ctr_pct": 33.1483,
+          "position": 2.7122
+        },
+        "nonbrand": {
+          "clicks": 554,
+          "impressions": 54216,
+          "ctr_pct": 1.0218,
+          "position": 8.2572
+        }
+      },
+      "jan_2026": {
+        "all": {
+          "clicks": 1282,
+          "impressions": 20694,
+          "ctr_pct": 6.195,
+          "position": 8.3106
+        },
+        "brand": {
+          "clicks": 1095,
+          "impressions": 3514,
+          "ctr_pct": 31.1611,
+          "position": 3.9912
+        },
+        "nonbrand": {
+          "clicks": 187,
+          "impressions": 17180,
+          "ctr_pct": 1.0885,
+          "position": 9.1941
+        }
+      },
+      "nov_2026": {
+        "all": {
+          "clicks": 1852,
+          "impressions": 17797,
+          "ctr_pct": 10.4062,
+          "position": 6.2899
+        },
+        "brand": {
+          "clicks": 1699,
+          "impressions": 5383,
+          "ctr_pct": 31.5623,
+          "position": 2.7043
+        },
+        "nonbrand": {
+          "clicks": 153,
+          "impressions": 12414,
+          "ctr_pct": 1.2325,
+          "position": 7.8447
+        }
+      }
+    },
+    "en": {
+      "comparison_2025": {
+        "all": {
+          "clicks": 8361,
+          "impressions": 503038,
+          "ctr_pct": 1.6621,
+          "position": 12.9715
+        },
+        "brand": {
+          "clicks": 6977,
+          "impressions": 40341,
+          "ctr_pct": 17.2951,
+          "position": 2.3006
+        },
+        "nonbrand": {
+          "clicks": 1384,
+          "impressions": 462697,
+          "ctr_pct": 0.2991,
+          "position": 13.9018
+        }
+      },
+      "comparison_2026": {
+        "all": {
+          "clicks": 6105,
+          "impressions": 357239,
+          "ctr_pct": 1.7089,
+          "position": 7.55
+        },
+        "brand": {
+          "clicks": 4741,
+          "impressions": 37796,
+          "ctr_pct": 12.5437,
+          "position": 2.3098
+        },
+        "nonbrand": {
+          "clicks": 1364,
+          "impressions": 319443,
+          "ctr_pct": 0.427,
+          "position": 8.1701
+        }
+      },
+      "jan_2026": {
+        "all": {
+          "clicks": 1798,
+          "impressions": 103411,
+          "ctr_pct": 1.7387,
+          "position": 13.7079
+        },
+        "brand": {
+          "clicks": 1380,
+          "impressions": 7795,
+          "ctr_pct": 17.7037,
+          "position": 3.184
+        },
+        "nonbrand": {
+          "clicks": 418,
+          "impressions": 95616,
+          "ctr_pct": 0.4372,
+          "position": 14.5658
+        }
+      },
+      "nov_2026": {
+        "all": {
+          "clicks": 1656,
+          "impressions": 78498,
+          "ctr_pct": 2.1096,
+          "position": 8.2591
+        },
+        "brand": {
+          "clicks": 1046,
+          "impressions": 9411,
+          "ctr_pct": 11.1147,
+          "position": 2.4105
+        },
+        "nonbrand": {
+          "clicks": 610,
+          "impressions": 69087,
+          "ctr_pct": 0.8829,
+          "position": 9.0558
+        }
+      }
+    }
+  },
+  "ga4Pages": [
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "comparison_2025",
+      "sessions": 10484,
+      "engaged_sessions": 8596,
+      "users": 6421,
+      "new_users": 5323,
+      "engagement_rate_pct": 81.99,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 395,
+          "key_events": 494,
+          "event_count": 494,
+          "session_rate_pct": 3.7676
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 42,
+          "key_events": 55,
+          "event_count": 55,
+          "session_rate_pct": 0.4006
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "comparison_2026",
+      "sessions": 12571,
+      "engaged_sessions": 10899,
+      "users": 7653,
+      "new_users": 6339,
+      "engagement_rate_pct": 86.7,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 725,
+          "key_events": 970,
+          "event_count": 970,
+          "session_rate_pct": 5.7672
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 78,
+          "key_events": 97,
+          "event_count": 97,
+          "session_rate_pct": 0.6205
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "q4_2026",
+      "sessions": 7833,
+      "engaged_sessions": 6868,
+      "users": 4962,
+      "new_users": 4038,
+      "engagement_rate_pct": 87.68,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 500,
+          "key_events": 661,
+          "event_count": 661,
+          "session_rate_pct": 6.3833
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 17,
+          "key_events": 21,
+          "event_count": 21,
+          "session_rate_pct": 0.217
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "l3_pre_2025",
+      "sessions": 2602,
+      "engaged_sessions": 2275,
+      "users": 1708,
+      "new_users": 1326,
+      "engagement_rate_pct": 87.43,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 104,
+          "key_events": 142,
+          "event_count": 142,
+          "session_rate_pct": 3.9969
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 19,
+          "key_events": 23,
+          "event_count": 23,
+          "session_rate_pct": 0.7302
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "l3_post_2025",
+      "sessions": 1983,
+      "engaged_sessions": 1676,
+      "users": 1381,
+      "new_users": 1063,
+      "engagement_rate_pct": 84.52,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 64,
+          "key_events": 77,
+          "event_count": 77,
+          "session_rate_pct": 3.2274
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 8,
+          "key_events": 23,
+          "event_count": 23,
+          "session_rate_pct": 0.4034
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "l3_pre_2026",
+      "sessions": 2930,
+      "engaged_sessions": 2493,
+      "users": 2051,
+      "new_users": 1539,
+      "engagement_rate_pct": 85.09,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 108,
+          "key_events": 152,
+          "event_count": 152,
+          "session_rate_pct": 3.686
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 231,
+          "key_events": 266,
+          "event_count": 266,
+          "session_rate_pct": 7.884
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "l3_post_2026",
+      "sessions": 2904,
+      "engaged_sessions": 2504,
+      "users": 1809,
+      "new_users": 1330,
+      "engagement_rate_pct": 86.23,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 118,
+          "key_events": 171,
+          "event_count": 171,
+          "session_rate_pct": 4.0634
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 202,
+          "key_events": 288,
+          "event_count": 288,
+          "session_rate_pct": 6.9559
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/",
+      "period": "captcha_post_2026",
+      "sessions": 9478,
+      "engaged_sessions": 8294,
+      "users": 5877,
+      "new_users": 4827,
+      "engagement_rate_pct": 87.51,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 572,
+          "key_events": 767,
+          "event_count": 767,
+          "session_rate_pct": 6.035
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 24,
+          "key_events": 28,
+          "event_count": 28,
+          "session_rate_pct": 0.2532
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "comparison_2025",
+      "sessions": 969,
+      "engaged_sessions": 637,
+      "users": 580,
+      "new_users": 213,
+      "engagement_rate_pct": 65.74,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "comparison_2026",
+      "sessions": 884,
+      "engaged_sessions": 648,
+      "users": 521,
+      "new_users": 183,
+      "engagement_rate_pct": 73.3,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "q4_2026",
+      "sessions": 543,
+      "engaged_sessions": 392,
+      "users": 339,
+      "new_users": 113,
+      "engagement_rate_pct": 72.19,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "l3_pre_2025",
+      "sessions": 228,
+      "engaged_sessions": 149,
+      "users": 183,
+      "new_users": 73,
+      "engagement_rate_pct": 65.35,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "l3_post_2025",
+      "sessions": 209,
+      "engaged_sessions": 134,
+      "users": 127,
+      "new_users": 45,
+      "engagement_rate_pct": 64.11,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "l3_pre_2026",
+      "sessions": 192,
+      "engaged_sessions": 148,
+      "users": 131,
+      "new_users": 47,
+      "engagement_rate_pct": 77.08,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "l3_post_2026",
+      "sessions": 173,
+      "engaged_sessions": 120,
+      "users": 112,
+      "new_users": 29,
+      "engagement_rate_pct": 69.36,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/web-protection",
+      "period": "captcha_post_2026",
+      "sessions": 634,
+      "engaged_sessions": 456,
+      "users": 393,
+      "new_users": 137,
+      "engagement_rate_pct": 71.92,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "comparison_2025",
+      "sessions": 219,
+      "engaged_sessions": 141,
+      "users": 135,
+      "new_users": 58,
+      "engagement_rate_pct": 64.38,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 5,
+          "key_events": 6,
+          "event_count": 6,
+          "session_rate_pct": 2.2831
+        },
+        "l3_activate": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 3,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 1.3699
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "comparison_2026",
+      "sessions": 265,
+      "engaged_sessions": 192,
+      "users": 144,
+      "new_users": 27,
+      "engagement_rate_pct": 72.45,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 5,
+          "key_events": 6,
+          "event_count": 6,
+          "session_rate_pct": 1.8868
+        },
+        "l3_activate": {
+          "sessions_with_event": 19,
+          "key_events": 20,
+          "event_count": 20,
+          "session_rate_pct": 7.1698
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 22,
+          "key_events": 0,
+          "event_count": 28,
+          "session_rate_pct": 8.3019
+        },
+        "add_to_cart": {
+          "sessions_with_event": 10,
+          "key_events": 14,
+          "event_count": 14,
+          "session_rate_pct": 3.7736
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "q4_2026",
+      "sessions": 174,
+      "engaged_sessions": 122,
+      "users": 85,
+      "new_users": 16,
+      "engagement_rate_pct": 70.11,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 4,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 2.2989
+        },
+        "l3_activate": {
+          "sessions_with_event": 15,
+          "key_events": 16,
+          "event_count": 16,
+          "session_rate_pct": 8.6207
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 15,
+          "key_events": 0,
+          "event_count": 16,
+          "session_rate_pct": 8.6207
+        },
+        "add_to_cart": {
+          "sessions_with_event": 7,
+          "key_events": 10,
+          "event_count": 10,
+          "session_rate_pct": 4.023
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "l3_pre_2025",
+      "sessions": 49,
+      "engaged_sessions": 23,
+      "users": 38,
+      "new_users": 18,
+      "engagement_rate_pct": 46.94,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_activate": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "l3_post_2025",
+      "sessions": 33,
+      "engaged_sessions": 17,
+      "users": 29,
+      "new_users": 16,
+      "engagement_rate_pct": 51.52,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_activate": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 3.0303
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "l3_pre_2026",
+      "sessions": 73,
+      "engaged_sessions": 45,
+      "users": 41,
+      "new_users": 14,
+      "engagement_rate_pct": 61.64,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 2.7397
+        },
+        "l3_activate": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 2.7397
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "l3_post_2026",
+      "sessions": 96,
+      "engaged_sessions": 73,
+      "users": 44,
+      "new_users": 10,
+      "engagement_rate_pct": 76.04,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_activate": {
+          "sessions_with_event": 7,
+          "key_events": 11,
+          "event_count": 15,
+          "session_rate_pct": 7.2917
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 4.1667
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/network-protection",
+      "period": "captcha_post_2026",
+      "sessions": 201,
+      "engaged_sessions": 142,
+      "users": 101,
+      "new_users": 20,
+      "engagement_rate_pct": 70.65,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 5,
+          "key_events": 6,
+          "event_count": 6,
+          "session_rate_pct": 2.4876
+        },
+        "l3_activate": {
+          "sessions_with_event": 16,
+          "key_events": 17,
+          "event_count": 17,
+          "session_rate_pct": 7.9602
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 17,
+          "key_events": 0,
+          "event_count": 18,
+          "session_rate_pct": 8.4577
+        },
+        "add_to_cart": {
+          "sessions_with_event": 9,
+          "key_events": 12,
+          "event_count": 12,
+          "session_rate_pct": 4.4776
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/captcha",
+      "period": "comparison_2026",
+      "sessions": 1703,
+      "engaged_sessions": 1346,
+      "users": 1317,
+      "new_users": 1192,
+      "engagement_rate_pct": 79.04,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 69,
+          "key_events": 0,
+          "event_count": 81,
+          "session_rate_pct": 4.0517
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 46,
+          "key_events": 0,
+          "event_count": 47,
+          "session_rate_pct": 2.7011
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 65,
+          "key_events": 0,
+          "event_count": 76,
+          "session_rate_pct": 3.8168
+        },
+        "add_to_cart": {
+          "sessions_with_event": 75,
+          "key_events": 86,
+          "event_count": 86,
+          "session_rate_pct": 4.404
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 0.1174
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/captcha",
+      "period": "q4_2026",
+      "sessions": 1651,
+      "engaged_sessions": 1305,
+      "users": 1277,
+      "new_users": 1169,
+      "engagement_rate_pct": 79.04,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 66,
+          "key_events": 0,
+          "event_count": 77,
+          "session_rate_pct": 3.9976
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 42,
+          "key_events": 0,
+          "event_count": 43,
+          "session_rate_pct": 2.5439
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 59,
+          "key_events": 0,
+          "event_count": 70,
+          "session_rate_pct": 3.5736
+        },
+        "add_to_cart": {
+          "sessions_with_event": 68,
+          "key_events": 79,
+          "event_count": 79,
+          "session_rate_pct": 4.1187
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 0.1211
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/captcha",
+      "period": "captcha_post_2026",
+      "sessions": 1702,
+      "engaged_sessions": 1345,
+      "users": 1317,
+      "new_users": 1192,
+      "engagement_rate_pct": 79.02,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 69,
+          "key_events": 0,
+          "event_count": 81,
+          "session_rate_pct": 4.0541
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 46,
+          "key_events": 0,
+          "event_count": 47,
+          "session_rate_pct": 2.7027
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 65,
+          "key_events": 0,
+          "event_count": 76,
+          "session_rate_pct": 3.819
+        },
+        "add_to_cart": {
+          "sessions_with_event": 75,
+          "key_events": 86,
+          "event_count": 86,
+          "session_rate_pct": 4.4066
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 0.1175
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "comparison_2025",
+      "sessions": 154,
+      "engaged_sessions": 117,
+      "users": 115,
+      "new_users": 74,
+      "engagement_rate_pct": 75.97,
+      "events": {
+        "server": {
+          "sessions_with_event": 8,
+          "key_events": 0,
+          "event_count": 8,
+          "session_rate_pct": 5.1948
+        },
+        "add_to_cart": {
+          "sessions_with_event": 5,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 3.2468
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "comparison_2026",
+      "sessions": 197,
+      "engaged_sessions": 144,
+      "users": 144,
+      "new_users": 95,
+      "engagement_rate_pct": 73.1,
+      "events": {
+        "server": {
+          "sessions_with_event": 2,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 1.0152
+        },
+        "add_to_cart": {
+          "sessions_with_event": 10,
+          "key_events": 12,
+          "event_count": 12,
+          "session_rate_pct": 5.0761
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "q4_2026",
+      "sessions": 136,
+      "engaged_sessions": 103,
+      "users": 98,
+      "new_users": 64,
+      "engagement_rate_pct": 75.74,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 0.7353
+        },
+        "add_to_cart": {
+          "sessions_with_event": 7,
+          "key_events": 7,
+          "event_count": 7,
+          "session_rate_pct": 5.1471
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "l3_pre_2025",
+      "sessions": 35,
+      "engaged_sessions": 25,
+      "users": 30,
+      "new_users": 19,
+      "engagement_rate_pct": 71.43,
+      "events": {
+        "server": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "l3_post_2025",
+      "sessions": 35,
+      "engaged_sessions": 26,
+      "users": 34,
+      "new_users": 27,
+      "engagement_rate_pct": 74.29,
+      "events": {
+        "server": {
+          "sessions_with_event": 5,
+          "key_events": 0,
+          "event_count": 7,
+          "session_rate_pct": 14.2857
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 2.8571
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "l3_pre_2026",
+      "sessions": 43,
+      "engaged_sessions": 30,
+      "users": 42,
+      "new_users": 31,
+      "engagement_rate_pct": 69.77,
+      "events": {
+        "server": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "l3_post_2026",
+      "sessions": 183,
+      "engaged_sessions": 170,
+      "users": 122,
+      "new_users": 107,
+      "engagement_rate_pct": 92.9,
+      "events": {
+        "server": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 1,
+          "key_events": 3,
+          "event_count": 3,
+          "session_rate_pct": 0.5464
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/server",
+      "period": "captcha_post_2026",
+      "sessions": 159,
+      "engaged_sessions": 117,
+      "users": 120,
+      "new_users": 81,
+      "engagement_rate_pct": 73.58,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 0.6289
+        },
+        "add_to_cart": {
+          "sessions_with_event": 7,
+          "key_events": 7,
+          "event_count": 7,
+          "session_rate_pct": 4.4025
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "comparison_2025",
+      "sessions": 150,
+      "engaged_sessions": 109,
+      "users": 139,
+      "new_users": 138,
+      "engagement_rate_pct": 72.67,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "comparison_2026",
+      "sessions": 993,
+      "engaged_sessions": 803,
+      "users": 810,
+      "new_users": 788,
+      "engagement_rate_pct": 80.87,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "q4_2026",
+      "sessions": 705,
+      "engaged_sessions": 569,
+      "users": 570,
+      "new_users": 548,
+      "engagement_rate_pct": 80.71,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "l3_pre_2025",
+      "sessions": 9,
+      "engaged_sessions": 7,
+      "users": 9,
+      "new_users": 8,
+      "engagement_rate_pct": 77.78,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "l3_post_2025",
+      "sessions": 25,
+      "engaged_sessions": 20,
+      "users": 25,
+      "new_users": 23,
+      "engagement_rate_pct": 80,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "l3_pre_2026",
+      "sessions": 23,
+      "engaged_sessions": 17,
+      "users": 23,
+      "new_users": 22,
+      "engagement_rate_pct": 73.91,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "l3_post_2026",
+      "sessions": 20,
+      "engaged_sessions": 14,
+      "users": 20,
+      "new_users": 19,
+      "engagement_rate_pct": 70,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/radar",
+      "period": "captcha_post_2026",
+      "sessions": 826,
+      "engaged_sessions": 664,
+      "users": 671,
+      "new_users": 648,
+      "engagement_rate_pct": 80.39,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "comparison_2025",
+      "sessions": 346,
+      "engaged_sessions": 301,
+      "users": 335,
+      "new_users": 277,
+      "engagement_rate_pct": 86.99,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 0.289
+        },
+        "add_to_cart": {
+          "sessions_with_event": 17,
+          "key_events": 20,
+          "event_count": 20,
+          "session_rate_pct": 4.9133
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "comparison_2026",
+      "sessions": 208,
+      "engaged_sessions": 151,
+      "users": 137,
+      "new_users": 72,
+      "engagement_rate_pct": 72.6,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 8,
+          "key_events": 0,
+          "event_count": 9,
+          "session_rate_pct": 3.8462
+        },
+        "add_to_cart": {
+          "sessions_with_event": 15,
+          "key_events": 20,
+          "event_count": 20,
+          "session_rate_pct": 7.2115
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "q4_2026",
+      "sessions": 121,
+      "engaged_sessions": 91,
+      "users": 98,
+      "new_users": 47,
+      "engagement_rate_pct": 75.21,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 3,
+          "key_events": 0,
+          "event_count": 3,
+          "session_rate_pct": 2.4793
+        },
+        "add_to_cart": {
+          "sessions_with_event": 5,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 4.1322
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "l3_pre_2025",
+      "sessions": 35,
+      "engaged_sessions": 22,
+      "users": 27,
+      "new_users": 23,
+      "engagement_rate_pct": 62.86,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "l3_post_2025",
+      "sessions": 30,
+      "engaged_sessions": 22,
+      "users": 27,
+      "new_users": 19,
+      "engagement_rate_pct": 73.33,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "l3_pre_2026",
+      "sessions": 47,
+      "engaged_sessions": 39,
+      "users": 44,
+      "new_users": 32,
+      "engagement_rate_pct": 82.98,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 2,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 4.2553
+        },
+        "add_to_cart": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 4.2553
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "l3_post_2026",
+      "sessions": 43,
+      "engaged_sessions": 37,
+      "users": 28,
+      "new_users": 19,
+      "engagement_rate_pct": 86.05,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/hosting",
+      "period": "captcha_post_2026",
+      "sessions": 146,
+      "engaged_sessions": 111,
+      "users": 116,
+      "new_users": 56,
+      "engagement_rate_pct": 76.03,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 2.7397
+        },
+        "add_to_cart": {
+          "sessions_with_event": 8,
+          "key_events": 11,
+          "event_count": 11,
+          "session_rate_pct": 5.4795
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "comparison_2025",
+      "sessions": 301,
+      "engaged_sessions": 218,
+      "users": 199,
+      "new_users": 126,
+      "engagement_rate_pct": 72.43,
+      "events": {
+        "vds": {
+          "sessions_with_event": 14,
+          "key_events": 0,
+          "event_count": 21,
+          "session_rate_pct": 4.6512
+        },
+        "add_to_cart": {
+          "sessions_with_event": 16,
+          "key_events": 23,
+          "event_count": 23,
+          "session_rate_pct": 5.3156
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "comparison_2026",
+      "sessions": 302,
+      "engaged_sessions": 216,
+      "users": 225,
+      "new_users": 123,
+      "engagement_rate_pct": 71.52,
+      "events": {
+        "vds": {
+          "sessions_with_event": 11,
+          "key_events": 0,
+          "event_count": 11,
+          "session_rate_pct": 3.6424
+        },
+        "add_to_cart": {
+          "sessions_with_event": 14,
+          "key_events": 14,
+          "event_count": 14,
+          "session_rate_pct": 4.6358
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "q4_2026",
+      "sessions": 195,
+      "engaged_sessions": 130,
+      "users": 145,
+      "new_users": 74,
+      "engagement_rate_pct": 66.67,
+      "events": {
+        "vds": {
+          "sessions_with_event": 6,
+          "key_events": 0,
+          "event_count": 6,
+          "session_rate_pct": 3.0769
+        },
+        "add_to_cart": {
+          "sessions_with_event": 7,
+          "key_events": 7,
+          "event_count": 7,
+          "session_rate_pct": 3.5897
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "l3_pre_2025",
+      "sessions": 29,
+      "engaged_sessions": 19,
+      "users": 26,
+      "new_users": 12,
+      "engagement_rate_pct": 65.52,
+      "events": {
+        "vds": {
+          "sessions_with_event": 2,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 6.8966
+        },
+        "add_to_cart": {
+          "sessions_with_event": 3,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 10.3448
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "l3_post_2025",
+      "sessions": 26,
+      "engaged_sessions": 21,
+      "users": 22,
+      "new_users": 11,
+      "engagement_rate_pct": 80.77,
+      "events": {
+        "vds": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 3.8462
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 3.8462
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "l3_pre_2026",
+      "sessions": 93,
+      "engaged_sessions": 75,
+      "users": 69,
+      "new_users": 46,
+      "engagement_rate_pct": 80.65,
+      "events": {
+        "vds": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 4.3011
+        },
+        "add_to_cart": {
+          "sessions_with_event": 4,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 4.3011
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "l3_post_2026",
+      "sessions": 66,
+      "engaged_sessions": 44,
+      "users": 35,
+      "new_users": 20,
+      "engagement_rate_pct": 66.67,
+      "events": {
+        "vds": {
+          "sessions_with_event": 2,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 3.0303
+        },
+        "add_to_cart": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 3.0303
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/vds-vps",
+      "period": "captcha_post_2026",
+      "sessions": 232,
+      "engaged_sessions": 158,
+      "users": 174,
+      "new_users": 91,
+      "engagement_rate_pct": 68.1,
+      "events": {
+        "vds": {
+          "sessions_with_event": 9,
+          "key_events": 0,
+          "event_count": 9,
+          "session_rate_pct": 3.8793
+        },
+        "add_to_cart": {
+          "sessions_with_event": 10,
+          "key_events": 10,
+          "event_count": 10,
+          "session_rate_pct": 4.3103
+        }
+      }
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "comparison_2025",
+      "sessions": 221,
+      "engaged_sessions": 156,
+      "users": 164,
+      "new_users": 109,
+      "engagement_rate_pct": 70.59,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "comparison_2026",
+      "sessions": 318,
+      "engaged_sessions": 262,
+      "users": 300,
+      "new_users": 266,
+      "engagement_rate_pct": 82.39,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "q4_2026",
+      "sessions": 211,
+      "engaged_sessions": 170,
+      "users": 197,
+      "new_users": 175,
+      "engagement_rate_pct": 80.57,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "l3_pre_2026",
+      "sessions": 36,
+      "engaged_sessions": 31,
+      "users": 33,
+      "new_users": 21,
+      "engagement_rate_pct": 86.11,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "l3_post_2026",
+      "sessions": 46,
+      "engaged_sessions": 35,
+      "users": 36,
+      "new_users": 25,
+      "engagement_rate_pct": 76.09,
+      "events": {}
+    },
+    {
+      "site": "ru",
+      "page": "/migration",
+      "period": "captcha_post_2026",
+      "sessions": 249,
+      "engaged_sessions": 203,
+      "users": 234,
+      "new_users": 210,
+      "engagement_rate_pct": 81.53,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "period": "comparison_2026",
+      "sessions": 8521,
+      "engaged_sessions": 6662,
+      "users": 6024,
+      "new_users": 5168,
+      "engagement_rate_pct": 78.18,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 257,
+          "key_events": 346,
+          "event_count": 346,
+          "session_rate_pct": 3.0161
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 86,
+          "key_events": 129,
+          "event_count": 129,
+          "session_rate_pct": 1.0093
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "period": "q4_2026",
+      "sessions": 4731,
+      "engaged_sessions": 3746,
+      "users": 3462,
+      "new_users": 2860,
+      "engagement_rate_pct": 79.18,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 111,
+          "key_events": 153,
+          "event_count": 153,
+          "session_rate_pct": 2.3462
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 18,
+          "key_events": 25,
+          "event_count": 25,
+          "session_rate_pct": 0.3805
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "period": "l3_pre_2026",
+      "sessions": 2287,
+      "engaged_sessions": 1787,
+      "users": 1787,
+      "new_users": 1478,
+      "engagement_rate_pct": 78.14,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 81,
+          "key_events": 107,
+          "event_count": 107,
+          "session_rate_pct": 3.5418
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 182,
+          "key_events": 231,
+          "event_count": 231,
+          "session_rate_pct": 7.958
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "period": "l3_post_2026",
+      "sessions": 2205,
+      "engaged_sessions": 1690,
+      "users": 1784,
+      "new_users": 1496,
+      "engagement_rate_pct": 76.64,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 68,
+          "key_events": 101,
+          "event_count": 101,
+          "session_rate_pct": 3.0839
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 167,
+          "key_events": 208,
+          "event_count": 208,
+          "session_rate_pct": 7.5737
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/",
+      "period": "captcha_post_2026",
+      "sessions": 5919,
+      "engaged_sessions": 4684,
+      "users": 4242,
+      "new_users": 3535,
+      "engagement_rate_pct": 79.13,
+      "events": {
+        "add_to_cart": {
+          "sessions_with_event": 153,
+          "key_events": 208,
+          "event_count": 208,
+          "session_rate_pct": 2.5849
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 24,
+          "key_events": 34,
+          "event_count": 34,
+          "session_rate_pct": 0.4055
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "period": "comparison_2026",
+      "sessions": 182,
+      "engaged_sessions": 104,
+      "users": 134,
+      "new_users": 48,
+      "engagement_rate_pct": 57.14,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "period": "q4_2026",
+      "sessions": 89,
+      "engaged_sessions": 49,
+      "users": 70,
+      "new_users": 20,
+      "engagement_rate_pct": 55.06,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "period": "l3_pre_2026",
+      "sessions": 62,
+      "engaged_sessions": 34,
+      "users": 52,
+      "new_users": 20,
+      "engagement_rate_pct": 54.84,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "period": "l3_post_2026",
+      "sessions": 42,
+      "engaged_sessions": 30,
+      "users": 34,
+      "new_users": 13,
+      "engagement_rate_pct": 71.43,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/web-protection",
+      "period": "captcha_post_2026",
+      "sessions": 122,
+      "engaged_sessions": 65,
+      "users": 91,
+      "new_users": 30,
+      "engagement_rate_pct": 53.28,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "period": "comparison_2026",
+      "sessions": 117,
+      "engaged_sessions": 84,
+      "users": 87,
+      "new_users": 40,
+      "engagement_rate_pct": 71.79,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 1.7094
+        },
+        "l3_activate": {
+          "sessions_with_event": 11,
+          "key_events": 11,
+          "event_count": 11,
+          "session_rate_pct": 9.4017
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 6,
+          "key_events": 0,
+          "event_count": 6,
+          "session_rate_pct": 5.1282
+        },
+        "add_to_cart": {
+          "sessions_with_event": 5,
+          "key_events": 6,
+          "event_count": 6,
+          "session_rate_pct": 4.2735
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "period": "q4_2026",
+      "sessions": 61,
+      "engaged_sessions": 41,
+      "users": 46,
+      "new_users": 19,
+      "engagement_rate_pct": 67.21,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 3.2787
+        },
+        "l3_activate": {
+          "sessions_with_event": 4,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 6.5574
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 6.5574
+        },
+        "add_to_cart": {
+          "sessions_with_event": 3,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 4.918
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "period": "l3_pre_2026",
+      "sessions": 25,
+      "engaged_sessions": 17,
+      "users": 20,
+      "new_users": 9,
+      "engagement_rate_pct": 68,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_activate": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 4
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "period": "l3_post_2026",
+      "sessions": 38,
+      "engaged_sessions": 28,
+      "users": 25,
+      "new_users": 10,
+      "engagement_rate_pct": 73.68,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "l3_activate": {
+          "sessions_with_event": 4,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 10.5263
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 2.6316
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 2.6316
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/network-protection",
+      "period": "captcha_post_2026",
+      "sessions": 74,
+      "engaged_sessions": 50,
+      "users": 59,
+      "new_users": 27,
+      "engagement_rate_pct": 67.57,
+      "events": {
+        "l3_trial": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 2.7027
+        },
+        "l3_activate": {
+          "sessions_with_event": 5,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 6.7568
+        },
+        "l3_choose_tariff": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 5.4054
+        },
+        "add_to_cart": {
+          "sessions_with_event": 3,
+          "key_events": 4,
+          "event_count": 4,
+          "session_rate_pct": 4.0541
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/captcha",
+      "period": "comparison_2026",
+      "sessions": 108,
+      "engaged_sessions": 81,
+      "users": 90,
+      "new_users": 53,
+      "engagement_rate_pct": 75,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 18,
+          "key_events": 0,
+          "event_count": 21,
+          "session_rate_pct": 16.6667
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 3,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 2.7778
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 15,
+          "key_events": 0,
+          "event_count": 15,
+          "session_rate_pct": 13.8889
+        },
+        "add_to_cart": {
+          "sessions_with_event": 17,
+          "key_events": 17,
+          "event_count": 17,
+          "session_rate_pct": 15.7407
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 1.8519
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/captcha",
+      "period": "q4_2026",
+      "sessions": 102,
+      "engaged_sessions": 77,
+      "users": 84,
+      "new_users": 50,
+      "engagement_rate_pct": 75.49,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 17,
+          "key_events": 0,
+          "event_count": 20,
+          "session_rate_pct": 16.6667
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 3,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 2.9412
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 14,
+          "key_events": 0,
+          "event_count": 14,
+          "session_rate_pct": 13.7255
+        },
+        "add_to_cart": {
+          "sessions_with_event": 16,
+          "key_events": 16,
+          "event_count": 16,
+          "session_rate_pct": 15.6863
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 1.9608
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/captcha",
+      "period": "captcha_post_2026",
+      "sessions": 108,
+      "engaged_sessions": 81,
+      "users": 90,
+      "new_users": 53,
+      "engagement_rate_pct": 75,
+      "events": {
+        "captcha_activate": {
+          "sessions_with_event": 18,
+          "key_events": 0,
+          "event_count": 21,
+          "session_rate_pct": 16.6667
+        },
+        "captcha_choose_tariff": {
+          "sessions_with_event": 3,
+          "key_events": 0,
+          "event_count": 4,
+          "session_rate_pct": 2.7778
+        },
+        "captcha_tariff": {
+          "sessions_with_event": 15,
+          "key_events": 0,
+          "event_count": 15,
+          "session_rate_pct": 13.8889
+        },
+        "add_to_cart": {
+          "sessions_with_event": 17,
+          "key_events": 17,
+          "event_count": 17,
+          "session_rate_pct": 15.7407
+        },
+        "contacts": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 1.8519
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "period": "comparison_2026",
+      "sessions": 73,
+      "engaged_sessions": 53,
+      "users": 70,
+      "new_users": 55,
+      "engagement_rate_pct": 72.6,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 1.3699
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 1.3699
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "period": "q4_2026",
+      "sessions": 40,
+      "engaged_sessions": 30,
+      "users": 39,
+      "new_users": 30,
+      "engagement_rate_pct": 75,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 2.5
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 2.5
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "period": "l3_pre_2026",
+      "sessions": 37,
+      "engaged_sessions": 24,
+      "users": 32,
+      "new_users": 21,
+      "engagement_rate_pct": 64.86,
+      "events": {
+        "server": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "period": "l3_post_2026",
+      "sessions": 25,
+      "engaged_sessions": 12,
+      "users": 24,
+      "new_users": 19,
+      "engagement_rate_pct": 48,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 4
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 4
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 4
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/server",
+      "period": "captcha_post_2026",
+      "sessions": 53,
+      "engaged_sessions": 40,
+      "users": 51,
+      "new_users": 40,
+      "engagement_rate_pct": 75.47,
+      "events": {
+        "server": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 1.8868
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 1.8868
+        },
+        "Задать вопрос (main)": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "period": "comparison_2026",
+      "sessions": 27,
+      "engaged_sessions": 24,
+      "users": 26,
+      "new_users": 22,
+      "engagement_rate_pct": 88.89,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "period": "q4_2026",
+      "sessions": 17,
+      "engaged_sessions": 14,
+      "users": 16,
+      "new_users": 13,
+      "engagement_rate_pct": 82.35,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "period": "l3_pre_2026",
+      "sessions": 9,
+      "engaged_sessions": 5,
+      "users": 8,
+      "new_users": 8,
+      "engagement_rate_pct": 55.56,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "period": "l3_post_2026",
+      "sessions": 6,
+      "engaged_sessions": 3,
+      "users": 6,
+      "new_users": 6,
+      "engagement_rate_pct": 50,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/radar",
+      "period": "captcha_post_2026",
+      "sessions": 22,
+      "engaged_sessions": 19,
+      "users": 21,
+      "new_users": 17,
+      "engagement_rate_pct": 86.36,
+      "events": {}
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "period": "comparison_2026",
+      "sessions": 113,
+      "engaged_sessions": 95,
+      "users": 103,
+      "new_users": 73,
+      "engagement_rate_pct": 84.07,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 8,
+          "key_events": 0,
+          "event_count": 10,
+          "session_rate_pct": 7.0796
+        },
+        "add_to_cart": {
+          "sessions_with_event": 12,
+          "key_events": 14,
+          "event_count": 14,
+          "session_rate_pct": 10.6195
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "period": "q4_2026",
+      "sessions": 72,
+      "engaged_sessions": 57,
+      "users": 69,
+      "new_users": 50,
+      "engagement_rate_pct": 79.17,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 5,
+          "session_rate_pct": 5.5556
+        },
+        "add_to_cart": {
+          "sessions_with_event": 7,
+          "key_events": 8,
+          "event_count": 8,
+          "session_rate_pct": 9.7222
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "period": "l3_pre_2026",
+      "sessions": 36,
+      "engaged_sessions": 27,
+      "users": 34,
+      "new_users": 24,
+      "engagement_rate_pct": 75,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 4,
+          "key_events": 0,
+          "event_count": 6,
+          "session_rate_pct": 11.1111
+        },
+        "add_to_cart": {
+          "sessions_with_event": 4,
+          "key_events": 6,
+          "event_count": 6,
+          "session_rate_pct": 11.1111
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "period": "l3_post_2026",
+      "sessions": 46,
+      "engaged_sessions": 29,
+      "users": 44,
+      "new_users": 34,
+      "engagement_rate_pct": 63.04,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 2,
+          "key_events": 0,
+          "event_count": 2,
+          "session_rate_pct": 4.3478
+        },
+        "add_to_cart": {
+          "sessions_with_event": 5,
+          "key_events": 5,
+          "event_count": 5,
+          "session_rate_pct": 10.8696
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/hosting",
+      "period": "captcha_post_2026",
+      "sessions": 85,
+      "engaged_sessions": 69,
+      "users": 82,
+      "new_users": 55,
+      "engagement_rate_pct": 81.18,
+      "events": {
+        "hosting": {
+          "sessions_with_event": 5,
+          "key_events": 0,
+          "event_count": 7,
+          "session_rate_pct": 5.8824
+        },
+        "add_to_cart": {
+          "sessions_with_event": 9,
+          "key_events": 11,
+          "event_count": 11,
+          "session_rate_pct": 10.5882
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "period": "comparison_2026",
+      "sessions": 102,
+      "engaged_sessions": 75,
+      "users": 98,
+      "new_users": 65,
+      "engagement_rate_pct": 73.53,
+      "events": {
+        "vds": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 3,
+          "key_events": 3,
+          "event_count": 3,
+          "session_rate_pct": 2.9412
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "period": "q4_2026",
+      "sessions": 54,
+      "engaged_sessions": 40,
+      "users": 52,
+      "new_users": 32,
+      "engagement_rate_pct": 74.07,
+      "events": {
+        "vds": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 1.8519
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "period": "l3_pre_2026",
+      "sessions": 64,
+      "engaged_sessions": 37,
+      "users": 45,
+      "new_users": 20,
+      "engagement_rate_pct": 57.81,
+      "events": {
+        "vds": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 1.5625
+        },
+        "add_to_cart": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 3.125
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "period": "l3_post_2026",
+      "sessions": 39,
+      "engaged_sessions": 26,
+      "users": 35,
+      "new_users": 22,
+      "engagement_rate_pct": 66.67,
+      "events": {
+        "vds": {
+          "sessions_with_event": 1,
+          "key_events": 0,
+          "event_count": 1,
+          "session_rate_pct": 2.5641
+        },
+        "add_to_cart": {
+          "sessions_with_event": 1,
+          "key_events": 1,
+          "event_count": 1,
+          "session_rate_pct": 2.5641
+        }
+      }
+    },
+    {
+      "site": "en",
+      "page": "/vds-vps",
+      "period": "captcha_post_2026",
+      "sessions": 64,
+      "engaged_sessions": 47,
+      "users": 62,
+      "new_users": 39,
+      "engagement_rate_pct": 73.44,
+      "events": {
+        "vds": {
+          "sessions_with_event": 0,
+          "key_events": 0,
+          "event_count": 0,
+          "session_rate_pct": 0
+        },
+        "add_to_cart": {
+          "sessions_with_event": 2,
+          "key_events": 2,
+          "event_count": 2,
+          "session_rate_pct": 3.125
+        }
+      }
+    }
+  ],
+  "landingEngines": [
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/",
+      "year": 2025,
+      "months": 4,
+      "sessions": 4196
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/",
+      "year": 2026,
+      "months": 4,
+      "sessions": 5653
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/hosting",
+      "year": 2025,
+      "months": 4,
+      "sessions": 58
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/hosting",
+      "year": 2026,
+      "months": 4,
+      "sessions": 60
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/web-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 321
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/web-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 172
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/network-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 63
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/network-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 52
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/captcha",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/captcha",
+      "year": 2026,
+      "months": 3,
+      "sessions": 151
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/server",
+      "year": 2025,
+      "months": 4,
+      "sessions": 42
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/server",
+      "year": 2026,
+      "months": 4,
+      "sessions": 64
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/radar",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "metrika",
+      "engine": "Google",
+      "page": "/radar",
+      "year": 2026,
+      "months": 4,
+      "sessions": 530
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/",
+      "year": 2025,
+      "months": 4,
+      "sessions": 1326
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/",
+      "year": 2026,
+      "months": 4,
+      "sessions": 1096
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/hosting",
+      "year": 2025,
+      "months": 4,
+      "sessions": 219
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/hosting",
+      "year": 2026,
+      "months": 4,
+      "sessions": 29
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/web-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 179
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/web-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 46
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/network-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 38
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/network-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 24
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/captcha",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/captcha",
+      "year": 2026,
+      "months": 3,
+      "sessions": 138
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/server",
+      "year": 2025,
+      "months": 4,
+      "sessions": 49
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/server",
+      "year": 2026,
+      "months": 4,
+      "sessions": 74
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/radar",
+      "year": 2025,
+      "months": 4,
+      "sessions": 129
+    },
+    {
+      "source": "metrika",
+      "engine": "Yandex",
+      "page": "/radar",
+      "year": 2026,
+      "months": 4,
+      "sessions": 249
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/",
+      "year": 2025,
+      "months": 4,
+      "sessions": 6430
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/",
+      "year": 2026,
+      "months": 4,
+      "sessions": 9847
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/hosting",
+      "year": 2025,
+      "months": 4,
+      "sessions": 72
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/hosting",
+      "year": 2026,
+      "months": 4,
+      "sessions": 130
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/web-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 624
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/web-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 731
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/network-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 133
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/network-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 208
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/captcha",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/captcha",
+      "year": 2026,
+      "months": 3,
+      "sessions": 262
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/server",
+      "year": 2025,
+      "months": 4,
+      "sessions": 87
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/server",
+      "year": 2026,
+      "months": 4,
+      "sessions": 143
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/radar",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "ga4",
+      "engine": "Google",
+      "page": "/radar",
+      "year": 2026,
+      "months": 4,
+      "sessions": 625
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/",
+      "year": 2025,
+      "months": 4,
+      "sessions": 1619
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/",
+      "year": 2026,
+      "months": 4,
+      "sessions": 1720
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/hosting",
+      "year": 2025,
+      "months": 4,
+      "sessions": 201
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/hosting",
+      "year": 2026,
+      "months": 4,
+      "sessions": 29
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/web-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 179
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/web-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 96
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/network-protection",
+      "year": 2025,
+      "months": 4,
+      "sessions": 53
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/network-protection",
+      "year": 2026,
+      "months": 4,
+      "sessions": 48
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/captcha",
+      "year": 2025,
+      "months": 0,
+      "sessions": 0
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/captcha",
+      "year": 2026,
+      "months": 3,
+      "sessions": 125
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/server",
+      "year": 2025,
+      "months": 4,
+      "sessions": 48
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/server",
+      "year": 2026,
+      "months": 4,
+      "sessions": 37
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/radar",
+      "year": 2025,
+      "months": 4,
+      "sessions": 136
+    },
+    {
+      "source": "ga4",
+      "engine": "Yandex",
+      "page": "/radar",
+      "year": 2026,
+      "months": 4,
+      "sessions": 257
+    }
+  ],
+  "purchasesL3": {
+    "apr_may": {
+      "2025": {
+        "new_payers": 5,
+        "revenue_rub": 117080.40999999999,
+        "invoices": 5
+      },
+      "2026": {
+        "new_payers": 9,
+        "revenue_rub": 82599.84999999999,
+        "invoices": 9
+      }
+    },
+    "jan_sep": {
+      "2025": {
+        "new_payers": 12,
+        "revenue_rub": 389976.94999999995,
+        "invoices": 12
+      },
+      "2026": {
+        "new_payers": 31,
+        "revenue_rub": 246044.47999999998,
+        "invoices": 32
+      }
+    }
+  }
+}

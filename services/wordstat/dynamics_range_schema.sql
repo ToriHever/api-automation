@@ -1,7 +1,7 @@
 -- services/wordstat/dynamics_range_schema.sql
--- Разовый сбор динамики частотности одним запросом на фразу за весь диапазон дат
--- (вместо помесячного сбора через wordstat.collection_queue / wordstat.tmp_dynamics).
--- Заполняется scripts/wordstat-dynamics-range.js. Не связано с продовым сбором WordStatCollector.js.
+-- Месячная и дневная динамика частотности одним запросом на фразу за диапазон дат.
+-- Месячные данные заполняет scripts/wordstat-product-demand.js.
+-- Очередь dynamics_range_queue сохранена для истории разового бэкфилла.
 
 CREATE SCHEMA IF NOT EXISTS wordstat;
 
@@ -33,8 +33,8 @@ CREATE TABLE IF NOT EXISTS wordstat.dynamics_range (
 CREATE INDEX IF NOT EXISTS idx_dynamics_range_request
     ON wordstat.dynamics_range(request_id);
 
-COMMENT ON TABLE wordstat.dynamics_range_queue IS 'Очередь фраз для разового сбора динамики за весь диапазон дат одним запросом';
-COMMENT ON TABLE wordstat.dynamics_range IS 'Частотность по месяцам для фраз из dynamics_range_queue, привязана к common.requests.request_id; диапазон дат задаётся в самом скрипте';
+COMMENT ON TABLE wordstat.dynamics_range_queue IS 'Историческая очередь разового бэкфилла месячной динамики';
+COMMENT ON TABLE wordstat.dynamics_range IS 'Частотность по месяцам, привязанная к common.requests.request_id; заполняется wordstat-product-demand.js';
 
 -- ============================================================
 -- VIEW: dynamics_range с текстом фразы (без JOIN вручную каждый раз)

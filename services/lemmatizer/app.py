@@ -2,7 +2,7 @@
 services/lemmatizer/app.py
 Микросервис лемматизации русских (и переключаемо украинских/английских) слов
 для справочника запросов common.requests. Вызывается из
-scripts/lemmatize-requests.js по HTTP.
+scripts/categorization/lemmatize-requests.js по HTTP.
 
 Запуск: python app.py  (порт из LEMMATIZER_PORT, по умолчанию 5001)
 Зависимости: см. requirements.txt

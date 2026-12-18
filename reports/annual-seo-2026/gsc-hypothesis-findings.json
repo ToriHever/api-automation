@@ -1,0 +1,3022 @@
+{
+  "generatedAt": "2026-12-16T12:36:09.631Z",
+  "sourceErrors": [],
+  "mainCtrDecomposition": [
+    {
+      "site": "ru",
+      "group": "main",
+      "jan": {
+        "clicks": 1989,
+        "impressions": 71727,
+        "ctr_pct": 2.773,
+        "position": 9.5196
+      },
+      "nov": {
+        "clicks": 3282,
+        "impressions": 58749,
+        "ctr_pct": 5.5865,
+        "position": 7.0111
+      },
+      "clicks_change_pct": 65.01,
+      "impressions_change_pct": -18.09,
+      "click_delta": 1293,
+      "impressions_effect_clicks": -359.88,
+      "ctr_effect_clicks": 1652.88
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "jan": {
+        "clicks": 2275,
+        "impressions": 340521,
+        "ctr_pct": 0.6681,
+        "position": 8.1812
+      },
+      "nov": {
+        "clicks": 891,
+        "impressions": 85751,
+        "ctr_pct": 1.0391,
+        "position": 7.5644
+      },
+      "clicks_change_pct": -60.84,
+      "impressions_change_pct": -74.82,
+      "click_delta": -1384,
+      "impressions_effect_clicks": -1702.1,
+      "ctr_effect_clicks": 318.1
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "jan": {
+        "clicks": 3468,
+        "impressions": 522934,
+        "ctr_pct": 0.6632,
+        "position": 7.2861
+      },
+      "nov": {
+        "clicks": 1945,
+        "impressions": 336242,
+        "ctr_pct": 0.5785,
+        "position": 7.2767
+      },
+      "clicks_change_pct": -43.92,
+      "impressions_change_pct": -35.7,
+      "click_delta": -1523,
+      "impressions_effect_clicks": -1238.11,
+      "ctr_effect_clicks": -284.89
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "jan": {
+        "clicks": 7732,
+        "impressions": 935182,
+        "ctr_pct": 0.8268,
+        "position": 7.7833
+      },
+      "nov": {
+        "clicks": 6118,
+        "impressions": 480742,
+        "ctr_pct": 1.2726,
+        "position": 7.2956
+      },
+      "clicks_change_pct": -20.87,
+      "impressions_change_pct": -48.59,
+      "click_delta": -1614,
+      "impressions_effect_clicks": -3757.27,
+      "ctr_effect_clicks": 2143.27
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "jan": {
+        "clicks": 2525,
+        "impressions": 187062,
+        "ctr_pct": 1.3498,
+        "position": 11.8572
+      },
+      "nov": {
+        "clicks": 2247,
+        "impressions": 127793,
+        "ctr_pct": 1.7583,
+        "position": 7.6224
+      },
+      "clicks_change_pct": -11.01,
+      "impressions_change_pct": -31.68,
+      "click_delta": -278,
+      "impressions_effect_clicks": -800.02,
+      "ctr_effect_clicks": 522.02
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "jan": {
+        "clicks": 1154,
+        "impressions": 235178,
+        "ctr_pct": 0.4907,
+        "position": 17.2747
+      },
+      "nov": {
+        "clicks": 411,
+        "impressions": 71589,
+        "ctr_pct": 0.5741,
+        "position": 16.058
+      },
+      "clicks_change_pct": -64.38,
+      "impressions_change_pct": -69.56,
+      "click_delta": -743,
+      "impressions_effect_clicks": -802.72,
+      "ctr_effect_clicks": 59.72
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "jan": {
+        "clicks": 692,
+        "impressions": 168959,
+        "ctr_pct": 0.4096,
+        "position": 16.7525
+      },
+      "nov": {
+        "clicks": 321,
+        "impressions": 68775,
+        "ctr_pct": 0.4667,
+        "position": 25.0716
+      },
+      "clicks_change_pct": -53.61,
+      "impressions_change_pct": -59.29,
+      "click_delta": -371,
+      "impressions_effect_clicks": -410.32,
+      "ctr_effect_clicks": 39.32
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "jan": {
+        "clicks": 4371,
+        "impressions": 591199,
+        "ctr_pct": 0.7393,
+        "position": 15.4113
+      },
+      "nov": {
+        "clicks": 2979,
+        "impressions": 268157,
+        "ctr_pct": 1.1109,
+        "position": 14.3497
+      },
+      "clicks_change_pct": -31.85,
+      "impressions_change_pct": -54.64,
+      "click_delta": -1392,
+      "impressions_effect_clicks": -2388.39,
+      "ctr_effect_clicks": 996.39
+    },
+    {
+      "site": "combined",
+      "group": "main",
+      "jan": {
+        "clicks": 4514,
+        "impressions": 258789,
+        "ctr_pct": 1.7443,
+        "position": 11.2093
+      },
+      "nov": {
+        "clicks": 5529,
+        "impressions": 186542,
+        "ctr_pct": 2.9639,
+        "position": 7.4299
+      },
+      "clicks_change_pct": 22.49,
+      "impressions_change_pct": -27.92,
+      "click_delta": 1015,
+      "impressions_effect_clicks": -1260.19,
+      "ctr_effect_clicks": 2275.19
+    },
+    {
+      "site": "combined",
+      "group": "knowledge",
+      "jan": {
+        "clicks": 3429,
+        "impressions": 575699,
+        "ctr_pct": 0.5956,
+        "position": 11.896
+      },
+      "nov": {
+        "clicks": 1302,
+        "impressions": 157340,
+        "ctr_pct": 0.8275,
+        "position": 11.429
+      },
+      "clicks_change_pct": -62.03,
+      "impressions_change_pct": -72.67,
+      "click_delta": -2127,
+      "impressions_effect_clicks": -2491.85,
+      "ctr_effect_clicks": 364.85
+    },
+    {
+      "site": "combined",
+      "group": "blog",
+      "jan": {
+        "clicks": 4160,
+        "impressions": 691893,
+        "ctr_pct": 0.6012,
+        "position": 9.5978
+      },
+      "nov": {
+        "clicks": 2266,
+        "impressions": 405017,
+        "ctr_pct": 0.5595,
+        "position": 10.2984
+      },
+      "clicks_change_pct": -45.53,
+      "impressions_change_pct": -41.46,
+      "click_delta": -1894,
+      "impressions_effect_clicks": -1724.84,
+      "ctr_effect_clicks": -169.16
+    },
+    {
+      "site": "combined",
+      "group": "total",
+      "jan": {
+        "clicks": 12103,
+        "impressions": 1526381,
+        "ctr_pct": 0.7929,
+        "position": 10.7378
+      },
+      "nov": {
+        "clicks": 9097,
+        "impressions": 748899,
+        "ctr_pct": 1.2147,
+        "position": 9.8214
+      },
+      "clicks_change_pct": -24.84,
+      "impressions_change_pct": -50.94,
+      "click_delta": -3006,
+      "impressions_effect_clicks": -6164.82,
+      "ctr_effect_clicks": 3158.82
+    }
+  ],
+  "april": [
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 2851,
+      "impressions": 74237,
+      "clicks_per_day": 91.9677,
+      "impressions_per_day": 2394.7419,
+      "ctr_pct": 3.8404,
+      "position": 10.0263
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 2717,
+      "impressions": 76114,
+      "clicks_per_day": 90.5667,
+      "impressions_per_day": 2537.1333,
+      "ctr_pct": 3.5696,
+      "position": 9.2197
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 2480,
+      "impressions": 64107,
+      "clicks_per_day": 80,
+      "impressions_per_day": 2067.9677,
+      "ctr_pct": 3.8685,
+      "position": 7.7805
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 2550,
+      "impressions": 70994,
+      "clicks_per_day": 85,
+      "impressions_per_day": 2366.4667,
+      "ctr_pct": 3.5919,
+      "position": 7.3454
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 2467,
+      "impressions": 62582,
+      "clicks_per_day": 94.8846,
+      "impressions_per_day": 2407,
+      "ctr_pct": 3.942,
+      "position": 9.7792
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 1681,
+      "impressions": 47360,
+      "clicks_per_day": 84.05,
+      "impressions_per_day": 2368,
+      "ctr_pct": 3.5494,
+      "position": 10.143
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 2461,
+      "impressions": 66014,
+      "clicks_per_day": 87.8929,
+      "impressions_per_day": 2357.6429,
+      "ctr_pct": 3.728,
+      "position": 8.4588
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 2473,
+      "impressions": 65167,
+      "clicks_per_day": 88.3214,
+      "impressions_per_day": 2327.3929,
+      "ctr_pct": 3.7949,
+      "position": 8.0647
+    },
+    {
+      "site": "ru",
+      "group": "main",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 1076,
+      "impressions": 30156,
+      "clicks_per_day": 82.7692,
+      "impressions_per_day": 2319.6923,
+      "ctr_pct": 3.5681,
+      "position": 7.5809
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 3015,
+      "impressions": 420644,
+      "clicks_per_day": 97.2581,
+      "impressions_per_day": 13569.1613,
+      "ctr_pct": 0.7168,
+      "position": 6.5286
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 2773,
+      "impressions": 371031,
+      "clicks_per_day": 92.4333,
+      "impressions_per_day": 12367.7,
+      "ctr_pct": 0.7474,
+      "position": 7.2042
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 1880,
+      "impressions": 355169,
+      "clicks_per_day": 60.6452,
+      "impressions_per_day": 11457.0645,
+      "ctr_pct": 0.5293,
+      "position": 9.2981
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 1500,
+      "impressions": 267167,
+      "clicks_per_day": 50,
+      "impressions_per_day": 8905.5667,
+      "ctr_pct": 0.5614,
+      "position": 9.4153
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 2506,
+      "impressions": 348749,
+      "clicks_per_day": 96.3846,
+      "impressions_per_day": 13413.4231,
+      "ctr_pct": 0.7186,
+      "position": 6.5042
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 1788,
+      "impressions": 268343,
+      "clicks_per_day": 89.4,
+      "impressions_per_day": 13417.15,
+      "ctr_pct": 0.6663,
+      "position": 6.5989
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 2423,
+      "impressions": 370823,
+      "clicks_per_day": 86.5357,
+      "impressions_per_day": 13243.6786,
+      "ctr_pct": 0.6534,
+      "position": 8.8789
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 2404,
+      "impressions": 364795,
+      "clicks_per_day": 85.8571,
+      "impressions_per_day": 13028.3929,
+      "ctr_pct": 0.659,
+      "position": 9.1161
+    },
+    {
+      "site": "ru",
+      "group": "knowledge",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 702,
+      "impressions": 111188,
+      "clicks_per_day": 54,
+      "impressions_per_day": 8552.9231,
+      "ctr_pct": 0.6314,
+      "position": 8.5449
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 4317,
+      "impressions": 602089,
+      "clicks_per_day": 139.2581,
+      "impressions_per_day": 19422.2258,
+      "ctr_pct": 0.717,
+      "position": 5.8064
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 3025,
+      "impressions": 504831,
+      "clicks_per_day": 100.8333,
+      "impressions_per_day": 16827.7,
+      "ctr_pct": 0.5992,
+      "position": 7.0131
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 2389,
+      "impressions": 387529,
+      "clicks_per_day": 77.0645,
+      "impressions_per_day": 12500.9355,
+      "ctr_pct": 0.6165,
+      "position": 8.584
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 1924,
+      "impressions": 352150,
+      "clicks_per_day": 64.1333,
+      "impressions_per_day": 11738.3333,
+      "ctr_pct": 0.5464,
+      "position": 8.6729
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 3754,
+      "impressions": 502233,
+      "clicks_per_day": 144.3846,
+      "impressions_per_day": 19316.6538,
+      "ctr_pct": 0.7475,
+      "position": 5.9233
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 2339,
+      "impressions": 380029,
+      "clicks_per_day": 116.95,
+      "impressions_per_day": 19001.45,
+      "ctr_pct": 0.6155,
+      "position": 5.8438
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 2269,
+      "impressions": 389361,
+      "clicks_per_day": 81.0357,
+      "impressions_per_day": 13905.75,
+      "ctr_pct": 0.5827,
+      "position": 8.4115
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 2246,
+      "impressions": 375557,
+      "clicks_per_day": 80.2143,
+      "impressions_per_day": 13412.75,
+      "ctr_pct": 0.598,
+      "position": 8.6727
+    },
+    {
+      "site": "ru",
+      "group": "blog",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 972,
+      "impressions": 159445,
+      "clicks_per_day": 74.7692,
+      "impressions_per_day": 12265,
+      "ctr_pct": 0.6096,
+      "position": 8.3601
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 10183,
+      "impressions": 1096970,
+      "clicks_per_day": 328.4839,
+      "impressions_per_day": 35386.129,
+      "ctr_pct": 0.9283,
+      "position": 6.3689
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 8515,
+      "impressions": 951976,
+      "clicks_per_day": 283.8333,
+      "impressions_per_day": 31732.5333,
+      "ctr_pct": 0.8945,
+      "position": 7.2641
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 6749,
+      "impressions": 806805,
+      "clicks_per_day": 217.7097,
+      "impressions_per_day": 26025.9677,
+      "ctr_pct": 0.8365,
+      "position": 8.8345
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 5974,
+      "impressions": 690311,
+      "clicks_per_day": 199.1333,
+      "impressions_per_day": 23010.3667,
+      "ctr_pct": 0.8654,
+      "position": 8.8237
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 8727,
+      "impressions": 913564,
+      "clicks_per_day": 335.6538,
+      "impressions_per_day": 35137.0769,
+      "ctr_pct": 0.9553,
+      "position": 6.4092
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 5808,
+      "impressions": 695732,
+      "clicks_per_day": 290.4,
+      "impressions_per_day": 34786.6,
+      "ctr_pct": 0.8348,
+      "position": 6.4277
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 7153,
+      "impressions": 826198,
+      "clicks_per_day": 255.4643,
+      "impressions_per_day": 29507.0714,
+      "ctr_pct": 0.8658,
+      "position": 8.6251
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 7123,
+      "impressions": 805519,
+      "clicks_per_day": 254.3929,
+      "impressions_per_day": 28768.5357,
+      "ctr_pct": 0.8843,
+      "position": 8.8243
+    },
+    {
+      "site": "ru",
+      "group": "total",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 2750,
+      "impressions": 300789,
+      "clicks_per_day": 211.5385,
+      "impressions_per_day": 23137.6154,
+      "ctr_pct": 0.9143,
+      "position": 8.3503
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 2929,
+      "impressions": 151894,
+      "clicks_per_day": 94.4839,
+      "impressions_per_day": 4899.8065,
+      "ctr_pct": 1.9283,
+      "position": 8.8092
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 2684,
+      "impressions": 165751,
+      "clicks_per_day": 89.4667,
+      "impressions_per_day": 5525.0333,
+      "ctr_pct": 1.6193,
+      "position": 8.0938
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 2463,
+      "impressions": 172462,
+      "clicks_per_day": 79.4516,
+      "impressions_per_day": 5563.2903,
+      "ctr_pct": 1.4281,
+      "position": 8.1074
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 2585,
+      "impressions": 180901,
+      "clicks_per_day": 86.1667,
+      "impressions_per_day": 6030.0333,
+      "ctr_pct": 1.429,
+      "position": 9.0814
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 2526,
+      "impressions": 125818,
+      "clicks_per_day": 97.1538,
+      "impressions_per_day": 4839.1538,
+      "ctr_pct": 2.0077,
+      "position": 9.1477
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 1685,
+      "impressions": 107868,
+      "clicks_per_day": 84.25,
+      "impressions_per_day": 5393.4,
+      "ctr_pct": 1.5621,
+      "position": 7.8808
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 2474,
+      "impressions": 162208,
+      "clicks_per_day": 88.3571,
+      "impressions_per_day": 5793.1429,
+      "ctr_pct": 1.5252,
+      "position": 8.2888
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 2394,
+      "impressions": 166972,
+      "clicks_per_day": 85.5,
+      "impressions_per_day": 5963.2857,
+      "ctr_pct": 1.4338,
+      "position": 8.0879
+    },
+    {
+      "site": "en",
+      "group": "main",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 1007,
+      "impressions": 65434,
+      "clicks_per_day": 77.4615,
+      "impressions_per_day": 5033.3846,
+      "ctr_pct": 1.539,
+      "position": 7.8307
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 884,
+      "impressions": 240150,
+      "clicks_per_day": 28.5161,
+      "impressions_per_day": 7746.7742,
+      "ctr_pct": 0.3681,
+      "position": 11.8649
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 1121,
+      "impressions": 229319,
+      "clicks_per_day": 37.3667,
+      "impressions_per_day": 7643.9667,
+      "ctr_pct": 0.4888,
+      "position": 11.2584
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 1085,
+      "impressions": 247824,
+      "clicks_per_day": 35,
+      "impressions_per_day": 7994.3226,
+      "ctr_pct": 0.4378,
+      "position": 12.4443
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 840,
+      "impressions": 186558,
+      "clicks_per_day": 28,
+      "impressions_per_day": 6218.6,
+      "ctr_pct": 0.4503,
+      "position": 13.549
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 716,
+      "impressions": 201303,
+      "clicks_per_day": 27.5385,
+      "impressions_per_day": 7742.4231,
+      "ctr_pct": 0.3557,
+      "position": 11.9933
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 759,
+      "impressions": 159683,
+      "clicks_per_day": 37.95,
+      "impressions_per_day": 7984.15,
+      "ctr_pct": 0.4753,
+      "position": 10.9745
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 923,
+      "impressions": 211724,
+      "clicks_per_day": 32.9643,
+      "impressions_per_day": 7561.5714,
+      "ctr_pct": 0.4359,
+      "position": 11.9029
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 926,
+      "impressions": 221002,
+      "clicks_per_day": 33.0714,
+      "impressions_per_day": 7892.9286,
+      "ctr_pct": 0.419,
+      "position": 12.2268
+    },
+    {
+      "site": "en",
+      "group": "knowledge",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 484,
+      "impressions": 98065,
+      "clicks_per_day": 37.2308,
+      "impressions_per_day": 7543.4615,
+      "ctr_pct": 0.4936,
+      "position": 12.4533
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 745,
+      "impressions": 242307,
+      "clicks_per_day": 24.0323,
+      "impressions_per_day": 7816.3548,
+      "ctr_pct": 0.3075,
+      "position": 13.8933
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 643,
+      "impressions": 188798,
+      "clicks_per_day": 21.4333,
+      "impressions_per_day": 6293.2667,
+      "ctr_pct": 0.3406,
+      "position": 13.3861
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 568,
+      "impressions": 184827,
+      "clicks_per_day": 18.3226,
+      "impressions_per_day": 5962.1613,
+      "ctr_pct": 0.3073,
+      "position": 16.4802
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 471,
+      "impressions": 160370,
+      "clicks_per_day": 15.7,
+      "impressions_per_day": 5345.6667,
+      "ctr_pct": 0.2937,
+      "position": 18.7388
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 619,
+      "impressions": 211584,
+      "clicks_per_day": 23.8077,
+      "impressions_per_day": 8137.8462,
+      "ctr_pct": 0.2926,
+      "position": 13.7943
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 486,
+      "impressions": 124769,
+      "clicks_per_day": 24.3,
+      "impressions_per_day": 6238.45,
+      "ctr_pct": 0.3895,
+      "position": 14.0389
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 522,
+      "impressions": 173235,
+      "clicks_per_day": 18.6429,
+      "impressions_per_day": 6186.9643,
+      "ctr_pct": 0.3013,
+      "position": 13.7464
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 533,
+      "impressions": 171038,
+      "clicks_per_day": 19.0357,
+      "impressions_per_day": 6108.5,
+      "ctr_pct": 0.3116,
+      "position": 15.1595
+    },
+    {
+      "site": "en",
+      "group": "blog",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 239,
+      "impressions": 72594,
+      "clicks_per_day": 18.3846,
+      "impressions_per_day": 5584.1538,
+      "ctr_pct": 0.3292,
+      "position": 17.5392
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "mar_2026",
+      "start": "2026-03-01",
+      "end": "2026-03-31",
+      "days": 31,
+      "clicks": 4558,
+      "impressions": 634351,
+      "clicks_per_day": 147.0323,
+      "impressions_per_day": 20462.9355,
+      "ctr_pct": 0.7185,
+      "position": 11.908
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "apr_2026",
+      "start": "2026-04-01",
+      "end": "2026-04-30",
+      "days": 30,
+      "clicks": 4448,
+      "impressions": 583868,
+      "clicks_per_day": 148.2667,
+      "impressions_per_day": 19462.2667,
+      "ctr_pct": 0.7618,
+      "position": 11.048
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "may_2026",
+      "start": "2026-05-01",
+      "end": "2026-05-31",
+      "days": 31,
+      "clicks": 4116,
+      "impressions": 605113,
+      "clicks_per_day": 132.7742,
+      "impressions_per_day": 19519.7742,
+      "ctr_pct": 0.6802,
+      "position": 12.441
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "jun_2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "days": 30,
+      "clicks": 3896,
+      "impressions": 527829,
+      "clicks_per_day": 129.8667,
+      "impressions_per_day": 17594.3,
+      "ctr_pct": 0.7381,
+      "position": 13.5947
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "baseline_mar1_26",
+      "start": "2026-03-01",
+      "end": "2026-03-26",
+      "days": 26,
+      "clicks": 3861,
+      "impressions": 538705,
+      "clicks_per_day": 148.5,
+      "impressions_per_day": 20719.4231,
+      "ctr_pct": 0.7167,
+      "position": 12.036
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "core_mar27_apr15",
+      "start": "2026-03-27",
+      "end": "2026-04-15",
+      "days": 20,
+      "clicks": 2930,
+      "impressions": 392320,
+      "clicks_per_day": 146.5,
+      "impressions_per_day": 19616,
+      "ctr_pct": 0.7468,
+      "position": 11.0984
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "post_nuxt_apr16_may13",
+      "start": "2026-04-16",
+      "end": "2026-05-13",
+      "days": 28,
+      "clicks": 3919,
+      "impressions": 547167,
+      "clicks_per_day": 139.9643,
+      "impressions_per_day": 19541.6786,
+      "ctr_pct": 0.7162,
+      "position": 11.4151
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "pre_may_apr23_may20",
+      "start": "2026-04-23",
+      "end": "2026-05-20",
+      "days": 28,
+      "clicks": 3853,
+      "impressions": 559012,
+      "clicks_per_day": 137.6071,
+      "impressions_per_day": 19964.7143,
+      "ctr_pct": 0.6893,
+      "position": 11.8879
+    },
+    {
+      "site": "en",
+      "group": "total",
+      "window": "may_update_may21_jun2",
+      "start": "2026-05-21",
+      "end": "2026-06-02",
+      "days": 13,
+      "clicks": 1730,
+      "impressions": 236093,
+      "clicks_per_day": 133.0769,
+      "impressions_per_day": 18161,
+      "ctr_pct": 0.7328,
+      "position": 12.7359
+    }
+  ],
+  "composition": [
+    {
+      "label": "aug_dec_yoy",
+      "site": "ru",
+      "group": "all",
+      "beforePeriod": "comparison_2025",
+      "afterPeriod": "comparison_2026",
+      "queryRowsBefore": 42652,
+      "queryRowsAfter": 33703,
+      "commonRows": 13445,
+      "coverage_before": {
+        "clicks_pct": 40.98,
+        "impressions_pct": 66.08
+      },
+      "coverage_after": {
+        "clicks_pct": 52.9,
+        "impressions_pct": 61.28
+      },
+      "all_before": {
+        "clicks": 14033,
+        "impressions": 2412082,
+        "ctr_pct": 0.5818,
+        "position": 10.4033
+      },
+      "all_after": {
+        "clicks": 12130,
+        "impressions": 1302763,
+        "ctr_pct": 0.9311,
+        "position": 9.0245
+      },
+      "common_before": {
+        "clicks": 13297,
+        "impressions": 2054347,
+        "ctr_pct": 0.6473,
+        "position": 9.3416
+      },
+      "common_after": {
+        "clicks": 10725,
+        "impressions": 1142705,
+        "ctr_pct": 0.9386,
+        "position": 8.0882
+      },
+      "fixed_weight_position_before": 9.3086,
+      "fixed_weight_position_after": 10.7482,
+      "lost": {
+        "clicks": 736,
+        "impressions": 357735,
+        "ctr_pct": 0.2057,
+        "position": 16.5,
+        "share_impressions_above_20_pct": 23.95
+      },
+      "added": {
+        "clicks": 1405,
+        "impressions": 160058,
+        "ctr_pct": 0.8778,
+        "position": 15.7092,
+        "share_impressions_above_20_pct": 21.01
+      },
+      "brand_impressions_share_before_pct": 2.82,
+      "brand_impressions_share_after_pct": 7.06,
+      "brand_clicks_share_before_pct": 35.09,
+      "brand_clicks_share_after_pct": 59.55
+    },
+    {
+      "label": "aug_dec_yoy",
+      "site": "ru",
+      "group": "main",
+      "beforePeriod": "comparison_2025",
+      "afterPeriod": "comparison_2026",
+      "queryRowsBefore": 7699,
+      "queryRowsAfter": 5472,
+      "commonRows": 1885,
+      "coverage_before": {
+        "clicks_pct": 16.55,
+        "impressions_pct": 10.54
+      },
+      "coverage_after": {
+        "clicks_pct": 37.51,
+        "impressions_pct": 8.17
+      },
+      "all_before": {
+        "clicks": 5666,
+        "impressions": 384802,
+        "ctr_pct": 1.4724,
+        "position": 8.7506
+      },
+      "all_after": {
+        "clicks": 8601,
+        "impressions": 173783,
+        "ctr_pct": 4.9493,
+        "position": 7.9666
+      },
+      "common_before": {
+        "clicks": 5591,
+        "impressions": 261768,
+        "ctr_pct": 2.1359,
+        "position": 8.1232
+      },
+      "common_after": {
+        "clicks": 7744,
+        "impressions": 153020,
+        "ctr_pct": 5.0608,
+        "position": 6.5649
+      },
+      "fixed_weight_position_before": 7.7113,
+      "fixed_weight_position_after": 12.4094,
+      "lost": {
+        "clicks": 75,
+        "impressions": 123034,
+        "ctr_pct": 0.061,
+        "position": 10.0855,
+        "share_impressions_above_20_pct": 9.12
+      },
+      "added": {
+        "clicks": 857,
+        "impressions": 20763,
+        "ctr_pct": 4.1275,
+        "position": 18.2962,
+        "share_impressions_above_20_pct": 25.49
+      },
+      "brand_impressions_share_before_pct": 12.46,
+      "brand_impressions_share_after_pct": 40.17,
+      "brand_clicks_share_before_pct": 85.12,
+      "brand_clicks_share_after_pct": 82.33
+    },
+    {
+      "label": "jan_nov",
+      "site": "ru",
+      "group": "all",
+      "beforePeriod": "jan_2026",
+      "afterPeriod": "nov_2026",
+      "queryRowsBefore": 21898,
+      "queryRowsAfter": 13650,
+      "commonRows": 6137,
+      "coverage_before": {
+        "clicks_pct": 43.78,
+        "impressions_pct": 65.17
+      },
+      "coverage_after": {
+        "clicks_pct": 56.18,
+        "impressions_pct": 61.28
+      },
+      "all_before": {
+        "clicks": 3385,
+        "impressions": 609430,
+        "ctr_pct": 0.5554,
+        "position": 8.8689
+      },
+      "all_after": {
+        "clicks": 3437,
+        "impressions": 294576,
+        "ctr_pct": 1.1668,
+        "position": 7.9912
+      },
+      "common_before": {
+        "clicks": 2862,
+        "impressions": 441277,
+        "ctr_pct": 0.6486,
+        "position": 7.695
+      },
+      "common_after": {
+        "clicks": 2783,
+        "impressions": 252913,
+        "ctr_pct": 1.1004,
+        "position": 7.2164
+      },
+      "fixed_weight_position_before": 7.4958,
+      "fixed_weight_position_after": 9.5829,
+      "lost": {
+        "clicks": 523,
+        "impressions": 168153,
+        "ctr_pct": 0.311,
+        "position": 11.9497,
+        "share_impressions_above_20_pct": 13.55
+      },
+      "added": {
+        "clicks": 654,
+        "impressions": 41663,
+        "ctr_pct": 1.5697,
+        "position": 12.6947,
+        "share_impressions_above_20_pct": 15.34
+      },
+      "brand_impressions_share_before_pct": 2.53,
+      "brand_impressions_share_after_pct": 7.33,
+      "brand_clicks_share_before_pct": 34.3,
+      "brand_clicks_share_after_pct": 52.23
+    },
+    {
+      "label": "jan_nov",
+      "site": "ru",
+      "group": "main",
+      "beforePeriod": "jan_2026",
+      "afterPeriod": "nov_2026",
+      "queryRowsBefore": 2339,
+      "queryRowsAfter": 2508,
+      "commonRows": 928,
+      "coverage_before": {
+        "clicks_pct": 17.83,
+        "impressions_pct": 5.91
+      },
+      "coverage_after": {
+        "clicks_pct": 37.37,
+        "impressions_pct": 8.52
+      },
+      "all_before": {
+        "clicks": 1379,
+        "impressions": 55241,
+        "ctr_pct": 2.4963,
+        "position": 10.4093
+      },
+      "all_after": {
+        "clicks": 2286,
+        "impressions": 40976,
+        "ctr_pct": 5.5789,
+        "position": 7.6394
+      },
+      "common_before": {
+        "clicks": 1350,
+        "impressions": 44526,
+        "ctr_pct": 3.0319,
+        "position": 8.9255
+      },
+      "common_after": {
+        "clicks": 1920,
+        "impressions": 33745,
+        "ctr_pct": 5.6897,
+        "position": 5.8321
+      },
+      "fixed_weight_position_before": 8.188,
+      "fixed_weight_position_after": 8.1916,
+      "lost": {
+        "clicks": 29,
+        "impressions": 10715,
+        "ctr_pct": 0.2706,
+        "position": 16.5753,
+        "share_impressions_above_20_pct": 21.58
+      },
+      "added": {
+        "clicks": 366,
+        "impressions": 7231,
+        "ctr_pct": 5.0615,
+        "position": 16.0737,
+        "share_impressions_above_20_pct": 24.08
+      },
+      "brand_impressions_share_before_pct": 21.27,
+      "brand_impressions_share_after_pct": 41.61,
+      "brand_clicks_share_before_pct": 81.65,
+      "brand_clicks_share_after_pct": 76.77
+    }
+  ],
+  "queryGroups": {
+    "l7": {
+      "targetPage": "/web-protection",
+      "summary": [
+        {
+          "brand": false,
+          "seedRows": 901,
+          "before": {
+            "total": {
+              "clicks": 1090,
+              "impressions": 415060,
+              "ctr_pct": 0.2626,
+              "position": 7.4721
+            },
+            "target": {
+              "clicks": 27,
+              "impressions": 50038,
+              "ctr_pct": 0.054,
+              "position": 6.7771
+            },
+            "other": {
+              "clicks": 1063,
+              "impressions": 365022,
+              "ctr_pct": 0.2912,
+              "position": 7.5674
+            }
+          },
+          "after": {
+            "total": {
+              "clicks": 1153,
+              "impressions": 180229,
+              "ctr_pct": 0.6397,
+              "position": 11.1676
+            },
+            "target": {
+              "clicks": 47,
+              "impressions": 11487,
+              "ctr_pct": 0.4092,
+              "position": 17.8586
+            },
+            "other": {
+              "clicks": 1106,
+              "impressions": 168742,
+              "ctr_pct": 0.6554,
+              "position": 10.7121
+            }
+          },
+          "total_impressions_change_pct": -56.58,
+          "total_clicks_change_pct": 5.78,
+          "target_impressions_change_pct": -77.04,
+          "target_clicks_change_pct": 74.07
+        },
+        {
+          "brand": true,
+          "seedRows": 70,
+          "before": {
+            "total": {
+              "clicks": 4914,
+              "impressions": 67854,
+              "ctr_pct": 7.242,
+              "position": 3.3673
+            },
+            "target": {
+              "clicks": 97,
+              "impressions": 9974,
+              "ctr_pct": 0.9725,
+              "position": 4.1124
+            },
+            "other": {
+              "clicks": 4817,
+              "impressions": 57880,
+              "ctr_pct": 8.3224,
+              "position": 3.2389
+            }
+          },
+          "after": {
+            "total": {
+              "clicks": 7193,
+              "impressions": 90736,
+              "ctr_pct": 7.9274,
+              "position": 5.4888
+            },
+            "target": {
+              "clicks": 58,
+              "impressions": 11794,
+              "ctr_pct": 0.4918,
+              "position": 2.4523
+            },
+            "other": {
+              "clicks": 7135,
+              "impressions": 78942,
+              "ctr_pct": 9.0383,
+              "position": 5.9425
+            }
+          },
+          "total_impressions_change_pct": 33.72,
+          "total_clicks_change_pct": 46.38,
+          "target_impressions_change_pct": 18.25,
+          "target_clicks_change_pct": -40.21
+        }
+      ],
+      "statuses": {
+        "not_target_loss": {
+          "queries": 388,
+          "before_impressions": 80124,
+          "after_impressions": 110414,
+          "target_before_impressions": 9673,
+          "target_after_impressions": 14203,
+          "other_before_impressions": 70451,
+          "other_after_impressions": 96211
+        },
+        "site_loss": {
+          "queries": 517,
+          "before_impressions": 368259,
+          "after_impressions": 107585,
+          "target_before_impressions": 48251,
+          "target_after_impressions": 8186,
+          "other_before_impressions": 320008,
+          "other_after_impressions": 99399
+        },
+        "mixed_site_loss_with_redistribution": {
+          "queries": 9,
+          "before_impressions": 3189,
+          "after_impressions": 3095,
+          "target_before_impressions": 728,
+          "target_after_impressions": 532,
+          "other_before_impressions": 2461,
+          "other_after_impressions": 2563
+        },
+        "redistribution": {
+          "queries": 57,
+          "before_impressions": 31342,
+          "after_impressions": 49871,
+          "target_before_impressions": 1360,
+          "target_after_impressions": 360,
+          "other_before_impressions": 29982,
+          "other_after_impressions": 49511
+        }
+      },
+      "topRecipients": [
+        {
+          "page": "/blog/ddos-ataka",
+          "before_clicks": 77,
+          "after_clicks": 53,
+          "before_impressions": 48422,
+          "after_impressions": 60345,
+          "click_delta": -24,
+          "impression_delta": 11923
+        },
+        {
+          "page": "/terms/ddos-attack-types",
+          "before_clicks": 2,
+          "after_clicks": 1,
+          "before_impressions": 827,
+          "after_impressions": 4881,
+          "click_delta": -1,
+          "impression_delta": 4054
+        },
+        {
+          "page": "/hosting",
+          "before_clicks": 22,
+          "after_clicks": 31,
+          "before_impressions": 11414,
+          "after_impressions": 14746,
+          "click_delta": 9,
+          "impression_delta": 3332
+        },
+        {
+          "page": "/blog/zashita-sajta",
+          "before_clicks": 0,
+          "after_clicks": 4,
+          "before_impressions": 0,
+          "after_impressions": 2110,
+          "click_delta": 4,
+          "impression_delta": 2110
+        },
+        {
+          "page": "/contacts",
+          "before_clicks": 14,
+          "after_clicks": 13,
+          "before_impressions": 7673,
+          "after_impressions": 9525,
+          "click_delta": -1,
+          "impression_delta": 1852
+        },
+        {
+          "page": "/radar",
+          "before_clicks": 0,
+          "after_clicks": 333,
+          "before_impressions": 0,
+          "after_impressions": 1470,
+          "click_delta": 333,
+          "impression_delta": 1470
+        },
+        {
+          "page": "/careers",
+          "before_clicks": 38,
+          "after_clicks": 62,
+          "before_impressions": 4130,
+          "after_impressions": 5362,
+          "click_delta": 24,
+          "impression_delta": 1232
+        },
+        {
+          "page": "/blog/kak-predotvratit-ddos-ataku",
+          "before_clicks": 0,
+          "after_clicks": 1,
+          "before_impressions": 610,
+          "after_impressions": 1409,
+          "click_delta": 1,
+          "impression_delta": 799
+        },
+        {
+          "page": "/blog/ddos-monitoring-kak-bystro-obnaruzhit-ddos-ataku-na-sajt",
+          "before_clicks": 8,
+          "after_clicks": 4,
+          "before_impressions": 1153,
+          "after_impressions": 1942,
+          "click_delta": -4,
+          "impression_delta": 789
+        },
+        {
+          "page": "/blog/kak-zashchitit-sait-ot-ddos",
+          "before_clicks": 30,
+          "after_clicks": 20,
+          "before_impressions": 2647,
+          "after_impressions": 3158,
+          "click_delta": -10,
+          "impression_delta": 511
+        },
+        {
+          "page": "/blog/classification-of-ddos-attacks",
+          "before_clicks": 1,
+          "after_clicks": 0,
+          "before_impressions": 100,
+          "after_impressions": 608,
+          "click_delta": -1,
+          "impression_delta": 508
+        },
+        {
+          "page": "/technologies/dns-hosting",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 50,
+          "after_impressions": 470,
+          "click_delta": 0,
+          "impression_delta": 420
+        }
+      ],
+      "topRecipientLosses": [
+        {
+          "page": "/web-protection",
+          "before_clicks": 124,
+          "after_clicks": 105,
+          "before_impressions": 60012,
+          "after_impressions": 23281,
+          "click_delta": -19,
+          "impression_delta": -36731
+        },
+        {
+          "page": "/about-us",
+          "before_clicks": 55,
+          "after_clicks": 43,
+          "before_impressions": 43152,
+          "after_impressions": 10983,
+          "click_delta": -12,
+          "impression_delta": -32169
+        },
+        {
+          "page": "/network-protection",
+          "before_clicks": 2,
+          "after_clicks": 2,
+          "before_impressions": 32621,
+          "after_impressions": 810,
+          "click_delta": 0,
+          "impression_delta": -31811
+        },
+        {
+          "page": "/blog",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 24121,
+          "after_impressions": 340,
+          "click_delta": 0,
+          "impression_delta": -23781
+        },
+        {
+          "page": "/",
+          "before_clicks": 5249,
+          "after_clicks": 7297,
+          "before_impressions": 89858,
+          "after_impressions": 66348,
+          "click_delta": 2048,
+          "impression_delta": -23510
+        },
+        {
+          "page": "/case-studies",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 18569,
+          "after_impressions": 19,
+          "click_delta": 0,
+          "impression_delta": -18550
+        },
+        {
+          "page": "/tutorials/website-protection/how-it-works",
+          "before_clicks": 16,
+          "after_clicks": 26,
+          "before_impressions": 27394,
+          "after_impressions": 11530,
+          "click_delta": 10,
+          "impression_delta": -15864
+        },
+        {
+          "page": "/media",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 10141,
+          "after_impressions": 351,
+          "click_delta": 0,
+          "impression_delta": -9790
+        },
+        {
+          "page": "/blog/dos-i-ddos-ataki",
+          "before_clicks": 2,
+          "after_clicks": 4,
+          "before_impressions": 9445,
+          "after_impressions": 2805,
+          "click_delta": 2,
+          "impression_delta": -6640
+        },
+        {
+          "page": "/partnership",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 6609,
+          "after_impressions": 421,
+          "click_delta": 0,
+          "impression_delta": -6188
+        },
+        {
+          "page": "/blog/kak-zashchitit-set-ot-ddos",
+          "before_clicks": 0,
+          "after_clicks": 5,
+          "before_impressions": 6973,
+          "after_impressions": 983,
+          "click_delta": 5,
+          "impression_delta": -5990
+        },
+        {
+          "page": "/blog/sposoby-zashity-ot-ddos-atak",
+          "before_clicks": 64,
+          "after_clicks": 11,
+          "before_impressions": 10069,
+          "after_impressions": 4307,
+          "click_delta": -53,
+          "impression_delta": -5762
+        }
+      ],
+      "topQueryLosses": [
+        {
+          "query": "защита сайта",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 78845,
+          "after_impressions": 1451,
+          "target_before_impressions": 11114,
+          "target_after_impressions": 483,
+          "other_before_impressions": 67731,
+          "other_after_impressions": 968,
+          "before_clicks": 4,
+          "after_clicks": 12
+        },
+        {
+          "query": "защита от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 10977,
+          "after_impressions": 2553,
+          "target_before_impressions": 1411,
+          "target_after_impressions": 264,
+          "other_before_impressions": 9566,
+          "other_after_impressions": 2289,
+          "before_clicks": 76,
+          "after_clicks": 33
+        },
+        {
+          "query": "защита от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 10433,
+          "after_impressions": 2277,
+          "target_before_impressions": 1685,
+          "target_after_impressions": 296,
+          "other_before_impressions": 8748,
+          "other_after_impressions": 1981,
+          "before_clicks": 57,
+          "after_clicks": 50
+        },
+        {
+          "query": "защита от ддос",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 7737,
+          "after_impressions": 1455,
+          "target_before_impressions": 1179,
+          "target_after_impressions": 152,
+          "other_before_impressions": 6558,
+          "other_after_impressions": 1303,
+          "before_clicks": 49,
+          "after_clicks": 28
+        },
+        {
+          "query": "ddos защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 7403,
+          "after_impressions": 1944,
+          "target_before_impressions": 1132,
+          "target_after_impressions": 371,
+          "other_before_impressions": 6271,
+          "other_after_impressions": 1573,
+          "before_clicks": 53,
+          "after_clicks": 40
+        },
+        {
+          "query": "защита от ддос атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 6759,
+          "after_impressions": 1775,
+          "target_before_impressions": 1010,
+          "target_after_impressions": 118,
+          "other_before_impressions": 5749,
+          "other_after_impressions": 1657,
+          "before_clicks": 19,
+          "after_clicks": 30
+        },
+        {
+          "query": "защита сайта от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 6638,
+          "after_impressions": 2034,
+          "target_before_impressions": 1152,
+          "target_after_impressions": 424,
+          "other_before_impressions": 5486,
+          "other_after_impressions": 1610,
+          "before_clicks": 21,
+          "after_clicks": 10
+        },
+        {
+          "query": "dos-атака",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 22209,
+          "after_impressions": 18707,
+          "target_before_impressions": 6,
+          "target_after_impressions": 0,
+          "other_before_impressions": 22203,
+          "other_after_impressions": 18707,
+          "before_clicks": 7,
+          "after_clicks": 5
+        },
+        {
+          "query": "защита сервера от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 4849,
+          "after_impressions": 1478,
+          "target_before_impressions": 703,
+          "target_after_impressions": 94,
+          "other_before_impressions": 4146,
+          "other_after_impressions": 1384,
+          "before_clicks": 0,
+          "after_clicks": 4
+        },
+        {
+          "query": "защита сайта от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 4916,
+          "after_impressions": 2076,
+          "target_before_impressions": 794,
+          "target_after_impressions": 368,
+          "other_before_impressions": 4122,
+          "other_after_impressions": 1708,
+          "before_clicks": 1,
+          "after_clicks": 4
+        },
+        {
+          "query": "защита сети от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 3432,
+          "after_impressions": 660,
+          "target_before_impressions": 426,
+          "target_after_impressions": 98,
+          "other_before_impressions": 3006,
+          "other_after_impressions": 562,
+          "before_clicks": 3,
+          "after_clicks": 2
+        },
+        {
+          "query": "ддос защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 3434,
+          "after_impressions": 739,
+          "target_before_impressions": 528,
+          "target_after_impressions": 97,
+          "other_before_impressions": 2906,
+          "other_after_impressions": 642,
+          "before_clicks": 19,
+          "after_clicks": 17
+        },
+        {
+          "query": "защита от ddos атак купить",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 3408,
+          "after_impressions": 738,
+          "target_before_impressions": 746,
+          "target_after_impressions": 266,
+          "other_before_impressions": 2662,
+          "other_after_impressions": 472,
+          "before_clicks": 3,
+          "after_clicks": 4
+        },
+        {
+          "query": "защита от ддос атак сервера",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 3692,
+          "after_impressions": 1229,
+          "target_before_impressions": 525,
+          "target_after_impressions": 74,
+          "other_before_impressions": 3167,
+          "other_after_impressions": 1155,
+          "before_clicks": 4,
+          "after_clicks": 1
+        },
+        {
+          "query": "дудос",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 4720,
+          "after_impressions": 2583,
+          "target_before_impressions": 342,
+          "target_after_impressions": 0,
+          "other_before_impressions": 4378,
+          "other_after_impressions": 2583,
+          "before_clicks": 2,
+          "after_clicks": 9
+        },
+        {
+          "query": "анти ddos защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2309,
+          "after_impressions": 253,
+          "target_before_impressions": 428,
+          "target_after_impressions": 62,
+          "other_before_impressions": 1881,
+          "other_after_impressions": 191,
+          "before_clicks": 2,
+          "after_clicks": 1
+        },
+        {
+          "query": "услуга защита от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2388,
+          "after_impressions": 396,
+          "target_before_impressions": 561,
+          "target_after_impressions": 38,
+          "other_before_impressions": 1827,
+          "other_after_impressions": 358,
+          "before_clicks": 1,
+          "after_clicks": 0
+        },
+        {
+          "query": "средства защиты от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2379,
+          "after_impressions": 393,
+          "target_before_impressions": 399,
+          "target_after_impressions": 17,
+          "other_before_impressions": 1980,
+          "other_after_impressions": 376,
+          "before_clicks": 0,
+          "after_clicks": 1
+        },
+        {
+          "query": "защита сайта от ддос атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 3087,
+          "after_impressions": 1102,
+          "target_before_impressions": 498,
+          "target_after_impressions": 168,
+          "other_before_impressions": 2589,
+          "other_after_impressions": 934,
+          "before_clicks": 1,
+          "after_clicks": 2
+        },
+        {
+          "query": "anti ddos защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2690,
+          "after_impressions": 736,
+          "target_before_impressions": 494,
+          "target_after_impressions": 97,
+          "other_before_impressions": 2196,
+          "other_after_impressions": 639,
+          "before_clicks": 1,
+          "after_clicks": 3
+        },
+        {
+          "query": "хостинг с защитой от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2894,
+          "after_impressions": 986,
+          "target_before_impressions": 566,
+          "target_after_impressions": 80,
+          "other_before_impressions": 2328,
+          "other_after_impressions": 906,
+          "before_clicks": 3,
+          "after_clicks": 2
+        },
+        {
+          "query": "сервис защиты от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2720,
+          "after_impressions": 814,
+          "target_before_impressions": 466,
+          "target_after_impressions": 109,
+          "other_before_impressions": 2254,
+          "other_after_impressions": 705,
+          "before_clicks": 3,
+          "after_clicks": 3
+        },
+        {
+          "query": "ддос защита для сайта",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2177,
+          "after_impressions": 273,
+          "target_before_impressions": 339,
+          "target_after_impressions": 106,
+          "other_before_impressions": 1838,
+          "other_after_impressions": 167,
+          "before_clicks": 0,
+          "after_clicks": 0
+        },
+        {
+          "query": "антиддос защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2232,
+          "after_impressions": 377,
+          "target_before_impressions": 398,
+          "target_after_impressions": 72,
+          "other_before_impressions": 1834,
+          "other_after_impressions": 305,
+          "before_clicks": 1,
+          "after_clicks": 0
+        },
+        {
+          "query": "защита сети от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2360,
+          "after_impressions": 632,
+          "target_before_impressions": 352,
+          "target_after_impressions": 87,
+          "other_before_impressions": 2008,
+          "other_after_impressions": 545,
+          "before_clicks": 1,
+          "after_clicks": 3
+        },
+        {
+          "query": "услуга защиты от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2014,
+          "after_impressions": 347,
+          "target_before_impressions": 434,
+          "target_after_impressions": 43,
+          "other_before_impressions": 1580,
+          "other_after_impressions": 304,
+          "before_clicks": 0,
+          "after_clicks": 2
+        },
+        {
+          "query": "ддос",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 4630,
+          "after_impressions": 2978,
+          "target_before_impressions": 71,
+          "target_after_impressions": 1,
+          "other_before_impressions": 4559,
+          "other_after_impressions": 2977,
+          "before_clicks": 23,
+          "after_clicks": 25
+        },
+        {
+          "query": "ddos атака",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 9899,
+          "after_impressions": 8256,
+          "target_before_impressions": 92,
+          "target_after_impressions": 0,
+          "other_before_impressions": 9807,
+          "other_after_impressions": 8256,
+          "before_clicks": 29,
+          "after_clicks": 27
+        },
+        {
+          "query": "ddos protection",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2196,
+          "after_impressions": 702,
+          "target_before_impressions": 393,
+          "target_after_impressions": 92,
+          "other_before_impressions": 1803,
+          "other_after_impressions": 610,
+          "before_clicks": 11,
+          "after_clicks": 11
+        },
+        {
+          "query": "антиддос хостинг",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1777,
+          "after_impressions": 397,
+          "target_before_impressions": 274,
+          "target_after_impressions": 27,
+          "other_before_impressions": 1503,
+          "other_after_impressions": 370,
+          "before_clicks": 1,
+          "after_clicks": 1
+        }
+      ]
+    },
+    "hosting": {
+      "targetPage": "/hosting",
+      "summary": [
+        {
+          "brand": false,
+          "seedRows": 371,
+          "before": {
+            "total": {
+              "clicks": 332,
+              "impressions": 205459,
+              "ctr_pct": 0.1616,
+              "position": 8.2215
+            },
+            "target": {
+              "clicks": 25,
+              "impressions": 11557,
+              "ctr_pct": 0.2163,
+              "position": 5.5251
+            },
+            "other": {
+              "clicks": 307,
+              "impressions": 193902,
+              "ctr_pct": 0.1583,
+              "position": 8.3822
+            }
+          },
+          "after": {
+            "total": {
+              "clicks": 302,
+              "impressions": 46616,
+              "ctr_pct": 0.6478,
+              "position": 14.0138
+            },
+            "target": {
+              "clicks": 22,
+              "impressions": 7797,
+              "ctr_pct": 0.2822,
+              "position": 7.9777
+            },
+            "other": {
+              "clicks": 280,
+              "impressions": 38819,
+              "ctr_pct": 0.7213,
+              "position": 15.2262
+            }
+          },
+          "total_impressions_change_pct": -77.31,
+          "total_clicks_change_pct": -9.04,
+          "target_impressions_change_pct": -32.53,
+          "target_clicks_change_pct": -12
+        },
+        {
+          "brand": true,
+          "seedRows": 44,
+          "before": {
+            "total": {
+              "clicks": 4810,
+              "impressions": 65946,
+              "ctr_pct": 7.2938,
+              "position": 3.1977
+            },
+            "target": {
+              "clicks": 0,
+              "impressions": 646,
+              "ctr_pct": 0,
+              "position": 4.6316
+            },
+            "other": {
+              "clicks": 4810,
+              "impressions": 65300,
+              "ctr_pct": 7.366,
+              "position": 3.1835
+            }
+          },
+          "after": {
+            "total": {
+              "clicks": 7079,
+              "impressions": 89187,
+              "ctr_pct": 7.9373,
+              "position": 5.4752
+            },
+            "target": {
+              "clicks": 13,
+              "impressions": 7777,
+              "ctr_pct": 0.1672,
+              "position": 1.6104
+            },
+            "other": {
+              "clicks": 7066,
+              "impressions": 81410,
+              "ctr_pct": 8.6795,
+              "position": 5.8444
+            }
+          },
+          "total_impressions_change_pct": 35.24,
+          "total_clicks_change_pct": 47.17,
+          "target_impressions_change_pct": 1103.87,
+          "target_clicks_change_pct": null
+        }
+      ],
+      "statuses": {
+        "not_target_loss": {
+          "queries": 309,
+          "before_impressions": 222192,
+          "after_impressions": 108426,
+          "target_before_impressions": 575,
+          "target_after_impressions": 9300,
+          "other_before_impressions": 221617,
+          "other_after_impressions": 99126
+        },
+        "site_loss": {
+          "queries": 95,
+          "before_impressions": 43897,
+          "after_impressions": 16725,
+          "target_before_impressions": 11076,
+          "target_after_impressions": 6046,
+          "other_before_impressions": 32821,
+          "other_after_impressions": 10679
+        },
+        "redistribution": {
+          "queries": 8,
+          "before_impressions": 5165,
+          "after_impressions": 10542,
+          "target_before_impressions": 476,
+          "target_after_impressions": 206,
+          "other_before_impressions": 4689,
+          "other_after_impressions": 10336
+        },
+        "mixed_site_loss_with_redistribution": {
+          "queries": 3,
+          "before_impressions": 151,
+          "after_impressions": 110,
+          "target_before_impressions": 76,
+          "target_after_impressions": 22,
+          "other_before_impressions": 75,
+          "other_after_impressions": 88
+        }
+      },
+      "topRecipients": [
+        {
+          "page": "/careers",
+          "before_clicks": 38,
+          "after_clicks": 62,
+          "before_impressions": 1798,
+          "after_impressions": 5319,
+          "click_delta": 24,
+          "impression_delta": 3521
+        },
+        {
+          "page": "/hosting",
+          "before_clicks": 25,
+          "after_clicks": 35,
+          "before_impressions": 12203,
+          "after_impressions": 15574,
+          "click_delta": 10,
+          "impression_delta": 3371
+        },
+        {
+          "page": "/contacts",
+          "before_clicks": 14,
+          "after_clicks": 13,
+          "before_impressions": 7068,
+          "after_impressions": 9504,
+          "click_delta": -1,
+          "impression_delta": 2436
+        },
+        {
+          "page": "/blog/zashita-sajta",
+          "before_clicks": 0,
+          "after_clicks": 1,
+          "before_impressions": 0,
+          "after_impressions": 1055,
+          "click_delta": 1,
+          "impression_delta": 1055
+        },
+        {
+          "page": "/technologies/dns-hosting",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 47,
+          "after_impressions": 520,
+          "click_delta": 0,
+          "impression_delta": 473
+        },
+        {
+          "page": "/tutorials/network-protection/how-it-works",
+          "before_clicks": 1,
+          "after_clicks": 1,
+          "before_impressions": 481,
+          "after_impressions": 903,
+          "click_delta": 0,
+          "impression_delta": 422
+        },
+        {
+          "page": "/tutorials/protected-vds/service-activation",
+          "before_clicks": 0,
+          "after_clicks": 1,
+          "before_impressions": 5,
+          "after_impressions": 390,
+          "click_delta": 1,
+          "impression_delta": 385
+        },
+        {
+          "page": "/tutorials/protected-vds/what-is-vds-vps",
+          "before_clicks": 0,
+          "after_clicks": 5,
+          "before_impressions": 568,
+          "after_impressions": 935,
+          "click_delta": 5,
+          "impression_delta": 367
+        },
+        {
+          "page": "/radar",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 0,
+          "after_impressions": 361,
+          "click_delta": 0,
+          "impression_delta": 361
+        },
+        {
+          "page": "/blog/stoimost-zashchiti-ot-ddos-atak",
+          "before_clicks": 1,
+          "after_clicks": 11,
+          "before_impressions": 238,
+          "after_impressions": 563,
+          "click_delta": 10,
+          "impression_delta": 325
+        },
+        {
+          "page": "/blog/kak-zashchitit-sait-ot-ddos",
+          "before_clicks": 0,
+          "after_clicks": 6,
+          "before_impressions": 511,
+          "after_impressions": 827,
+          "click_delta": 6,
+          "impression_delta": 316
+        },
+        {
+          "page": "/blog/zashishennye-ot-ddos-vydelennye-servery-chto-eto-za-usluga",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 17,
+          "after_impressions": 278,
+          "click_delta": 0,
+          "impression_delta": 261
+        }
+      ],
+      "topRecipientLosses": [
+        {
+          "page": "/web-protection",
+          "before_clicks": 101,
+          "after_clicks": 81,
+          "before_impressions": 39719,
+          "after_impressions": 17443,
+          "click_delta": -20,
+          "impression_delta": -22276
+        },
+        {
+          "page": "/",
+          "before_clicks": 4781,
+          "after_clicks": 6926,
+          "before_impressions": 53848,
+          "after_impressions": 35241,
+          "click_delta": 2145,
+          "impression_delta": -18607
+        },
+        {
+          "page": "/network-protection",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 18399,
+          "after_impressions": 243,
+          "click_delta": 0,
+          "impression_delta": -18156
+        },
+        {
+          "page": "/about-us",
+          "before_clicks": 55,
+          "after_clicks": 43,
+          "before_impressions": 28294,
+          "after_impressions": 10922,
+          "click_delta": -12,
+          "impression_delta": -17372
+        },
+        {
+          "page": "/tutorials/website-protection/how-it-works",
+          "before_clicks": 5,
+          "after_clicks": 19,
+          "before_impressions": 24996,
+          "after_impressions": 9305,
+          "click_delta": 14,
+          "impression_delta": -15691
+        },
+        {
+          "page": "/blog",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 13712,
+          "after_impressions": 249,
+          "click_delta": 0,
+          "impression_delta": -13463
+        },
+        {
+          "page": "/case-studies",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 10561,
+          "after_impressions": 19,
+          "click_delta": 0,
+          "impression_delta": -10542
+        },
+        {
+          "page": "/media",
+          "before_clicks": 0,
+          "after_clicks": 0,
+          "before_impressions": 7315,
+          "after_impressions": 348,
+          "click_delta": 0,
+          "impression_delta": -6967
+        },
+        {
+          "page": "/tutorials/website-protection/service-activation",
+          "before_clicks": 14,
+          "after_clicks": 2,
+          "before_impressions": 6273,
+          "after_impressions": 749,
+          "click_delta": -12,
+          "impression_delta": -5524
+        },
+        {
+          "page": "/blog/kak-zashchitit-set-ot-ddos",
+          "before_clicks": 0,
+          "after_clicks": 1,
+          "before_impressions": 5699,
+          "after_impressions": 237,
+          "click_delta": 1,
+          "impression_delta": -5462
+        },
+        {
+          "page": "/server",
+          "before_clicks": 3,
+          "after_clicks": 22,
+          "before_impressions": 7482,
+          "after_impressions": 2888,
+          "click_delta": 19,
+          "impression_delta": -4594
+        },
+        {
+          "page": "/tutorials",
+          "before_clicks": 2,
+          "after_clicks": 2,
+          "before_impressions": 4815,
+          "after_impressions": 405,
+          "click_delta": 0,
+          "impression_delta": -4410
+        }
+      ],
+      "topQueryLosses": [
+        {
+          "query": "защита сайта",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 78845,
+          "after_impressions": 1451,
+          "target_before_impressions": 0,
+          "target_after_impressions": 1,
+          "other_before_impressions": 78845,
+          "other_after_impressions": 1450,
+          "before_clicks": 4,
+          "after_clicks": 12
+        },
+        {
+          "query": "защита от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 10433,
+          "after_impressions": 2277,
+          "target_before_impressions": 0,
+          "target_after_impressions": 1,
+          "other_before_impressions": 10433,
+          "other_after_impressions": 2276,
+          "before_clicks": 57,
+          "after_clicks": 50
+        },
+        {
+          "query": "защита от ддос",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 7737,
+          "after_impressions": 1455,
+          "target_before_impressions": 0,
+          "target_after_impressions": 7,
+          "other_before_impressions": 7737,
+          "other_after_impressions": 1448,
+          "before_clicks": 49,
+          "after_clicks": 28
+        },
+        {
+          "query": "защита сайта от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 6638,
+          "after_impressions": 2034,
+          "target_before_impressions": 0,
+          "target_after_impressions": 18,
+          "other_before_impressions": 6638,
+          "other_after_impressions": 2016,
+          "before_clicks": 21,
+          "after_clicks": 10
+        },
+        {
+          "query": "защита сервера от ddos атак",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 4849,
+          "after_impressions": 1478,
+          "target_before_impressions": 0,
+          "target_after_impressions": 2,
+          "other_before_impressions": 4849,
+          "other_after_impressions": 1476,
+          "before_clicks": 0,
+          "after_clicks": 4
+        },
+        {
+          "query": "защита от ddos атак купить",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 3408,
+          "after_impressions": 738,
+          "target_before_impressions": 0,
+          "target_after_impressions": 20,
+          "other_before_impressions": 3408,
+          "other_after_impressions": 718,
+          "before_clicks": 3,
+          "after_clicks": 4
+        },
+        {
+          "query": "защита от ддос атак сервера",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 3692,
+          "after_impressions": 1229,
+          "target_before_impressions": 0,
+          "target_after_impressions": 20,
+          "other_before_impressions": 3692,
+          "other_after_impressions": 1209,
+          "before_clicks": 4,
+          "after_clicks": 1
+        },
+        {
+          "query": "услуга защита от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2388,
+          "after_impressions": 396,
+          "target_before_impressions": 0,
+          "target_after_impressions": 1,
+          "other_before_impressions": 2388,
+          "other_after_impressions": 395,
+          "before_clicks": 1,
+          "after_clicks": 0
+        },
+        {
+          "query": "хостинг с защитой от ddos атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2894,
+          "after_impressions": 986,
+          "target_before_impressions": 910,
+          "target_after_impressions": 604,
+          "other_before_impressions": 1984,
+          "other_after_impressions": 382,
+          "before_clicks": 3,
+          "after_clicks": 2
+        },
+        {
+          "query": "сервис защиты от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2720,
+          "after_impressions": 814,
+          "target_before_impressions": 0,
+          "target_after_impressions": 16,
+          "other_before_impressions": 2720,
+          "other_after_impressions": 798,
+          "before_clicks": 3,
+          "after_clicks": 3
+        },
+        {
+          "query": "ддос защита для сайта",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2177,
+          "after_impressions": 273,
+          "target_before_impressions": 0,
+          "target_after_impressions": 3,
+          "other_before_impressions": 2177,
+          "other_after_impressions": 270,
+          "before_clicks": 0,
+          "after_clicks": 0
+        },
+        {
+          "query": "антиддос защита",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2232,
+          "after_impressions": 377,
+          "target_before_impressions": 49,
+          "target_after_impressions": 0,
+          "other_before_impressions": 2183,
+          "other_after_impressions": 377,
+          "before_clicks": 1,
+          "after_clicks": 0
+        },
+        {
+          "query": "услуга защиты от ddos атак",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2014,
+          "after_impressions": 347,
+          "target_before_impressions": 1,
+          "target_after_impressions": 7,
+          "other_before_impressions": 2013,
+          "other_after_impressions": 340,
+          "before_clicks": 0,
+          "after_clicks": 2
+        },
+        {
+          "query": "антиддос хостинг",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1777,
+          "after_impressions": 397,
+          "target_before_impressions": 435,
+          "target_after_impressions": 220,
+          "other_before_impressions": 1342,
+          "other_after_impressions": 177,
+          "before_clicks": 1,
+          "after_clicks": 1
+        },
+        {
+          "query": "бесплатный ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1491,
+          "after_impressions": 196,
+          "target_before_impressions": 1,
+          "target_after_impressions": 0,
+          "other_before_impressions": 1490,
+          "other_after_impressions": 196,
+          "before_clicks": 2,
+          "after_clicks": 0
+        },
+        {
+          "query": "услуги защита от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1579,
+          "after_impressions": 297,
+          "target_before_impressions": 0,
+          "target_after_impressions": 4,
+          "other_before_impressions": 1579,
+          "other_after_impressions": 293,
+          "before_clicks": 0,
+          "after_clicks": 1
+        },
+        {
+          "query": "ddos защита сервера",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2099,
+          "after_impressions": 821,
+          "target_before_impressions": 0,
+          "target_after_impressions": 3,
+          "other_before_impressions": 2099,
+          "other_after_impressions": 818,
+          "before_clicks": 22,
+          "after_clicks": 11
+        },
+        {
+          "query": "сервисы защиты от ddos",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1607,
+          "after_impressions": 346,
+          "target_before_impressions": 0,
+          "target_after_impressions": 16,
+          "other_before_impressions": 1607,
+          "other_after_impressions": 330,
+          "before_clicks": 1,
+          "after_clicks": 1
+        },
+        {
+          "query": "ddos защита купить",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1680,
+          "after_impressions": 455,
+          "target_before_impressions": 2,
+          "target_after_impressions": 26,
+          "other_before_impressions": 1678,
+          "other_after_impressions": 429,
+          "before_clicks": 3,
+          "after_clicks": 1
+        },
+        {
+          "query": "хостинг vds",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1466,
+          "after_impressions": 241,
+          "target_before_impressions": 0,
+          "target_after_impressions": 2,
+          "other_before_impressions": 1466,
+          "other_after_impressions": 239,
+          "before_clicks": 1,
+          "after_clicks": 7
+        },
+        {
+          "query": "ddos защита сайта",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 2108,
+          "after_impressions": 919,
+          "target_before_impressions": 0,
+          "target_after_impressions": 11,
+          "other_before_impressions": 2108,
+          "other_after_impressions": 908,
+          "before_clicks": 4,
+          "after_clicks": 5
+        },
+        {
+          "query": "хостинг с защитой от ddos",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 2902,
+          "after_impressions": 1737,
+          "target_before_impressions": 1322,
+          "target_after_impressions": 1062,
+          "other_before_impressions": 1580,
+          "other_after_impressions": 675,
+          "before_clicks": 3,
+          "after_clicks": 7
+        },
+        {
+          "query": "ддос защита сайта",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1852,
+          "after_impressions": 731,
+          "target_before_impressions": 0,
+          "target_after_impressions": 2,
+          "other_before_impressions": 1852,
+          "other_after_impressions": 729,
+          "before_clicks": 0,
+          "after_clicks": 7
+        },
+        {
+          "query": "хостинг с защитой от ддос атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1672,
+          "after_impressions": 568,
+          "target_before_impressions": 476,
+          "target_after_impressions": 325,
+          "other_before_impressions": 1196,
+          "other_after_impressions": 243,
+          "before_clicks": 0,
+          "after_clicks": 1
+        },
+        {
+          "query": "антиддос для сайта",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1561,
+          "after_impressions": 487,
+          "target_before_impressions": 86,
+          "target_after_impressions": 0,
+          "other_before_impressions": 1475,
+          "other_after_impressions": 487,
+          "before_clicks": 1,
+          "after_clicks": 1
+        },
+        {
+          "query": "хостинг с защитой от ддос",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1557,
+          "after_impressions": 538,
+          "target_before_impressions": 659,
+          "target_after_impressions": 330,
+          "other_before_impressions": 898,
+          "other_after_impressions": 208,
+          "before_clicks": 5,
+          "after_clicks": 3
+        },
+        {
+          "query": "ддос защита купить",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1147,
+          "after_impressions": 161,
+          "target_before_impressions": 0,
+          "target_after_impressions": 4,
+          "other_before_impressions": 1147,
+          "other_after_impressions": 157,
+          "before_clicks": 2,
+          "after_clicks": 1
+        },
+        {
+          "query": "защита от ддос атак купить",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1022,
+          "after_impressions": 44,
+          "target_before_impressions": 0,
+          "target_after_impressions": 1,
+          "other_before_impressions": 1022,
+          "other_after_impressions": 43,
+          "before_clicks": 1,
+          "after_clicks": 1
+        },
+        {
+          "query": "сервисы защиты от ddos атак",
+          "brand": false,
+          "status": "not_target_loss",
+          "before_impressions": 1173,
+          "after_impressions": 276,
+          "target_before_impressions": 0,
+          "target_after_impressions": 2,
+          "other_before_impressions": 1173,
+          "other_after_impressions": 274,
+          "before_clicks": 0,
+          "after_clicks": 2
+        },
+        {
+          "query": "услуги ддос атак",
+          "brand": false,
+          "status": "site_loss",
+          "before_impressions": 1047,
+          "after_impressions": 189,
+          "target_before_impressions": 12,
+          "target_after_impressions": 1,
+          "other_before_impressions": 1035,
+          "other_after_impressions": 188,
+          "before_clicks": 2,
+          "after_clicks": 0
+        }
+      ]
+    }
+  }
+}

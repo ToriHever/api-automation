@@ -1,7 +1,8 @@
 -- services/gsc/page_totals_schema.sql
 -- Реальные суммарные показатели страницы за период (dimensions: ['page'], без 'query') —
 -- не искажены обрезкой топ-20, в отличие от gsc.top_queries_by_page.
--- Заполняется scripts/gsc-page-totals-by-url.js.
+-- Исторический срез за 2025-H1/2026-H1. Активного коллектора нет;
+-- таблица и накопленные данные сохранены для сравнения периодов.
 
 CREATE SCHEMA IF NOT EXISTS gsc;
 
