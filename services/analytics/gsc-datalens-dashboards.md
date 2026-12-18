@@ -219,7 +219,22 @@ ORDER BY g.clicks DESC
 
 **Общие параметры QL:** `date_from`/`date_to` (Date).
 
+⚠️ **Кавычки вокруг параметров дат: QL-чарт vs датасет.** В QL-чартах Date-параметр
+подставляется строковым литералом (`'2026-11-01'`), поэтому там пишем
+`{{date_from}}::date` без кавычек. В SQL-источнике **датасета** подстановка текстовая,
+без кавычек — параметр нужно оборачивать самим: `'{{date_from}}'::date`. Иначе Postgres
+посчитает `2026-11-01` арифметикой (2026−11−1=2014) и упадёт с
+`cannot cast type integer to date`. В SQL ниже датасетный вариант (с кавычками);
+для QL-чарта кавычки вокруг `{{...}}` уберите. Имена параметров в датасете должны
+посимвольно совпадать с плейсхолдерами, а у каждого параметра должно быть значение
+по умолчанию — иначе валидация отправит `{{date_from}}` в базу как есть
+(`syntax error at or near "{"`).
+
 ### QL-чарт П1: Тепловая матрица пересечений (обзор)
+
+Только как **датасет** (сводная таблица недоступна для QL-чартов): SQL-источник
+с параметрами `date_from`/`date_to` (тип «Дата», задать дефолты), далее чарт
+«Сводная таблица» поверх него.
 
 Pivot table: строки — `section_row`, колонки — `section_col`, мера — `SUM(requests)`,
 цветовая шкала по значению (тепловая заливка ячеек). Диагональ — все запросы
@@ -232,8 +247,8 @@ WITH req_sections AS (
     SELECT DISTINCT sc.request, sm.section
     FROM gsc.search_console sc
     JOIN common.site_map sm ON sm.id = sc.target_url
-    WHERE sc.event_date >= {{date_from}}::date
-      AND sc.event_date <= {{date_to}}::date
+    WHERE sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
       AND sm.section IN ('blog', 'kb', 'other')
 ),
 flags AS (
