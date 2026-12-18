@@ -23,6 +23,32 @@ COMMENT ON COLUMN common.site_map.url IS 'Полный URL страницы';
 -- Индекс для быстрого поиска URL
 CREATE INDEX IF NOT EXISTS idx_site_map_url ON common.site_map(url);
 
+-- Раздел сайта для URL: blog = /blog, kb = /tutorials|/terms|/technologies|/osi-model,
+-- other = остальное. Детали и бэкфилл: migrations/2026-12-18_site_map_section.sql
+ALTER TABLE common.site_map
+    ADD COLUMN IF NOT EXISTS section TEXT NOT NULL DEFAULT 'other'
+    CHECK (section IN ('blog', 'kb', 'other'));
+
+CREATE OR REPLACE FUNCTION common.url_section(p_url TEXT) RETURNS TEXT AS $$
+    SELECT CASE
+        WHEN p_url ~ '^https://(www\.)?ddos-guard\.(ru|net)/blog(/|$)' THEN 'blog'
+        WHEN p_url ~ '^https://(www\.)?ddos-guard\.(ru|net)/(tutorials|terms|technologies|osi-model)(/|$)' THEN 'kb'
+        ELSE 'other'
+    END;
+$$ LANGUAGE sql IMMUTABLE;
+
+CREATE OR REPLACE FUNCTION common.set_url_section() RETURNS TRIGGER AS $$
+BEGIN
+    NEW.section := common.url_section(NEW.url);
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS trg_site_map_section ON common.site_map;
+CREATE TRIGGER trg_site_map_section
+    BEFORE INSERT OR UPDATE OF url ON common.site_map
+    FOR EACH ROW EXECUTE FUNCTION common.set_url_section();
+
 -- ============================================
 -- GSC SCHEMA: Данные Search Console
 -- ============================================
