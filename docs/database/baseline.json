@@ -3251,6 +3251,17 @@
             "kind": "raw",
             "expression": "CURRENT_TIMESTAMP"
           }
+        },
+        {
+          "attnum": 4,
+          "name": "section",
+          "type": "text",
+          "notNull": true,
+          "identity": "",
+          "generated": "",
+          "default": {
+            "kind": "hidden"
+          }
         }
       ],
       "constraints": [
@@ -3272,6 +3283,18 @@
           "object": "common.site_map",
           "columns": [
             "url"
+          ],
+          "refObject": null,
+          "refColumns": [],
+          "deleteAction": " ",
+          "updateAction": " "
+        },
+        {
+          "name": "site_map_section_check",
+          "type": "c",
+          "object": "common.site_map",
+          "columns": [
+            "section"
           ],
           "refObject": null,
           "refColumns": [],
