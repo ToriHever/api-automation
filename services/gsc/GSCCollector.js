@@ -161,7 +161,13 @@ class GSCCollector extends GoogleBaseCollector {
    * Трансформация данных API в формат для БД
    */
   transformData(rows, urlMapping) {
-    const records = [];
+    // Разные URL из API могут схлопнуться в один после _normalizeUrl
+    // (query-параметры, http/https, /info/, trailing slash) — тогда ключ
+    // (event_date, request, target_url) совпадает. Такие строки объединяем
+    // здесь: клики и показы суммируются, ctr пересчитывается из сумм,
+    // позиция — взвешенное по показам среднее. Иначе дубликат будет
+    // пропущен в processAndSaveData и его клики/показы потеряются.
+    const merged = new Map();
 
     for (const row of rows) {
         const [date, query, pageUrl] = row.keys;
@@ -173,18 +179,34 @@ class GSCCollector extends GoogleBaseCollector {
             continue;
         }
 
-        records.push({
-            event_date: date,
-            request: query,
-            target_url: targetUrlId,
-            clicks: row.clicks,
-            impressions: row.impressions,
-            ctr: row.ctr,
-            position: row.position
-        });
+        const key = `${date}|${query}|${targetUrlId}`;
+        const existing = merged.get(key);
+
+        if (existing) {
+            existing.clicks += row.clicks;
+            existing.impressions += row.impressions;
+            existing.positionSum += row.position * row.impressions;
+        } else {
+            merged.set(key, {
+                event_date: date,
+                request: query,
+                target_url: targetUrlId,
+                clicks: row.clicks,
+                impressions: row.impressions,
+                positionSum: row.position * row.impressions
+            });
+        }
     }
 
-    return records;
+    return Array.from(merged.values()).map(r => ({
+        event_date: r.event_date,
+        request: r.request,
+        target_url: r.target_url,
+        clicks: r.clicks,
+        impressions: r.impressions,
+        ctr: r.impressions > 0 ? r.clicks / r.impressions : 0,
+        position: r.impressions > 0 ? r.positionSum / r.impressions : 0
+    }));
 }
 
   /**
