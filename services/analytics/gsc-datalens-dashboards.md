@@ -273,50 +273,13 @@ SELECT s1 AS section_row, s2 AS section_col, n::int AS requests
 FROM cells
 ```
 
-### QL-чарт П2: Сегменты Венна (индикаторы)
+### Датасет «Пересечения — запросы» (обслуживает П2 и П3)
 
-Одна строка — семь колонок; семь Indicator-чартов, каждый на своё поле.
-`*_only` — запросы строго одного раздела, пары — ровно два раздела (без третьего),
-`all_three` — во всех трёх. В сумме дают общее число уникальных запросов.
+Один датасет на оба чарта: строка = уникальный запрос за период, с флагами
+разделов, готовым сегментом и лучшими страницами. Почему матрица П1 в этот
+датасет не входит — см. примечание в конце раздела.
 
-```sql
-WITH req_sections AS (
-    SELECT DISTINCT sc.request, sm.section
-    FROM gsc.search_console sc
-    JOIN common.site_map sm ON sm.id = sc.target_url
-    WHERE sc.event_date >= {{date_from}}::date
-      AND sc.event_date <= {{date_to}}::date
-      AND sm.section IN ('blog', 'kb', 'other')
-),
-flags AS (
-    SELECT request,
-           bool_or(section = 'blog')  AS b,
-           bool_or(section = 'kb')    AS k,
-           bool_or(section = 'other') AS o
-    FROM req_sections GROUP BY request
-)
-SELECT
-    count(*) FILTER (WHERE b AND NOT k AND NOT o)::int AS only_blog,
-    count(*) FILTER (WHERE k AND NOT b AND NOT o)::int AS only_kb,
-    count(*) FILTER (WHERE o AND NOT b AND NOT k)::int AS only_other,
-    count(*) FILTER (WHERE b AND k AND NOT o)::int     AS blog_kb,
-    count(*) FILTER (WHERE b AND o AND NOT k)::int     AS blog_other,
-    count(*) FILTER (WHERE k AND o AND NOT b)::int     AS kb_other,
-    count(*) FILTER (WHERE b AND k AND o)::int         AS all_three
-FROM flags
-```
-
-### QL-чарт П3: Страницы-конкуренты между разделами (детальный)
-
-Таблица запросов, ранжирующихся сразу в 2+ разделах: по каждому разделу —
-лучшая страница (по показам за период) и её взвешенная позиция. Это детектор
-каннибализации между разделами (классика: `модель osi` — Блог позиция 7.0 vs
-БЗ `/osi-model` позиция 8.1; `udp` — Блог 3.7 vs БЗ 64.1).
-
-Параметры: `date_from`/`date_to`, `pair` (String: `any` — любые 2+ раздела /
-`blog_kb` / `blog_other` / `kb_other` / `all_three` — строго все три;
-дефолт `any`), `min_impressions` (Int, дефолт `100` — отсев шумовых запросов).
-«В паре» = присутствует в обоих разделах независимо от третьего.
+SQL-источник (параметры `date_from`/`date_to` типа «Дата», с дефолтами):
 
 ```sql
 WITH ranked AS (
@@ -328,52 +291,82 @@ WITH ranked AS (
                               ORDER BY SUM(sc.impressions) DESC) AS rn
     FROM gsc.search_console sc
     JOIN common.site_map sm ON sm.id = sc.target_url
-    WHERE sc.event_date >= {{date_from}}::date
-      AND sc.event_date <= {{date_to}}::date
+    WHERE sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
       AND sm.section IN ('blog', 'kb', 'other')
     GROUP BY sc.request, sm.section, sm.url
 ),
 best AS (SELECT * FROM ranked WHERE rn = 1),
 pivot AS (
     SELECT request,
-           max(url)   FILTER (WHERE section = 'blog')  AS blog_page,
-           max(pos)   FILTER (WHERE section = 'blog')  AS blog_pos,
-           max(url)   FILTER (WHERE section = 'kb')    AS kb_page,
-           max(pos)   FILTER (WHERE section = 'kb')    AS kb_pos,
-           max(url)   FILTER (WHERE section = 'other') AS other_page,
-           max(pos)   FILTER (WHERE section = 'other') AS other_pos,
-           sum(impr)   AS total_impressions,
-           sum(clicks) AS total_clicks,
-           count(DISTINCT section) AS sections_cnt
+           count(DISTINCT section)::int     AS sections_cnt,
+           max((section = 'blog')::int)     AS is_blog,
+           max((section = 'kb')::int)       AS is_kb,
+           max((section = 'other')::int)    AS is_other,
+           max(url) FILTER (WHERE section = 'blog')  AS blog_page,
+           max(pos) FILTER (WHERE section = 'blog')  AS blog_pos,
+           max(url) FILTER (WHERE section = 'kb')    AS kb_page,
+           max(pos) FILTER (WHERE section = 'kb')    AS kb_pos,
+           max(url) FILTER (WHERE section = 'other') AS other_page,
+           max(pos) FILTER (WHERE section = 'other') AS other_pos,
+           sum(impr)::int   AS total_impressions,
+           sum(clicks)::int AS total_clicks
     FROM best
     GROUP BY request
-    HAVING count(DISTINCT section) >= 2
 )
-SELECT
-    request,
-    blog_page,  round(blog_pos, 1)  AS blog_pos,
-    kb_page,    round(kb_pos, 1)    AS kb_pos,
-    other_page, round(other_pos, 1) AS other_pos,
-    total_impressions::int,
-    total_clicks::int
+SELECT *,
+       CASE
+           WHEN is_blog = 1 AND is_kb = 0 AND is_other = 0 THEN 'only_blog'
+           WHEN is_blog = 0 AND is_kb = 1 AND is_other = 0 THEN 'only_kb'
+           WHEN is_blog = 0 AND is_kb = 0 AND is_other = 1 THEN 'only_other'
+           WHEN is_blog = 1 AND is_kb = 1 AND is_other = 0 THEN 'blog_kb'
+           WHEN is_blog = 1 AND is_kb = 0 AND is_other = 1 THEN 'blog_other'
+           WHEN is_blog = 0 AND is_kb = 1 AND is_other = 1 THEN 'kb_other'
+           ELSE 'all_three'
+       END AS segment
 FROM pivot
-WHERE total_impressions >= {{min_impressions}}
-    AND ({{pair}} = 'any'
-         OR ({{pair}} = 'blog_kb'    AND blog_page IS NOT NULL AND kb_page IS NOT NULL)
-         OR ({{pair}} = 'blog_other' AND blog_page IS NOT NULL AND other_page IS NOT NULL)
-         OR ({{pair}} = 'kb_other'   AND kb_page IS NOT NULL AND other_page IS NOT NULL)
-         OR ({{pair}} = 'all_three'  AND sections_cnt = 3))
-ORDER BY total_impressions DESC
 ```
+
+Поля датасета: `request`, `segment`, `*_page` — измерения (Строка);
+`sections_cnt`, `is_blog`, `is_kb`, `is_other`, `total_impressions`,
+`total_clicks` — показатели (Целое, SUM); `*_pos` — показатели (Число, AVG —
+в датасете уже одна строка на запрос, агрегация ничего не меняет).
+
+#### Чарт П2: Сегменты Венна
+
+**Столбчатая диаграмма**: X = `segment`, Y = `COUNT(request)` — семь столбцов
+одним чартом (эквивалент 7 индикаторов). Если всё же нужны отдельные плитки:
+Indicator c мерой `COUNT(request)` и фильтром чарта `segment = 'blog_kb'` и т.д.
+
+#### Чарт П3: Страницы-конкуренты (детальный)
+
+**Таблица**: колонки `request`, `blog_page`, `blog_pos`, `kb_page`, `kb_pos`,
+`other_page`, `other_pos`, `total_impressions`, `total_clicks`; сортировка по
+`total_impressions` ↓. Фильтры:
+
+- `sections_cnt >= 2` — фильтр чарта (запросы, ранжирующиеся в 2+ разделах);
+- `total_impressions >= 100` — фильтр чарта (отсев шума, порог на вкус);
+- `segment` — **селектором на дашборде** с мультивыбором. Сегменты — строгие
+  (без третьего раздела), поэтому «всё общее Блог×БЗ» = `blog_kb` + `all_three`.
+
+Это детектор каннибализации между разделами (классика: `модель osi` — Блог
+позиция 7.0 vs БЗ `/osi-model` 8.1; `udp` — Блог 3.7 vs БЗ 64.1).
 
 ⚠️ Страница в колонке раздела — **лучшая** (по показам) страница раздела по этому
 запросу, но не обязательно единственная: запрос может ранжироваться по нескольким
 страницам одного раздела. Для решения «какая страница должна владеть запросом»
 этого достаточно; полный список страниц — отдельный дрилл-даун при необходимости.
 
-Все три SQL проверены на боевых данных (2026-12-18, 90 дней): матрица сходится
-с сегментами (16447 = 13544+1045+1101+757), детальная таблица показывает реальные
-кейсы каннибализации Блог×БЗ.
+⚠️ **Почему П1 (матрица) — отдельный датасет.** Ячейка «Блог × БЗ» — пересечение
+множеств: запрос из трёх разделов должен посчитаться сразу в трёх ячейках.
+Сводная таблица раскладывает каждую строку ровно в одну ячейку и размножать
+запросы по парам разделов не умеет (LOD-выражений уровня «per request» в
+DataLens нет). Поэтому матрица остаётся датасетом с готовыми 9 строками-ячейками.
+
+Все SQL проверены на боевых данных (2026-12-18, 90 дней): распределение по
+сегментам сходится с сегментным запросом (13544/9108/3279/1045/1101/475/757),
+матрица сходится с сегментами (16447 = 13544+1045+1101+757), детальная таблица
+показывает реальные кейсы каннибализации Блог×БЗ.
 
 ## QL-чарт 1: KPI по кластеру (сумма кликов/показов, средние CTR/позиция)
 
