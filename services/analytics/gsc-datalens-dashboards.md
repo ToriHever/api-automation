@@ -297,6 +297,13 @@ WITH ranked AS (
     GROUP BY sc.request, sm.section, sm.url
 ),
 best AS (SELECT * FROM ranked WHERE rn = 1),
+totals AS (
+    SELECT request,
+           sum(impr)::int   AS total_impressions,
+           sum(clicks)::int AS total_clicks
+    FROM ranked
+    GROUP BY request
+),
 pivot AS (
     SELECT request,
            count(DISTINCT section)::int     AS sections_cnt,
@@ -305,32 +312,40 @@ pivot AS (
            max((section = 'other')::int)    AS is_other,
            max(url) FILTER (WHERE section = 'blog')  AS blog_page,
            max(pos) FILTER (WHERE section = 'blog')  AS blog_pos,
+           (max(impr) FILTER (WHERE section = 'blog'))::int   AS blog_impressions,
+           (max(clicks) FILTER (WHERE section = 'blog'))::int AS blog_clicks,
            max(url) FILTER (WHERE section = 'kb')    AS kb_page,
            max(pos) FILTER (WHERE section = 'kb')    AS kb_pos,
+           (max(impr) FILTER (WHERE section = 'kb'))::int   AS kb_impressions,
+           (max(clicks) FILTER (WHERE section = 'kb'))::int AS kb_clicks,
            max(url) FILTER (WHERE section = 'other') AS other_page,
            max(pos) FILTER (WHERE section = 'other') AS other_pos,
-           sum(impr)::int   AS total_impressions,
-           sum(clicks)::int AS total_clicks
+           (max(impr) FILTER (WHERE section = 'other'))::int   AS other_impressions,
+           (max(clicks) FILTER (WHERE section = 'other'))::int AS other_clicks
     FROM best
     GROUP BY request
 )
-SELECT *,
+SELECT p.*,
+       t.total_impressions,
+       t.total_clicks,
        CASE
-           WHEN is_blog = 1 AND is_kb = 0 AND is_other = 0 THEN 'only_blog'
-           WHEN is_blog = 0 AND is_kb = 1 AND is_other = 0 THEN 'only_kb'
-           WHEN is_blog = 0 AND is_kb = 0 AND is_other = 1 THEN 'only_other'
-           WHEN is_blog = 1 AND is_kb = 1 AND is_other = 0 THEN 'blog_kb'
-           WHEN is_blog = 1 AND is_kb = 0 AND is_other = 1 THEN 'blog_other'
-           WHEN is_blog = 0 AND is_kb = 1 AND is_other = 1 THEN 'kb_other'
+           WHEN p.is_blog = 1 AND p.is_kb = 0 AND p.is_other = 0 THEN 'only_blog'
+           WHEN p.is_blog = 0 AND p.is_kb = 1 AND p.is_other = 0 THEN 'only_kb'
+           WHEN p.is_blog = 0 AND p.is_kb = 0 AND p.is_other = 1 THEN 'only_other'
+           WHEN p.is_blog = 1 AND p.is_kb = 1 AND p.is_other = 0 THEN 'blog_kb'
+           WHEN p.is_blog = 1 AND p.is_kb = 0 AND p.is_other = 1 THEN 'blog_other'
+           WHEN p.is_blog = 0 AND p.is_kb = 1 AND p.is_other = 1 THEN 'kb_other'
            ELSE 'all_three'
        END AS segment
-FROM pivot
+FROM pivot p
+JOIN totals t ON t.request = p.request
 ```
 
 Поля датасета: `request`, `segment`, `*_page` — измерения (Строка);
-`sections_cnt`, `is_blog`, `is_kb`, `is_other`, `total_impressions`,
-`total_clicks` — показатели (Целое, SUM); `*_pos` — показатели (Число, AVG —
-в датасете уже одна строка на запрос, агрегация ничего не меняет).
+`sections_cnt`, `is_blog`, `is_kb`, `is_other`, `*_impressions`, `*_clicks`,
+`total_impressions`, `total_clicks` — показатели (Целое, SUM); `*_pos` —
+показатели (Число, AVG — в датасете уже одна строка на запрос, агрегация
+ничего не меняет).
 
 #### Чарт П2: Сегменты Венна
 
@@ -362,6 +377,179 @@ Indicator c мерой `COUNT(request)` и фильтром чарта `segment 
 Сводная таблица раскладывает каждую строку ровно в одну ячейку и размножать
 запросы по парам разделов не умеет (LOD-выражений уровня «per request» в
 DataLens нет). Поэтому матрица остаётся датасетом с готовыми 9 строками-ячейками.
+
+### Датасет «Пересечения — запросы (дерево)»
+
+Строка = `request × section` (по каждой паре — лучшая страница `rn = 1` по
+показам), плюс агрегаты уровня запроса (`req_sections_cnt`,
+`req_total_impressions`) и **трафик обеих аналитик по странице**. Основа для
+древовидной таблицы `TREE(ARRAY([request], [section], [url]))`. Связь с
+датасетом «Пересечения — запросы»: `request` (LEFT) — она нужна, чтобы по
+дереву работали сегментные фильтры (`segment`, `sections_cnt` и т.п.).
+
+⚠️ **Трафик джойним внутри SQL по `url`, а не через связь датасетов.** Связь
+датасетов идёт по `request` — приклеить через неё метрики страницы (трафик)
+нельзя: у одного `request` много страниц, DataLens не поймёт, к какой строке
+дерева их отнести. Поэтому `traffic` — отдельный CTE с `LEFT JOIN` по
+`r.url`.
+
+⚠️ **Фильтр по сайту — полем, а не параметром.** Колонка `site` (`ru`/`en` по
+домену URL) выводится в SELECT — тогда штатный селектор дашборда по этому полю
+фильтрует чарт безо всяких параметров. Вариант с параметром `site`
+(`AND ('{{site}}' = 'all' OR ... = '{{site}}')`) тоже рабочий, но легко
+забыть, что параметр, объявленный в датасете, но не вызванный в SQL, **не
+фильтрует вообще** — ровно так «не работал» селектор сайта и показывались
+ссылки `.net`.
+
+```sql
+WITH ranked AS (
+    SELECT sc.request, sm.section, sm.url,
+           SUM(sc.impressions) AS impr,
+           SUM(sc.clicks) AS clicks,
+           SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS pos,
+           row_number() OVER (PARTITION BY sc.request, sm.section
+                              ORDER BY SUM(sc.impressions) DESC) AS rn
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
+      AND sm.section IN ('blog', 'kb', 'other')
+    GROUP BY sc.request, sm.section, sm.url
+),
+req AS (
+    SELECT request,
+           count(DISTINCT section)::int AS req_sections_cnt,
+           sum(impr)::int               AS req_total_impressions
+    FROM ranked
+    GROUP BY request
+),
+traffic AS (
+    SELECT l.page AS url,
+           SUM(l.sessions) FILTER (WHERE l.source = 'ga4')::int     AS ga4_sessions,
+           SUM(l.sessions) FILTER (WHERE l.source = 'metrika')::int AS metrika_sessions
+    FROM reports.traffic_organic_landing l
+    WHERE l.month BETWEEN date_trunc('month', '{{date_from}}'::date)::date
+                      AND date_trunc('month', '{{date_to}}'::date)::date
+    GROUP BY l.page
+)
+SELECT r.request,
+       r.section,
+       r.url,
+       CASE WHEN r.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END AS site,
+       r.impr::int   AS impressions,
+       r.clicks::int AS clicks,
+       r.pos         AS position,
+       q.req_sections_cnt,
+       q.req_total_impressions,
+       COALESCE(t.ga4_sessions, 0)     AS ga4_sessions,
+       COALESCE(t.metrika_sessions, 0) AS metrika_sessions
+FROM ranked r
+JOIN req q ON q.request = r.request
+LEFT JOIN traffic t ON t.url = r.url
+WHERE r.rn = 1
+```
+
+Поля: `request`, `section`, `url`, `site` — измерения (Строка); остальные —
+показатели (Целое SUM; `position` — Число AVG). Проверено на боевых данных
+(2026-12-22, 60 дней): у `.net`-строк `site = 'en'` и трафик = 0 (источник
+трафика — только RU-органика, см. предупреждение в разделе «Вкладка "Блог"»),
+у `.ru`-страниц блога сессии GA4 и Метрики заполнены и сходятся по порядку
+величины.
+
+⚠️ Трафик помесячный: при периоде короче месяца или с «рваными» границами
+берутся **полные** месяцы, покрывающие период (`date_trunc`) — суммы сессий
+будут чуть шире выбранного диапазона дат. Это осознанно: дневной таблицы по
+страницам в базе нет.
+
+## Стабильность запросов блога (волатильность позиций)
+
+Задача: найти запросы блога, позиция которых «гуляет» день ото дня, и
+отсортировать их по приоритету оптимизации. Метрики по дням за период:
+
+- `pos_stddev` — стандартное отклонение дневной позиции (главная мера
+  «нестабильности»);
+- `pos_trend_30d` — наклон линейной регрессии позиции за период, приведённый
+  к 30 дням (положительный = позиция ухудшается, растёт номер в выдаче);
+- `priority_score` = показы × `pos_stddev` × вес зоны позиции (1.0 при
+  позиции 3–25 — там есть что терять и куда расти; 0.2 в топ-3, 0.4 глубже 25).
+
+Датасет (SQL-источник, параметры `date_from`/`date_to` типа «Дата», с
+дефолтами; кавычки `'{{date_from}}'::date` — см. правило выше). Пороги
+отсечения шума зашиты: ≥ 7 дней с данными и ≥ 100 показов за период.
+
+⚠️ `round(x::numeric, 1)` с кастом обязателен — `STDDEV_SAMP`/`REGR_SLOPE`
+возвращают `double precision`, а `round(double, int)` в Postgres нет.
+
+```sql
+WITH daily AS (
+    SELECT sc.request, sc.event_date,
+           SUM(sc.impressions) AS impr, SUM(sc.clicks) AS clicks,
+           SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS pos
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sm.section = 'blog'
+      AND sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
+    GROUP BY sc.request, sc.event_date
+),
+pages AS (
+    SELECT sc.request, sm.url,
+           row_number() OVER (PARTITION BY sc.request ORDER BY SUM(sc.impressions) DESC) AS rn
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sm.section = 'blog'
+      AND sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
+    GROUP BY sc.request, sm.url
+),
+best_page AS (SELECT request, url FROM pages WHERE rn = 1),
+stats AS (
+    SELECT request,
+           SUM(impr)::int AS impressions, SUM(clicks)::int AS clicks,
+           count(*)::int AS days_with_data,
+           SUM(pos * impr) / NULLIF(SUM(impr), 0) AS pos_avg,
+           STDDEV_SAMP(pos) AS pos_stddev,
+           REGR_SLOPE(pos, event_date - '{{date_from}}'::date) * 30 AS pos_trend_30d
+    FROM daily GROUP BY request
+    HAVING count(*) >= 7 AND SUM(impr) >= 100
+)
+SELECT s.request, bp.url AS page, s.impressions, s.clicks, s.days_with_data,
+       round(s.pos_avg::numeric, 1) AS pos_avg,
+       round(s.pos_stddev::numeric, 1) AS pos_stddev,
+       round(s.pos_trend_30d::numeric, 1) AS pos_trend_30d,
+       round((s.impressions * COALESCE(s.pos_stddev, 0) *
+         CASE WHEN s.pos_avg BETWEEN 3 AND 25 THEN 1.0
+              WHEN s.pos_avg < 3 THEN 0.2 ELSE 0.4 END)::numeric, 0) AS priority_score
+FROM stats s JOIN best_page bp ON bp.request = s.request
+ORDER BY priority_score DESC
+```
+
+### Чарт Н1: Карта нестабильности (Точечная диаграмма)
+
+X = `pos_stddev`, Y = `pos_avg`, размер точек = `impressions`, подпись/тултип —
+`request` (+ `page`). Как читать квадранты:
+
+- **Правый низ** (большой разброс, позиция 4–15) — приоритет №1: запросы с
+  трафиком, позиция которых «плавает»; оптимизация страницы под них даёт
+  самый быстрый эффект.
+- **Левая середина** (стабильные, позиция 11–20) — точечная оптимизация:
+  страница держится на краю первой страницы выдачи, нужен рывок.
+- **Левый низ** (стабильный топ) — зона удержания, не трогаем.
+- **Правый верх** (нестабильные глубоко) — низкий приоритет: там и так мало
+  трафика, точки мелкие.
+
+Реальный топ по `priority_score` (60 дней, проверено 2026-12-22):
+`кибербезопасность` (5704 пок., stddev 5.6, trend +3.5), `dos-атака` (9208,
+2.8, −0.2), `ddos` (5700, 4.1, +3.3), `osi layers` (1130, **stddev 16.6,
+trend +17.8** — сильнейшая деградация), `dns server` (stddev 21.7,
+trend +20.6). Для контраста: `хакер` (22133 пок., stddev 0.7) — стабилен.
+
+### Чарт Н2: Таблица приоритетов (Таблица)
+
+Все поля датасета колонками, сортировка `priority_score` ↓. Условное
+форматирование: `pos_trend_30d` — красным при `> +3` (позиция ухудшается
+заметно), `pos_stddev` — тепловая шкала. Колонка `page` нужна, чтобы сразу
+видеть, какая страница блога владеет запросом (лучшая по показам).
 
 Все SQL проверены на боевых данных (2026-12-18, 90 дней): распределение по
 сегментам сходится с сегментным запросом (13544/9108/3279/1045/1101/475/757),
