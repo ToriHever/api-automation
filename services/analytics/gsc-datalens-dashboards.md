@@ -321,7 +321,11 @@ pivot AS (
            max(url) FILTER (WHERE section = 'other') AS other_page,
            max(pos) FILTER (WHERE section = 'other') AS other_pos,
            (max(impr) FILTER (WHERE section = 'other'))::int   AS other_impressions,
-           (max(clicks) FILTER (WHERE section = 'other'))::int AS other_clicks
+           (max(clicks) FILTER (WHERE section = 'other'))::int AS other_clicks,
+           CASE WHEN max((url LIKE '%ddos-guard.net%')::int) = 1
+                     AND max((url NOT LIKE '%ddos-guard.net%')::int) = 1 THEN 'both'
+                WHEN max((url LIKE '%ddos-guard.net%')::int) = 1 THEN 'en'
+                ELSE 'ru' END AS site
     FROM best
     GROUP BY request
 )
@@ -341,11 +345,22 @@ FROM pivot p
 JOIN totals t ON t.request = p.request
 ```
 
-Поля датасета: `request`, `segment`, `*_page` — измерения (Строка);
+Поля датасета: `request`, `segment`, `site`, `*_page` — измерения (Строка);
 `sections_cnt`, `is_blog`, `is_kb`, `is_other`, `*_impressions`, `*_clicks`,
 `total_impressions`, `total_clicks` — показатели (Целое, SUM); `*_pos` —
 показатели (Число, AVG — в датасете уже одна строка на запрос, агрегация
 ничего не меняет).
+
+⚠️ **`site` здесь — по запросу, не по странице** (в отличие от датасета
+«(дерево)», где каждая строка — страница). Запрос может ранжироваться на
+страницах обоих доменов, поэтому три значения: `ru` — только RU-страницы,
+`en` — только EN, `both` — оба домена. Проверено (60 дней, 2026-12-22):
+ru 12488 / en 9691 / both 230 запросов — `both` мало, но это тяжёлые
+околобрендовые запросы (60k показов). Чтобы селектором «только RU» не
+выкинуть их, делайте селектор с мультивыбором (`ru` + `both`). Поле нужно
+именно здесь, а не только в дереве: селектор дашборда фильтрует чарты через
+связь датасетов, и для чартов, построенных на «Пересечения — запросы»
+напрямую (П2, П3), поле должно быть в их датасете.
 
 #### Чарт П2: Сегменты Венна
 
