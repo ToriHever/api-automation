@@ -273,11 +273,18 @@ SELECT s1 AS section_row, s2 AS section_col, n::int AS requests
 FROM cells
 ```
 
-### Датасет «Пересечения — запросы» (обслуживает П2 и П3)
+### Датасет «Пересечения» (единый — дерево, П2 и П3)
 
-Один датасет на оба чарта: строка = уникальный запрос за период, с флагами
-разделов, готовым сегментом и лучшими страницами. Почему матрица П1 в этот
-датасет не входит — см. примечание в конце раздела.
+Один датасет на все чарты пересечений, кроме матрицы П1 (ей нужны 9 готовых
+строк-ячеек, поэтому она отдельная — см. примечание в конце раздела).
+До 2026-12-22 было два связанных датасета («Пересечения — запросы» + «(дерево)»,
+связь LEFT по `request`) — это давало дубли полей (`site (1)`/`site (2)`) и
+путаницу в связях селекторов, поэтому всё собрано в один широкий датасет.
+
+Зерно: `request × section` — по каждой паре лучшая страница (`rn = 1` по
+показам). Реквест-уровневые поля (`segment`, `req_*`, `is_*`, `*_page`/`*_pos`/
+`*_impressions`/`*_clicks` по разделам) повторяются константой на всех строках
+запроса.
 
 SQL-источник (параметры `date_from`/`date_to` типа «Дата», с дефолтами):
 
@@ -299,17 +306,17 @@ WITH ranked AS (
 best AS (SELECT * FROM ranked WHERE rn = 1),
 totals AS (
     SELECT request,
-           sum(impr)::int   AS total_impressions,
-           sum(clicks)::int AS total_clicks
+           sum(impr)::int   AS req_total_impressions,
+           sum(clicks)::int AS req_total_clicks
     FROM ranked
     GROUP BY request
 ),
 pivot AS (
     SELECT request,
-           count(DISTINCT section)::int     AS sections_cnt,
-           max((section = 'blog')::int)     AS is_blog,
-           max((section = 'kb')::int)       AS is_kb,
-           max((section = 'other')::int)    AS is_other,
+           count(DISTINCT section)::int  AS req_sections_cnt,
+           max((section = 'blog')::int)  AS is_blog,
+           max((section = 'kb')::int)    AS is_kb,
+           max((section = 'other')::int) AS is_other,
            max(url) FILTER (WHERE section = 'blog')  AS blog_page,
            max(pos) FILTER (WHERE section = 'blog')  AS blog_pos,
            (max(impr) FILTER (WHERE section = 'blog'))::int   AS blog_impressions,
@@ -321,17 +328,35 @@ pivot AS (
            max(url) FILTER (WHERE section = 'other') AS other_page,
            max(pos) FILTER (WHERE section = 'other') AS other_pos,
            (max(impr) FILTER (WHERE section = 'other'))::int   AS other_impressions,
-           (max(clicks) FILTER (WHERE section = 'other'))::int AS other_clicks,
-           CASE WHEN max((url LIKE '%ddos-guard.net%')::int) = 1
-                     AND max((url NOT LIKE '%ddos-guard.net%')::int) = 1 THEN 'both'
-                WHEN max((url LIKE '%ddos-guard.net%')::int) = 1 THEN 'en'
-                ELSE 'ru' END AS site
+           (max(clicks) FILTER (WHERE section = 'other'))::int AS other_clicks
     FROM best
     GROUP BY request
+),
+traffic AS (
+    SELECT l.page AS url,
+           SUM(l.sessions) FILTER (WHERE l.source = 'ga4')::int     AS ga4_sessions,
+           SUM(l.sessions) FILTER (WHERE l.source = 'metrika')::int AS metrika_sessions
+    FROM reports.traffic_organic_landing l
+    WHERE l.month BETWEEN date_trunc('month', '{{date_from}}'::date)::date
+                      AND date_trunc('month', '{{date_to}}'::date)::date
+    GROUP BY l.page
 )
-SELECT p.*,
-       t.total_impressions,
-       t.total_clicks,
+SELECT b.request,
+       b.section,
+       b.url,
+       CASE WHEN b.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END AS site,
+       b.impr::int   AS impressions,
+       b.clicks::int AS clicks,
+       b.pos         AS position,
+       COALESCE(t.ga4_sessions, 0)     AS ga4_sessions,
+       COALESCE(t.metrika_sessions, 0) AS metrika_sessions,
+       p.req_sections_cnt,
+       p.is_blog, p.is_kb, p.is_other,
+       t2.req_total_impressions,
+       t2.req_total_clicks,
+       p.blog_page, p.blog_pos, p.blog_impressions, p.blog_clicks,
+       p.kb_page, p.kb_pos, p.kb_impressions, p.kb_clicks,
+       p.other_page, p.other_pos, p.other_impressions, p.other_clicks,
        CASE
            WHEN p.is_blog = 1 AND p.is_kb = 0 AND p.is_other = 0 THEN 'only_blog'
            WHEN p.is_blog = 0 AND p.is_kb = 1 AND p.is_other = 0 THEN 'only_kb'
@@ -341,43 +366,73 @@ SELECT p.*,
            WHEN p.is_blog = 0 AND p.is_kb = 1 AND p.is_other = 1 THEN 'kb_other'
            ELSE 'all_three'
        END AS segment
-FROM pivot p
-JOIN totals t ON t.request = p.request
+FROM best b
+JOIN pivot p ON p.request = b.request
+JOIN totals t2 ON t2.request = b.request
+LEFT JOIN traffic t ON t.url = b.url
 ```
 
-Поля датасета: `request`, `segment`, `site`, `*_page` — измерения (Строка);
-`sections_cnt`, `is_blog`, `is_kb`, `is_other`, `*_impressions`, `*_clicks`,
-`total_impressions`, `total_clicks` — показатели (Целое, SUM); `*_pos` —
-показатели (Число, AVG — в датасете уже одна строка на запрос, агрегация
-ничего не меняет).
+**Правила агрегации — самое важное место датасета.** Часть метрик живёт не в
+зерне датасета, поэтому:
 
-⚠️ **`site` здесь — по запросу, не по странице** (в отличие от датасета
-«(дерево)», где каждая строка — страница). Запрос может ранжироваться на
-страницах обоих доменов, поэтому три значения: `ru` — только RU-страницы,
-`en` — только EN, `both` — оба домена. Проверено (60 дней, 2026-12-22):
-ru 12488 / en 9691 / both 230 запросов — `both` мало, но это тяжёлые
-околобрендовые запросы (60k показов). Чтобы селектором «только RU» не
-выкинуть их, делайте селектор с мультивыбором (`ru` + `both`). Поле нужно
-именно здесь, а не только в дереве: селектор дашборда фильтрует чарты через
-связь датасетов, и для чартов, построенных на «Пересечения — запросы»
-напрямую (П2, П3), поле должно быть в их датасете.
+- постраничные показатели (`impressions`, `clicks`, `ga4_sessions`,
+  `metrika_sessions`) — агрегация **SUM** (строки друг друга не дублируют);
+- реквест-уровневые показатели (`req_sections_cnt`, `req_total_impressions`,
+  `req_total_clicks`, `*_impressions`/`*_clicks` по разделам) — **только MAX**:
+  значение константно внутри запроса, а SUM умножит его на число разделов
+  запроса и завысит в 2–3 раза;
+- `position`, `*_pos` — AVG (одна строка на `request × section`, агрегация
+  ничего не искажает);
+- число запросов в чартах — всегда `COUNTD(request)`, никогда `COUNT(request)`
+  (строк больше, чем запросов).
+
+Измерения: `request`, `section`, `url`, `site`, `segment`, `*_page`.
+
+⚠️ **`site` теперь одно, постраничное** (`ru`/`en` по домену `url`) — один
+селектор на все чарты вкладки, никаких `site (1)`/`site (2)`. Семантика
+фильтра чуть иная, чем у старого реквест-уровневого поля: `site = 'ru'`
+оставляет запросы, у которых есть **хотя бы одна** RU-страница (включая
+ранжирующиеся на обоих доменах) — отдельного значения `both` больше нет,
+мультивыбор `ru + both` не нужен. Режим «запросы строго без RU-страниц» одним
+фильтром не выражается; если понадобится — вернём флаг уровня запроса.
+
+⚠️ Трафик (`ga4_sessions`/`metrika_sessions`) — помесячный и только
+RU-органика: у `.net`-строк нули (ограничение сбора, не баг), при «рваных»
+границах периода берутся полные месяцы, его покрывающие (`date_trunc`).
+Дневной таблицы по страницам в базе нет. Подробнее — предупреждение в разделе
+«Вкладка "Блог"».
 
 #### Чарт П2: Сегменты Венна
 
-**Столбчатая диаграмма**: X = `segment`, Y = `COUNT(request)` — семь столбцов
-одним чартом (эквивалент 7 индикаторов). Если всё же нужны отдельные плитки:
-Indicator c мерой `COUNT(request)` и фильтром чарта `segment = 'blog_kb'` и т.д.
+**Столбчатая диаграмма**: X = `segment`, Y = `COUNTD(request)` — семь столбцов
+одним чартом (эквивалент 7 индикаторов). Именно `COUNTD` — в датасете строк
+больше, чем запросов (см. правила агрегации выше). Если нужны отдельные
+плитки: Indicator c мерой `COUNTD(request)` и фильтром чарта
+`segment = 'blog_kb'` и т.д.
 
 #### Чарт П3: Страницы-конкуренты (детальный)
 
-**Таблица**: колонки `request`, `blog_page`, `blog_pos`, `kb_page`, `kb_pos`,
-`other_page`, `other_pos`, `total_impressions`, `total_clicks`; сортировка по
-`total_impressions` ↓. Фильтры:
+**Таблица**: измерения `request`, `blog_page`, `kb_page`, `other_page`;
+показатели `MAX(blog_pos)`, `MAX(kb_pos)`, `MAX(other_pos)`,
+`MAX(req_total_impressions)`, `MAX(req_total_clicks)` (MAX — потому что
+поля реквест-уровневые, см. правила агрегации); сортировка по
+`MAX(req_total_impressions)` ↓. Фильтры (по показателям, после агрегации):
 
-- `sections_cnt >= 2` — фильтр чарта (запросы, ранжирующиеся в 2+ разделах);
-- `total_impressions >= 100` — фильтр чарта (отсев шума, порог на вкус);
+- `MAX(req_sections_cnt) >= 2` — запросы, ранжирующиеся в 2+ разделах;
+- `MAX(req_total_impressions) >= 100` — отсев шума, порог на вкус;
 - `segment` — **селектором на дашборде** с мультивыбором. Сегменты — строгие
   (без третьего раздела), поэтому «всё общее Блог×БЗ» = `blog_kb` + `all_three`.
+
+#### Чарт П4: Дерево запросов → разделов → страниц
+
+**Древовидная таблица**: `TREE(ARRAY([request], [section], [url]))`. Колонки:
+`SUM(impressions)`, `SUM(clicks)`, CTR — вычисляемое поле
+`SUM([clicks]) / SUM([impressions])` (взвешенный, не AVG по строкам — иначе
+мелкие запросы с 1 показом исказят итоги узлов), `AVG(position)`,
+`SUM(ga4_sessions)`, `SUM(metrika_sessions)`. Фильтрация по сайту — общим
+селектором по полю `site`. Если дерево стоит на вкладке «Блог» и пересечения
+с другими разделами там не нужны — добавьте фильтр чарта `section = 'blog'`;
+если смысл чарта в пересечениях, фильтровать не надо.
 
 Это детектор каннибализации между разделами (классика: `модель osi` — Блог
 позиция 7.0 vs БЗ `/osi-model` 8.1; `udp` — Блог 3.7 vs БЗ 64.1).
@@ -392,89 +447,6 @@ Indicator c мерой `COUNT(request)` и фильтром чарта `segment 
 Сводная таблица раскладывает каждую строку ровно в одну ячейку и размножать
 запросы по парам разделов не умеет (LOD-выражений уровня «per request» в
 DataLens нет). Поэтому матрица остаётся датасетом с готовыми 9 строками-ячейками.
-
-### Датасет «Пересечения — запросы (дерево)»
-
-Строка = `request × section` (по каждой паре — лучшая страница `rn = 1` по
-показам), плюс агрегаты уровня запроса (`req_sections_cnt`,
-`req_total_impressions`) и **трафик обеих аналитик по странице**. Основа для
-древовидной таблицы `TREE(ARRAY([request], [section], [url]))`. Связь с
-датасетом «Пересечения — запросы»: `request` (LEFT) — она нужна, чтобы по
-дереву работали сегментные фильтры (`segment`, `sections_cnt` и т.п.).
-
-⚠️ **Трафик джойним внутри SQL по `url`, а не через связь датасетов.** Связь
-датасетов идёт по `request` — приклеить через неё метрики страницы (трафик)
-нельзя: у одного `request` много страниц, DataLens не поймёт, к какой строке
-дерева их отнести. Поэтому `traffic` — отдельный CTE с `LEFT JOIN` по
-`r.url`.
-
-⚠️ **Фильтр по сайту — полем, а не параметром.** Колонка `site` (`ru`/`en` по
-домену URL) выводится в SELECT — тогда штатный селектор дашборда по этому полю
-фильтрует чарт безо всяких параметров. Вариант с параметром `site`
-(`AND ('{{site}}' = 'all' OR ... = '{{site}}')`) тоже рабочий, но легко
-забыть, что параметр, объявленный в датасете, но не вызванный в SQL, **не
-фильтрует вообще** — ровно так «не работал» селектор сайта и показывались
-ссылки `.net`.
-
-```sql
-WITH ranked AS (
-    SELECT sc.request, sm.section, sm.url,
-           SUM(sc.impressions) AS impr,
-           SUM(sc.clicks) AS clicks,
-           SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS pos,
-           row_number() OVER (PARTITION BY sc.request, sm.section
-                              ORDER BY SUM(sc.impressions) DESC) AS rn
-    FROM gsc.search_console sc
-    JOIN common.site_map sm ON sm.id = sc.target_url
-    WHERE sc.event_date >= '{{date_from}}'::date
-      AND sc.event_date <= '{{date_to}}'::date
-      AND sm.section IN ('blog', 'kb', 'other')
-    GROUP BY sc.request, sm.section, sm.url
-),
-req AS (
-    SELECT request,
-           count(DISTINCT section)::int AS req_sections_cnt,
-           sum(impr)::int               AS req_total_impressions
-    FROM ranked
-    GROUP BY request
-),
-traffic AS (
-    SELECT l.page AS url,
-           SUM(l.sessions) FILTER (WHERE l.source = 'ga4')::int     AS ga4_sessions,
-           SUM(l.sessions) FILTER (WHERE l.source = 'metrika')::int AS metrika_sessions
-    FROM reports.traffic_organic_landing l
-    WHERE l.month BETWEEN date_trunc('month', '{{date_from}}'::date)::date
-                      AND date_trunc('month', '{{date_to}}'::date)::date
-    GROUP BY l.page
-)
-SELECT r.request,
-       r.section,
-       r.url,
-       CASE WHEN r.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END AS site,
-       r.impr::int   AS impressions,
-       r.clicks::int AS clicks,
-       r.pos         AS position,
-       q.req_sections_cnt,
-       q.req_total_impressions,
-       COALESCE(t.ga4_sessions, 0)     AS ga4_sessions,
-       COALESCE(t.metrika_sessions, 0) AS metrika_sessions
-FROM ranked r
-JOIN req q ON q.request = r.request
-LEFT JOIN traffic t ON t.url = r.url
-WHERE r.rn = 1
-```
-
-Поля: `request`, `section`, `url`, `site` — измерения (Строка); остальные —
-показатели (Целое SUM; `position` — Число AVG). Проверено на боевых данных
-(2026-12-22, 60 дней): у `.net`-строк `site = 'en'` и трафик = 0 (источник
-трафика — только RU-органика, см. предупреждение в разделе «Вкладка "Блог"»),
-у `.ru`-страниц блога сессии GA4 и Метрики заполнены и сходятся по порядку
-величины.
-
-⚠️ Трафик помесячный: при периоде короче месяца или с «рваными» границами
-берутся **полные** месяцы, покрывающие период (`date_trunc`) — суммы сессий
-будут чуть шире выбранного диапазона дат. Это осознанно: дневной таблицы по
-страницам в базе нет.
 
 ## Стабильность запросов блога (волатильность позиций)
 
