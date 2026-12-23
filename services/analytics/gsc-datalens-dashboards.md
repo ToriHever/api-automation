@@ -27,14 +27,14 @@
 имеет роли `datalens.metaReader` и `datalens.visitor` — **только чтение** (создавать,
 править или удалять чарты/дашборд он не может).
 
-Актуальный состав вкладок дашборда «Маркетинг DDG» (живой API, 2026-12-22; вкладка «Блог» перепроверена 2026-12-23):
+Актуальный состав вкладок дашборда «Маркетинг DDG» (живой API, 2026-12-22; вкладки «Блог» и «База знаний» перепроверены 2026-12-23):
 
 | Вкладка (`tabId`) | Виджетов чартов / уникальных `chartId` | Статус / комментарий |
 |---|---|---|
 | Детальная статистика кластеров (`PW`) | 45 / 44 | Большой набор QL и Wizard-чартов (TopVisor, GSC, SERP, WordStat, WebVitals, KPI-блоки, лонг-тейлы). Сводная WebVitals `4zet2mjuocsan` вставлена **дважды** одним и тем же чартом (`lgb` «Сводная» и `Yxx` «WebVitals — Сводная таблица»). 25 локальных селекторов. В этом файле расписаны только GSC-чарты из спецификации ниже. |
 | Семантическое ядро (`j8x`) | 17 / 17 (16 живых + 1 мёртвая ссылка) | 15 локальных селекторов. Ссылка `chartId = lbgo4jpni7a25` (виджет `Nn2` «Тренд запросов») ведёт на **удалённый чарт** (`getWizardChart` → 404 `NOT_EXIST_ENTRY`) — сломанный виджет; пока оставлен на дашборде (при очистке 2026-12-23 не удалялся по выбору владельца). Остальные чарты вкладки (WordStat/dynamics, доли хабов/кластеров/интентов и т.д.) спецификацией этого файла не покрываются. |
 | Блог (`ARA`) | 11 / 11 (на 9 виджетах; у `wBo` три вкладки-чарта) | Пересобрана и сверена по живому API 2026-12-23: плюс 1 RichText-блок (`VKr`) и группа из 3 параметрических селекторов (`Qal`): `date_from` (дефолт `__relative_-3M`, 5 чартов игнорируют), `date_to` (`__relative_-0d`), `site` (`['ru']`). Полная спецификация ниже. |
-| База Зананий (`gw2`) | 0 / 0 | Пустая вкладка (0 виджетов, локальных селекторов тоже нет — общие параметры берутся со стороны дашборда/других вкладок). Оставлена намеренно под будущий раздел по решению от 2026-12-22. ⚠️ В названии опечатка: «Зананий» вместо «Знаний». |
+| База знаний (`gw2`) | 11 / 11 (на 9 виджетах; у `k705` три вкладки-чарта) | Собрана 2026-12-23 по образцу и раскладке вкладки «Блог» (опечатка «Зананий» исправлена на «База знаний»). Плюс RichText (`k361`) и 3 селектора (`date_from`, `date_to`, `site` — без `ignore`, работают на все чарты вкладки). Полная спецификация ниже. |
 
 ## Источник данных
 
@@ -1306,6 +1306,366 @@ SELECT f.request,
        f.urls_cnt
 FROM filtered f
 LEFT JOIN traffic t ON t.url = f.url
+```
+
+## Вкладка «База знаний» (`gw2`)
+
+Собрана **2026-12-23** по образцу и раскладке вкладки «Блог» и проверена вживую (рендер на дашборде, реальные запросы `/charts/api/run` — все 11 чартов вернули данные без ошибок). Заодно исправлена опечатка в названии вкладки: было «База Зананий», стало **«База знаний»**. Всего в воркбуке стало **113 объектов** (на вечер 2026-12-23).
+
+Отбор БЗ в SQL:
+- в GSC-чартах — `sm.section = 'kb'` (страницы `/tutorials`, `/terms`, `/technologies`, `/osi-model` и вложенные);
+- в таблице страниц — `common.url_section(l.page) = 'kb'` и `sm.section = 'kb'`;
+- в органике по ПС — `l.section = 'kb'` в `reports.traffic_organic_ps_monthly`;
+- в переходах — `l.from_group = 'kb' AND l.to_group = 'main'` в `reports.section_transitions_monthly` (переходы именно **из Базы знаний в Основные/коммерческие страницы**, куда НЕ входит ни блог, ни сама БЗ).
+
+Состав вкладки: **9 виджетов с 11 уникальными чартами** (у виджета `k705` три вкладки-чарта) + **1 RichText-блок** (`k361`) + **1 группа из 3 селекторов** (`k45i`). Всего 11 элементов в `tab.items` и 11 позиций в `layout` — геометрия блоков полностью повторяет вкладку «Блог».
+
+| Виджет / вкладка (`tabId`) | `chartId` | Заголовок на вкладке | Тип и датасет |
+|---|---|---|---|
+| `kcqm` / `kk1b` | `0jguyjo5ywaoi` | KPI GSC БЗ (Клики, Показы, Позиция) | Wizard разметка (`markup`, `isMarkup: true`), датасет `q96klvxirz9k8` |
+| `kj1p` / `k0oz` | `sb8ntlo06z78a` | Тепловая матрица пересечений (обзор) — Сводная таблица | Wizard `pivotTable`, общий с блогом датасет `l310o8ld31663` |
+| `k705` / `kucc` | `q96lrkoklxi48` | Трафик в Базе знаний | Wizard линейный `line`, датасет `wfcrm4jc7n4ge` |
+| `k705` / `kyng` | `yhetztcdo7rcg` | ПС — GA | Wizard линейный `line`, датасет `q96l9et5fkk88`, фильтр `source = ga4` |
+| `k705` / `kx43` | `xgdsytco6zvaf` | ПС — Метрика | Wizard линейный `line`, датасет `q96l9et5fkk88`, фильтр `source = metrika` |
+| `kp9a` / `kfdk` | `fyvagcs1by2qx` | Переходы БЗ — Основные — Линейная диаграмма | Wizard линейный `line`, датасет `yhetopghdytkg` |
+| `kp82` / `koq7` | `dwt8ebrfq2oqv` | Переходы из БЗ в Основные | Wizard таблица-дерево `flatTable`, датасет `yhetopghdytkg` |
+| `k18e` / `kjkw` | `n63iom30gbse5` | Таблица — БЗ (KPI & Trafic) — GA и Метрика | Wizard `pivotTable` с 5 markup-мерами, датасет `udapkt3afkyoc` |
+| `k1yr` / `krkl` | `p85kqqboth867` | Карта нестабильности запросов БЗ | Wizard `scatter`, датасет `bur61rdraoget` |
+| `kbfg` / `k32r` | `n63ioq6ux46u5` | Запросы-канибалы(детальный) | Wizard таблица-дерево `flatTable`, общий датасет `ewuukrarf0jcw` |
+| `kb08` / `k4lr` | `4nkz56n9vdw4m` | Приоритеты к оптимизации запросов БЗ | Wizard `flatTable`, датасет `bur61rdraoget` |
+
+### Осознанные отличия от вкладки «Блог» (сделано чище сразу)
+
+1. **Селекторы работают на все чарты вкладки.** В `tab.connections` вкладки `gw2` нет записей `ignore` (`connections: []`), а на всех вкладках виджетов сброшены локальные `params`. Поэтому `date_from` и `date_to` применяются к каждому чарту по его SQL, а `site` — везде, где параметр вызван в SQL (как и на «Блоге», `site` в SQL матрицы, QL/линейного трафика и ПС не используется, а в датасете переходов не объявлен — трафик/переходы RU-only).
+   - Вместо QL-чарта трафика с `{{engine}}` здесь использован **SQL-датасет `wfcrm4jc7n4ge` + Wizard-график `line`** — две линии `ga4` и `metrika` без неиспользуемого параметра `engine` и без жёсткого локального `01.01.2026` (границы окна берутся из селекторов, округляясь до месяцев в SQL).
+2. **На карте нестабильности БЗ нет скрытого фильтра `pos_stddev <= 12`.** В отличие от карты блога, здесь видны и самые скачущие запросы с разбросом больше 12 (об этом прямо написано и в подсказке виджета, и в RichText-памятке). Пороги SQL те же: `impressions >= 100` и `days_with_data >= 7`.
+3. **Переименование сразу консистентное.** Чарт приоритетов назван `БЗ: Таблица — Приоритеты к оптимизации запросов (нестабильные позиции)`, а подпись виджета на дашборде — «Приоритеты к оптимизации запросов БЗ» (без устаревшего «(канибалов)»). В подсказке Н2 нет неверного утверждения «не показывает за период <60–90 дней» — написано, что это рекомендуемое окно при SQL-порогах 7 дней / 100 показов; в описании нет незаполненного шаблона `{% note %}`.
+4. **В таблице переходов сразу настроена сортировка** по локальной агрегированной мере `transitions` (`SUM`) по убыванию — поэтому первыми видны страницы БЗ, дающие максимум переходов. Колонка «Разница» использует уже исправленную формулу `(FDIV_SAFE(SUM([transitions]), SUM([transitions_prev])) - 1) * 100`.
+5. **Описание виджета каннибалов видно (`enableDescription: true`) и написано «за выбранный период»** (без устаревшего «за 60 дней»), плюс в нём явно указано, что сессии — общие сессии страницы. Подсказки (`enableHint: true`) включены у матрицы, трафика, переходов, таблицы страниц, карты и таблицы приоритетов.
+6. **Матрица (`l310o8ld31663`) и датасет каннибалов (`ewuukrarf0jcw`) общие с блогом, не продублированы в воркбуке** (оба по сути межраздельные). Поэтому в этих двух таблицах остались те же нюансы, что описаны для блога: в каннибалах локальный `ctr` = `AVG([clicks]/[impressions])` (число 2 знака без `%`), `urls_cnt` с агрегацией `COUNT`, сессии повторяются на узлах; матрица без порога показов и игнорирует `site`.
+
+⚠️ Техническая деталь датасета переходов `yhetopghdytkg`: колонки SQL выхода сохранили имена алиасов `blog_page` / `main_page` (`l.from_page AS blog_page`, `l.to_page AS main_page`) — это нужно только для совместимости guid/формул `Древо` и `Разница` с шаблоном блога. По смыслу `blog_page` здесь — **страница БЗ** (`from_page`), пользователь видит только поле дерева «Древо» и URL-значения.
+
+### Датасеты вкладки «База знаний» (SQL, проверен по живому API 2026-12-23)
+
+Шесть новых SQL-датасетов (`PG_SUBSELECT`, подключение `quuqkppexudmb`); у всех, кроме `wfcrm4jc7n4ge`, сохранены GUID полей шаблонов с вкладки «Блог», поэтому логика колонок/формул идентична, меняется только раздел в WHERE. Поля `site` у датасетов, где `{{site}}` не вызван в SQL, сохранены из шаблона — селектор передаёт параметр без эффекта.
+
+#### 1. `q96klvxirz9k8` — «БЗ: KPI GSC (Клики, Показы, Позиция)»
+
+Параметры: `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-12-01`), `site` (дефолт `ru`). Поле разметки «KPI базы знаний» (`guid c8550f80-fea6-11f1-9396-a54cffd49b3e`) с тем же шаблоном 2×2, что «KPI блога». Используется чартом `0jguyjo5ywaoi`. На 2026-12-23 за последние 3 месяца (`site = ru`) даёт: 659 кликов, 170 168 показов, CTR 0,39%, ср. позицию 9,0.
+
+```sql
+WITH bounds AS (
+    SELECT
+        '{{date_from}}'::date AS cur_from,
+        '{{date_to}}'::date   AS cur_to,
+        ('{{date_from}}'::date - ('{{date_to}}'::date - '{{date_from}}'::date + 1)) AS prev_from,
+        ('{{date_from}}'::date - 1) AS prev_to
+),
+scoped AS (
+    SELECT
+        CASE WHEN sc.event_date BETWEEN b.cur_from AND b.cur_to THEN 'cur' ELSE 'prev' END AS period,
+        sc.clicks, sc.impressions, sc.position
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    CROSS JOIN bounds b
+    WHERE sc.event_date BETWEEN b.prev_from AND b.cur_to
+      AND sm.section = 'kb'
+      AND ('{{site}}' = 'all'
+           OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = '{{site}}')
+),
+agg AS (
+    SELECT period,
+           SUM(clicks) AS clicks,
+           SUM(impressions) AS impressions,
+           SUM(clicks)::float / NULLIF(SUM(impressions), 0) * 100 AS ctr_pct,
+           SUM(position * impressions) / NULLIF(SUM(impressions), 0) AS pos
+    FROM scoped
+    GROUP BY period
+),
+pivoted AS (
+    SELECT
+        MAX(clicks)      FILTER (WHERE period = 'cur')  AS clicks_cur,
+        MAX(clicks)      FILTER (WHERE period = 'prev') AS clicks_prev,
+        MAX(impressions) FILTER (WHERE period = 'cur')  AS impr_cur,
+        MAX(impressions) FILTER (WHERE period = 'prev') AS impr_prev,
+        MAX(ctr_pct)     FILTER (WHERE period = 'cur')  AS ctr_cur,
+        MAX(ctr_pct)     FILTER (WHERE period = 'prev') AS ctr_prev,
+        MAX(pos)         FILTER (WHERE period = 'cur')  AS pos_cur,
+        MAX(pos)         FILTER (WHERE period = 'prev') AS pos_prev
+    FROM agg
+)
+SELECT
+    clicks_cur::int AS clicks,
+    CASE WHEN clicks_prev > 0
+         THEN round(((clicks_cur - clicks_prev) * 100.0 / clicks_prev)::numeric, 1) END AS clicks_dyn_pct,
+    impr_cur::int AS impressions,
+    CASE WHEN impr_prev > 0
+         THEN round(((impr_cur - impr_prev) * 100.0 / impr_prev)::numeric, 1) END AS impressions_dyn_pct,
+    round(ctr_cur::numeric, 2) AS ctr,
+    CASE WHEN ctr_prev > 0
+         THEN round(((ctr_cur - ctr_prev) * 100.0 / ctr_prev)::numeric, 1) END AS ctr_dyn_pct,
+    round(pos_cur::numeric, 1) AS avg_position,
+    CASE WHEN pos_prev > 0
+         THEN round(((pos_prev - pos_cur) * 100.0 / pos_prev)::numeric, 1) END AS position_dyn_pct
+FROM pivoted
+```
+
+#### 2. `wfcrm4jc7n4ge` — «БЗ: Трафик в БЗ — GA и Метрика»
+
+Параметры: `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-01-01`). Поля и GUID: `month` (`month_u600`), `source` (`source_cpbu`), `sessions` (`sessions_z4s7`). Используется графиком `q96lrkoklxi48` (X = `month`, Y = `SUM(sessions)`, цвет = `source`).
+
+```sql
+SELECT l.month, l.source, SUM(l.sessions) AS sessions FROM reports.traffic_organic_landing l WHERE common.url_section(l.page) = 'kb' AND l.month >= date_trunc('month', '{{date_from}}'::date)::date AND l.month <= date_trunc('month', '{{date_to}}'::date)::date GROUP BY l.month, l.source ORDER BY l.month
+```
+
+#### 3. `q96l9et5fkk88` — «БЗ: Трафик по поисковым системам — GA и Метрика»
+
+Параметры: `site` (дефолт `ru`), `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-01-01`). GUID полей совпадают с датасетом блога (`month_oou5`, `source_tdwh`, `ps_d37i`, `sessions_fye8`). Обслуживает вкладки `yhetztcdo7rcg` (фильтр `source = ga4`) и `xgdsytco6zvaf` (фильтр `source = metrika`); Top-5 считается отдельно по каждому `source` за всё окно, `Other` отброшен.
+
+```sql
+WITH monthly AS (
+    SELECT
+        l.month,
+        l.source,
+        l.ps,
+        SUM(l.sessions)::bigint AS sessions
+    FROM reports.traffic_organic_ps_monthly l
+    WHERE l.section = 'kb'
+        AND l.ps <> 'Other'
+        AND l.month >= date_trunc('month', '{{date_from}}'::date)::date
+        AND l.month <= date_trunc('month', '{{date_to}}'::date)::date
+    GROUP BY l.month, l.source, l.ps
+),
+totals AS (
+    SELECT source, ps, SUM(sessions) AS total_sessions
+    FROM monthly
+    GROUP BY source, ps
+),
+top5 AS (
+    SELECT source, ps
+    FROM (
+        SELECT
+            t.source,
+            t.ps,
+            ROW_NUMBER() OVER (PARTITION BY t.source ORDER BY t.total_sessions DESC, t.ps) AS rn
+        FROM totals t
+    ) ranked
+    WHERE rn <= 5
+)
+SELECT
+    m.month,
+    m.source,
+    m.ps,
+    m.sessions
+FROM monthly m
+JOIN top5 t ON t.source = m.source AND t.ps = m.ps
+ORDER BY m.month, m.source, m.sessions DESC
+```
+
+#### 4. `yhetopghdytkg` — «БЗ: Переходы БЗ — Общие»
+
+Параметры: `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-01-01`). Обслуживает график `fyvagcs1by2qx` и таблицу `dwt8ebrfq2oqv`. Отбор `from_group = 'kb'`, `to_group = 'main'` в обеих CTE (`cur` и `prev`). Нюанс `FULL OUTER JOIN` тот же, что у блога: пары, бывшие только в предыдущем окне, переносятся на соответствующий месяц текущего окна с `transitions = 0`, поэтому при неполном последнем месяце на линейном графике может рисоваться нулевая точка текущего месяца — она не уменьшает `SUM(transitions)` за уже загруженные месяцы.
+
+```sql
+WITH params AS (
+    SELECT
+        date_trunc('month', '{{date_from}}'::date)::date AS cur_from,
+        date_trunc('month', '{{date_to}}'::date)::date AS cur_to
+),
+bounds AS (
+    SELECT
+        cur_from,
+        cur_to,
+        ((EXTRACT(YEAR FROM cur_to) - EXTRACT(YEAR FROM cur_from)) * 12
+         + EXTRACT(MONTH FROM cur_to) - EXTRACT(MONTH FROM cur_from) + 1)::int AS months_cnt
+    FROM params
+),
+cur AS (
+    SELECT
+        l.month,
+        l.source,
+        l.from_page AS blog_page,
+        l.to_page AS main_page,
+        SUM(l.transitions)::bigint AS transitions
+    FROM reports.section_transitions_monthly l
+    CROSS JOIN bounds p
+    WHERE l.from_group = 'kb'
+        AND l.to_group = 'main'
+        AND l.month BETWEEN p.cur_from AND p.cur_to
+    GROUP BY l.month, l.source, l.from_page, l.to_page
+),
+prev AS (
+    SELECT
+        l.month,
+        l.source,
+        l.from_page AS blog_page,
+        l.to_page AS main_page,
+        SUM(l.transitions)::bigint AS transitions_prev
+    FROM reports.section_transitions_monthly l
+    CROSS JOIN bounds p
+    WHERE l.from_group = 'kb'
+        AND l.to_group = 'main'
+        AND l.month >= (p.cur_from - make_interval(months => p.months_cnt))::date
+        AND l.month <= (p.cur_from - INTERVAL '1 month')::date
+    GROUP BY l.month, l.source, l.from_page, l.to_page
+)
+SELECT
+    COALESCE(c.month, (pv.month + make_interval(months => (SELECT months_cnt FROM bounds)))::date) AS month,
+    COALESCE(c.source, pv.source) AS source,
+    COALESCE(c.blog_page, pv.blog_page) AS blog_page,
+    COALESCE(c.main_page, pv.main_page) AS main_page,
+    COALESCE(c.transitions, 0)::bigint AS transitions,
+    COALESCE(pv.transitions_prev, 0)::bigint AS transitions_prev
+FROM cur c
+FULL OUTER JOIN prev pv
+    ON pv.source = c.source
+    AND pv.blog_page = c.blog_page
+    AND pv.main_page = c.main_page
+    AND pv.month = (c.month - make_interval(months => (SELECT months_cnt FROM bounds)))::date
+ORDER BY 1, 2, 3, 4
+```
+
+#### 5. `udapkt3afkyoc` — «БЗ: KPI — GSC, GA, Метрика»
+
+Параметры: `site` (дефолт `ru`), `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-12-01`). Обслуживает таблицу `n63iom30gbse5` (5 markup-колонок: Клики, Показы, Позиция, GA4 сессии, Метрика сессии; сортировка в чарте не задана, 25 строк на страницу — как на блоге). Все 6 markup-полей включая `CTR (относительный % роста)` есть в датасете.
+
+```sql
+WITH b AS (
+    SELECT
+        d.cur_from,
+        d.cur_to,
+        d.cur_from - (d.cur_to - d.cur_from + 1) AS prev_from,
+        d.cur_from - 1                           AS prev_to,
+        d.m_from,
+        d.m_to,
+        (d.m_from - m.m_cnt * INTERVAL '1 month')::date AS prev_m_from
+    FROM (
+        SELECT
+            '{{date_from}}'::date AS cur_from,
+            '{{date_to}}'::date   AS cur_to,
+            date_trunc('month', '{{date_from}}'::date)::date AS m_from,
+            date_trunc('month', '{{date_to}}'::date)::date   AS m_to
+    ) d
+    CROSS JOIN LATERAL (
+        SELECT (EXTRACT(YEAR FROM d.m_to) - EXTRACT(YEAR FROM d.m_from)) * 12
+             + EXTRACT(MONTH FROM d.m_to) - EXTRACT(MONTH FROM d.m_from) + 1 AS m_cnt
+    ) m
+),
+gsc AS (
+    SELECT
+        sm.url,
+        SUM(sc.clicks) AS clicks,
+        SUM(sc.impressions) AS impressions,
+        SUM(sc.clicks)::float / NULLIF(SUM(sc.impressions), 0) AS ctr,
+        SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS position
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    CROSS JOIN b
+    WHERE sm.section = 'kb'
+        AND sc.event_date BETWEEN b.cur_from AND b.cur_to
+        AND ('{{site}}' = 'all'
+             OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = '{{site}}')
+    GROUP BY sm.url
+),
+gsc_prev AS (
+    SELECT
+        sm.url,
+        SUM(sc.clicks) AS clicks,
+        SUM(sc.impressions) AS impressions,
+        SUM(sc.clicks)::float / NULLIF(SUM(sc.impressions), 0) AS ctr,
+        SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS position
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    CROSS JOIN b
+    WHERE sm.section = 'kb'
+        AND sc.event_date BETWEEN b.prev_from AND b.prev_to
+        AND ('{{site}}' = 'all'
+             OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = '{{site}}')
+    GROUP BY sm.url
+),
+traffic AS (
+    SELECT
+        l.page AS url,
+        SUM(l.sessions) FILTER (WHERE l.source = 'ga4'     AND l.month >= b.m_from) AS ga4_sessions,
+        SUM(l.sessions) FILTER (WHERE l.source = 'metrika' AND l.month >= b.m_from) AS metrika_sessions,
+        SUM(l.sessions) FILTER (WHERE l.source = 'ga4'     AND l.month <  b.m_from) AS ga4_sessions_prev,
+        SUM(l.sessions) FILTER (WHERE l.source = 'metrika' AND l.month <  b.m_from) AS metrika_sessions_prev
+    FROM reports.traffic_organic_landing l
+    CROSS JOIN b
+    WHERE common.url_section(l.page) = 'kb'
+        AND l.month BETWEEN b.prev_m_from AND b.m_to
+    GROUP BY l.page
+)
+SELECT
+    g.url,
+    g.clicks,
+    COALESCE(gp.clicks, 0) AS clicks_prev,
+    g.impressions,
+    COALESCE(gp.impressions, 0) AS impressions_prev,
+    g.ctr,
+    gp.ctr AS ctr_prev,
+    g.position,
+    gp.position AS position_prev,
+    COALESCE(t.ga4_sessions, 0) AS ga4_sessions,
+    COALESCE(t.ga4_sessions_prev, 0) AS ga4_sessions_prev,
+    COALESCE(t.metrika_sessions, 0) AS metrika_sessions,
+    COALESCE(t.metrika_sessions_prev, 0) AS metrika_sessions_prev
+FROM gsc g
+LEFT JOIN gsc_prev gp ON gp.url = g.url
+LEFT JOIN traffic t   ON t.url  = g.url
+```
+
+#### 6. `bur61rdraoget` — «БЗ: Стабильность запросов БЗ (волатильность позиций)»
+
+Параметры: `site` (дефолт `ru`), `date_to` (дефолт `2026-12-23`), `date_from` (дефолт `2026-01-01`). Обслуживает карту `p85kqqboth867` и таблицу `4nkz56n9vdw4m`. GUID полей совпадают с датасетом блога (`request_7hd5`, `page_d5qc`, `impressions_dq1q`, `pos_avg_1fqp`, `pos_stddev_599t`, `pos_trend_30d_tqb7`, `priority_score_wyqm`). Формула балла и пороги — те же, что на вкладке «Блог» (`impressions >= 100`, `days_with_data >= 7`).
+
+```sql
+WITH daily AS (
+    SELECT sc.request, sc.event_date,
+           SUM(sc.impressions) AS impr, SUM(sc.clicks) AS clicks,
+           SUM(sc.position * sc.impressions) / NULLIF(SUM(sc.impressions), 0) AS pos
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sm.section = 'kb'
+      AND sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
+      AND ('{{site}}' = 'all'
+           OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = '{{site}}')
+    GROUP BY sc.request, sc.event_date
+),
+pages AS (
+    SELECT sc.request, sm.url,
+           row_number() OVER (PARTITION BY sc.request ORDER BY SUM(sc.impressions) DESC) AS rn
+    FROM gsc.search_console sc
+    JOIN common.site_map sm ON sm.id = sc.target_url
+    WHERE sm.section = 'kb'
+      AND sc.event_date >= '{{date_from}}'::date
+      AND sc.event_date <= '{{date_to}}'::date
+      AND ('{{site}}' = 'all'
+           OR CASE WHEN sm.url LIKE '%ddos-guard.net%' THEN 'en' ELSE 'ru' END = '{{site}}')
+    GROUP BY sc.request, sm.url
+),
+best_page AS (SELECT request, url FROM pages WHERE rn = 1),
+stats AS (
+    SELECT request,
+           SUM(impr)::int AS impressions, SUM(clicks)::int AS clicks,
+           count(*)::int AS days_with_data,
+           SUM(pos * impr) / NULLIF(SUM(impr), 0) AS pos_avg,
+           STDDEV_SAMP(pos) AS pos_stddev,
+           REGR_SLOPE(pos, event_date - '{{date_from}}'::date) * 30 AS pos_trend_30d
+    FROM daily GROUP BY request
+    HAVING count(*) >= 7 AND SUM(impr) >= 100
+)
+SELECT s.request, bp.url AS page, s.impressions, s.clicks, s.days_with_data,
+       round(s.pos_avg::numeric, 1) AS pos_avg,
+       round(s.pos_stddev::numeric, 1) AS pos_stddev,
+       round(s.pos_trend_30d::numeric, 1) AS pos_trend_30d,
+       round((s.impressions * COALESCE(s.pos_stddev, 0) *
+         CASE WHEN s.pos_avg BETWEEN 3 AND 25 THEN 1.0
+              WHEN s.pos_avg < 3 THEN 0.2 ELSE 0.4 END)::numeric, 0) AS priority_score
+FROM stats s JOIN best_page bp ON bp.request = s.request
+ORDER BY priority_score DESC
 ```
 
 ## Вкладка «Детальная статистика кластеров» — GSC QL-чарты
